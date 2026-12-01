@@ -16,6 +16,11 @@
 }
 
 :root {
+  /* Motion: three durations. 1 hover and press feedback; 2 things that open, slide or fade in;
+     3 larger moves. One-off entrances and drawn animations keep their own timing. */
+  --dur-1: 150ms;
+  --dur-2: 250ms;
+  --dur-3: 400ms;
   color-scheme: light;
   --bg: #f3f0e8;
   --surface: #e9e5dc;
