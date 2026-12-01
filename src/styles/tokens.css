@@ -16,6 +16,21 @@
 }
 
 :root {
+  /* Type sizes, named by their size in px at the default 16px root. In rem, so they follow
+     the reader's own font size. Sizes that are off this ladder are still written out where
+     they are used. */
+  --fs-12: 0.75rem;
+  --fs-13: 0.8125rem;
+  --fs-14: 0.875rem;
+  --fs-15: 0.9375rem;
+  --fs-16: 1rem;
+  --fs-17: 1.0625rem;
+  --fs-18: 1.125rem;
+  --fs-20: 1.25rem;
+  --fs-22: 1.375rem;
+  --fs-24: 1.5rem;
+  --fs-28: 1.75rem;
+  --fs-32: 2rem;
   /* Motion: three durations. 1 hover and press feedback; 2 things that open, slide or fade in;
      3 larger moves. One-off entrances and drawn animations keep their own timing. */
   --dur-1: 150ms;

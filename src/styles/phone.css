@@ -60,17 +60,17 @@
 
   /* Cooking mode's ingredients: the page's own lines, a little larger. */
   .sheet-ings h3 { margin: 0.75rem 0 0.1rem; font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; color: var(--muted); }
-  .sheet-ings .ing-text { font-size: 1.125rem; }
+  .sheet-ings .ing-text { font-size: var(--fs-18); }
 
   /* Small print is 13px at the least: card times, shop tags, the English names under ingredients. */
   :is(.card .meta, .card .tag-pill, .ing-tag, .ing-en, .menu-dish-time, .menu-slot, .needs-list .ing-en, .needs-list .ing-note,
-    .box-tab small, .shortcut strong small, .kofi-note, .mine-note-hint, .card p:is(.fridge-missing, .fridge-swap)) { font-size: 0.8125rem; }
-  .card-grid:has(.has-cover) .card :is(.meta, p:is(.fridge-missing, .fridge-swap)) { font-size: 0.8125rem; }
+    .box-tab small, .shortcut strong small, .kofi-note, .mine-note-hint, .card p:is(.fridge-missing, .fridge-swap)) { font-size: var(--fs-13); }
+  .card-grid:has(.has-cover) .card :is(.meta, p:is(.fridge-missing, .fridge-swap)) { font-size: var(--fs-13); }
 
   /* ---------- 今天 ---------- */
 
   .today-head { margin-bottom: 1rem; }
-  .today-head h1 { font-size: 1.75rem; }
+  .today-head h1 { font-size: var(--fs-28); }
   .tonight { padding: 1rem 1rem 1.1rem; }
   .tonight-acts { display: grid; grid-template-columns: 1.25fr 1fr; }
   .tonight-acts > * { justify-content: center; min-height: 48px; }
@@ -117,7 +117,7 @@
 
   /* ---------- Recipe list, filters ---------- */
 
-  .lib-top .search-box input { min-height: 48px; font-size: 1.0625rem; }
+  .lib-top .search-box input { min-height: 48px; font-size: var(--fs-17); }
 
   /* Filter rows swipe sideways; the right edge fades until the row is scrolled to its end. */
   .filters {
@@ -143,7 +143,7 @@
      recipe shows on the first screen. The button says how many filters are on. */
   .lib-browse > .filters, .filter-bar .parts-toggle { display: none; }
   .filter-bar { gap: 0.5rem; }
-  .filter-bar :is(.filter-open, .lucky-btn) { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9375rem; }
+  .filter-bar :is(.filter-open, .lucky-btn) { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--fs-15); }
   .filter-open.is-on { border-color: var(--primary); color: var(--primary); }
   .filter-sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0 0 0.5rem; }
   .filter-sheet-head .filter-count { margin: 0; }
@@ -156,8 +156,8 @@
     font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; color: var(--muted);
   }
   .sheet-filters .filters > *::before { content: none; }
-  .sheet-filters .chip { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 44px; padding: 0 14px; font-size: 0.9375rem; }
-  .sheet-filters .parts-toggle { display: flex; min-height: 44px; font-size: 0.9375rem; }
+  .sheet-filters .chip { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 44px; padding: 0 14px; font-size: var(--fs-15); }
+  .sheet-filters .parts-toggle { display: flex; min-height: 44px; font-size: var(--fs-15); }
 
   /* ---------- Recipe page ---------- */
 
@@ -167,7 +167,7 @@
     background: color-mix(in srgb, var(--bg) 95%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
   }
   .recipe-topbar a { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; padding: 0 0.4rem; color: var(--text); text-decoration: none; }
-  .topbar-back { font-size: 1rem; }
+  .topbar-back { font-size: var(--fs-16); }
   .topbar-back svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .topbar-home { font-family: var(--font-reading); font-size: 1.05rem; white-space: nowrap; }
   .topbar-home img { width: 26px; height: 26px; border-radius: 50%; }
@@ -193,13 +193,13 @@
   .actbar > *, .cook-fav {
     display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; min-width: 0; min-height: 44px; padding: 0 0.6rem;
     border: 1px solid var(--border); border-radius: 999px; background: var(--bg); color: var(--text);
-    font: inherit; font-size: 1rem; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer;
+    font: inherit; font-size: var(--fs-16); line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer;
   }
   .act-fav svg { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; }
   .act-fav[aria-pressed="true"] svg { fill: var(--accent-red); stroke: var(--accent-red); }
   .act-menu { position: relative; }
   .act-menu span { overflow: hidden; text-overflow: ellipsis; }
-  .act-menu select { position: absolute; inset: 0; width: 100%; opacity: 0; font: inherit; font-size: 1rem; cursor: pointer; }
+  .act-menu select { position: absolute; inset: 0; width: 100%; opacity: 0; font: inherit; font-size: var(--fs-16); cursor: pointer; }
   .actbar .act-cook { display: block; padding: 0 0.6rem; border-color: var(--primary); background: var(--primary); color: var(--bg); font-weight: 600; text-align: center; line-height: 42px; }
 
   /* Ingredients: 有 / 缺 beside each line, and what's missing to the shopping list. */
@@ -207,7 +207,7 @@
   .ing-tools .text-btn { min-height: 44px; }
   .recipe-aside .kit-controls { clear: both; }
   .ing-tools .text-btn:disabled { opacity: 0.6; cursor: default; }
-  .ing-have { display: block; flex: none; margin-left: auto; padding-top: 0.05rem; color: var(--muted); font-size: 0.875rem; }
+  .ing-have { display: block; flex: none; margin-left: auto; padding-top: 0.05rem; color: var(--muted); font-size: var(--fs-14); }
   .ing-have.is-need { color: var(--accent-red); }
   .ing-have:empty { display: none; }
 
@@ -264,7 +264,7 @@
   .cook-done h2 { margin: 0; font-size: 34px; }
   .cook-done textarea {
     width: 100%; min-height: 84px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px;
-    background: var(--surface); color: var(--text); font: inherit; font-size: 1rem; resize: none;
+    background: var(--surface); color: var(--text); font: inherit; font-size: var(--fs-16); resize: none;
   }
   .cook-fav { padding: 0 1.25rem; }
   .cook-kofi { margin: 0; }
@@ -290,10 +290,10 @@
   .rows { display: block; margin-top: 2.5rem; border-top: 1px solid var(--border); }
   .row {
     display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 10px; width: 100%; min-height: 56px; padding: 0 2px;
-    border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--text); font: inherit; font-size: 1.0625rem; text-align: left; text-decoration: none; cursor: pointer;
+    border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--text); font: inherit; font-size: var(--fs-17); text-align: left; text-decoration: none; cursor: pointer;
   }
   .row:hover { color: var(--text); }
-  .row-value { color: var(--muted); font-size: 0.9375rem; }
+  .row-value { color: var(--muted); font-size: var(--fs-15); }
   .row-kofi { display: inline-flex; align-items: center; gap: 0.5rem; }
   .row-kofi .kofi-dumpling { width: 24px; height: 24px; color: var(--primary); }
   .row-offline { cursor: default; padding: 6px 2px; }

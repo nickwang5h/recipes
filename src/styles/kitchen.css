@@ -31,7 +31,7 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .sheet-full { top: 0; max-height: none; padding-top: env(safe-area-inset-top); border-radius: 0; }
 .sheet-grab { flex: none; width: 40px; height: 5px; margin: 8px auto 2px; border-radius: 3px; background: var(--border); }
 .sheet-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 10px 4px 16px; }
-.sheet-head h2 { margin: 0; font-size: 1.375rem; }
+.sheet-head h2 { margin: 0; font-size: var(--fs-22); }
 .sheet-x { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: var(--text); cursor: pointer; }
 .sheet-x svg, .cook-x svg, .back-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 /* The × keeps 10px to the edge (its icon sits inside a 44px button); a filled 好 lines up with the body's 16px. */
@@ -50,27 +50,27 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .draw-card img, .draw-ph { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; background: var(--surface-strong); }
 .draw-ph { display: grid; place-items: center; color: var(--border); }
 .draw-ph svg { width: 42%; }
-.draw-card h3 { margin: 14px 6px 4px; font-size: 2rem; }
+.draw-card h3 { margin: 14px 6px 4px; font-size: var(--fs-32); }
 .draw-card .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin: 6px 6px 0; color: var(--muted); font-size: 0.9rem; }
-.draw-summary { margin: 6px 6px 0; color: var(--muted); font-size: 1rem; line-height: 1.65; }
+.draw-summary { margin: 6px 6px 0; color: var(--muted); font-size: var(--fs-16); line-height: 1.65; }
 .draw-foot { flex: none; display: flex; gap: 10px; padding: 10px 16px 16px; border-top: 1px solid var(--border); }
-.draw-foot button { flex: 1; min-height: 54px; border-radius: 999px; font: inherit; font-size: 1rem; cursor: pointer; }
+.draw-foot button { flex: 1; min-height: 54px; border-radius: 999px; font: inherit; font-size: var(--fs-16); cursor: pointer; }
 .draw-again { border: 1px solid var(--border); background: var(--bg); color: var(--text); }
 .draw-take { border: 1px solid var(--primary); background: var(--primary); color: var(--bg); font-weight: 500; }
 .draw-take:disabled { opacity: 0.45; cursor: default; }
 :root[data-theme="dark"] .draw-card img { filter: brightness(0.86); }
 
 .pick-have, .pick-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
-:is(.pick-have, .pick-cloud) .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 0.9375rem; }
+:is(.pick-have, .pick-cloud) .chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: var(--fs-15); }
 .pick-have .chip { background: var(--text); border-color: var(--text); color: var(--bg); }
 .pick-have + .fridge-empty { margin: 0; }
 .pick-search { display: block; margin-top: 12px; }
 .pick-search input {
   width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid var(--border); border-radius: 12px;
-  background: var(--surface); color: var(--text); font: inherit; font-size: 1.0625rem;
+  background: var(--surface); color: var(--text); font: inherit; font-size: var(--fs-17);
 }
 .pick-suggest:not(:empty) { margin-top: 10px; }
-.pick-groups h3 { margin: 18px 0 8px; font-family: var(--font-sans); font-size: 0.875rem; font-weight: 600; letter-spacing: 0.06em; color: var(--muted); }
+.pick-groups h3 { margin: 18px 0 8px; font-family: var(--font-sans); font-size: var(--fs-14); font-weight: 600; letter-spacing: 0.06em; color: var(--muted); }
 .pick-more { color: var(--primary); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .draw-card img { filter: brightness(0.86); } }
 
@@ -85,14 +85,14 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
   .sheet.is-on { transform: translate(-50%, -50%); opacity: 1; }
   .sheet-grab { display: none; }
   .toast, .update-bar { bottom: 2rem; }
-  .draw-card h3 { font-size: 1.75rem; }
+  .draw-card h3 { font-size: var(--fs-28); }
 }
 
 /* ---------- Header: the list's count beside 清单 ---------- */
 
 .nav-badge {
   display: inline-block; min-width: 1.25rem; height: 1.25rem; margin-left: 0.3rem; padding: 0 0.35rem; border-radius: 999px;
-  background: var(--primary); color: var(--bg); font-size: 0.75rem; line-height: 1.25rem; text-align: center; font-variant-numeric: tabular-nums; vertical-align: 0.1em;
+  background: var(--primary); color: var(--bg); font-size: var(--fs-12); line-height: 1.25rem; text-align: center; font-variant-numeric: tabular-nums; vertical-align: 0.1em;
 }
 
 /* ---------- 今天 ---------- */
@@ -119,9 +119,9 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .dish-thumb.card-ph { display: grid; place-items: center; color: var(--border); }
 .dish-thumb.card-ph svg { width: 70%; }
 .dish-text { min-width: 0; display: flex; flex-direction: column; line-height: 1.35; }
-.dish-slot { color: var(--muted); font-size: 0.8125rem; }
+.dish-slot { color: var(--muted); font-size: var(--fs-13); }
 .dish-title { font-family: var(--font-reading); font-size: 1.2rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.dish-meta { display: flex; flex-wrap: wrap; gap: 0.1rem 0.75rem; color: var(--muted); font-size: 0.875rem; }
+.dish-meta { display: flex; flex-wrap: wrap; gap: 0.1rem 0.75rem; color: var(--muted); font-size: var(--fs-14); }
 .dish-swap { flex: none; min-height: 2.5rem; padding: 0 0.9rem; }
 .is-need { color: var(--accent-red); }
 /* Same as 有 beside an ingredient: quiet, so the red 缺 stands out (green on paper is under 4.5:1). */
@@ -143,7 +143,7 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .today-fridge .cat-note-btn { border-color: var(--primary-strong); color: var(--primary-strong); }
 .today-fridge .cat-note-btn:hover { background: var(--primary-strong); color: var(--bg); }
 .today-sec-head { margin: 0 0 0.75rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.today-sec-head h2 { margin: 0; font-size: 1.5rem; }
+.today-sec-head h2 { margin: 0; font-size: var(--fs-24); }
 .today-sec-head a, .today-more {
   display: inline-flex; align-items: center; justify-content: center; flex: none; min-height: 2.75rem; padding: 0 1rem;
   border: 1px solid var(--border); border-radius: 999px; background: var(--paper); color: var(--text); text-decoration: none; font-size: 0.95rem;
@@ -181,13 +181,13 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .day-body { flex: 1; display: flex; flex-direction: column; }
 .day-dishes { flex: 1; list-style: none; margin: 0.4rem 0 0; padding: 0; }
 .day-dishes li { display: flex; align-items: flex-start; gap: 0.25rem; padding: 0.2rem 0; font-size: 0.92rem; line-height: 1.4; }
-.day-dishes a { flex: 1; min-width: 0; color: var(--text); text-decoration: none; font-family: var(--font-reading); font-size: 1rem; }
+.day-dishes a { flex: 1; min-width: 0; color: var(--text); text-decoration: none; font-family: var(--font-reading); font-size: var(--fs-16); }
 .day-dishes a:hover { color: var(--primary); }
 .day-remove { flex: none; width: 1.75rem; height: 1.75rem; margin: -0.15rem -0.35rem 0 0; border: 0; border-radius: 50%; background: none; color: var(--muted); font-size: 1.1rem; line-height: 1; cursor: pointer; }
 .day-remove:hover { background: var(--surface-strong); color: var(--text); }
 .day-empty { color: var(--muted); }
 .day-acts { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.5rem; }
-.day-acts .text-btn { min-height: 2rem; padding: 0 0.6rem; font-size: 0.8125rem; }
+.day-acts .text-btn { min-height: 2rem; padding: 0 0.6rem; font-size: var(--fs-13); }
 
 /* ---------- 清单: one sheet of kraft paper, held up by a magnet ---------- */
 
@@ -284,7 +284,7 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 }
 .sheet-side.is-on { transform: none; }
 .sheet-side .sheet-grab { display: none; }
-.sheet-side .toc-list a { min-height: 44px; display: flex; align-items: center; font-size: 1rem; }
+.sheet-side .toc-list a { min-height: 44px; display: flex; align-items: center; font-size: var(--fs-16); }
 @media (min-width: 761px) {
   .sheet-side { top: 0; bottom: 0; left: auto; right: 0; width: 22rem; height: auto; max-height: none; padding: 0.5rem 0.5rem 0.75rem; opacity: 1; transform: translateX(100%); }
   .sheet-side.is-on { transform: none; }
