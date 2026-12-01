@@ -52,14 +52,14 @@
   }
   .timer-dock > .timer-row:not(.timer-mini) { display: none; }
   .timer-mini { display: flex; height: 40px; gap: 0.5rem; padding: 0 4px 0 12px; }
-  .timer-mini .timer-clock { min-width: 0; font-size: 1.2rem; line-height: 1; }
+  .timer-mini .timer-clock { min-width: 0; font-size: var(--fs-19); line-height: 1; }
   .timer-row button { position: relative; min-width: 44px; min-height: 32px; padding: 0 0.7rem; }
   .timer-row button::after { content: ""; position: absolute; left: 0; right: 0; top: calc(50% - 22px); height: 44px; }
   .sheet-timers .timer-row { min-height: 52px; padding: 0 0.25rem 0 0.75rem; margin-bottom: 6px; background: var(--text); color: var(--bg); border-radius: 12px; }
   .sheet-timers .timer-row.is-done { background: var(--primary); }
 
   /* Cooking mode's ingredients: the page's own lines, a little larger. */
-  .sheet-ings h3 { margin: 0.75rem 0 0.1rem; font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; color: var(--muted); }
+  .sheet-ings h3 { margin: 0.75rem 0 0.1rem; font-family: var(--font-sans); font-size: var(--fs-13); font-weight: 600; letter-spacing: 0.08em; color: var(--muted); }
   .sheet-ings .ing-text { font-size: var(--fs-18); }
 
   /* Small print is 13px at the least: card times, shop tags, the English names under ingredients. */
@@ -103,7 +103,7 @@
   .day:not(.is-open) .day-body { display: none; }
   .day-dishes li { align-items: center; min-height: 44px; }
   .day-remove { width: 44px; height: 44px; margin: 0 -10px 0 0; }
-  .day-acts .text-btn { min-height: 44px; padding: 0 1rem; font-size: 0.9rem; }
+  .day-acts .text-btn { min-height: 44px; padding: 0 1rem; font-size: var(--fs-14); }
 
   /* ---------- 清单 ---------- */
 
@@ -153,7 +153,7 @@
   }
   .sheet-filters .filters::before {
     content: attr(data-label); flex-basis: 100%; margin: 0.25rem 0 -2px;
-    font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; color: var(--muted);
+    font-size: var(--fs-13); font-weight: 600; letter-spacing: 0.08em; color: var(--muted);
   }
   .sheet-filters .filters > *::before { content: none; }
   .sheet-filters .chip { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 44px; padding: 0 14px; font-size: var(--fs-15); }
@@ -169,7 +169,7 @@
   .recipe-topbar a { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; padding: 0 0.4rem; color: var(--text); text-decoration: none; }
   .topbar-back { font-size: var(--fs-16); }
   .topbar-back svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-  .topbar-home { font-family: var(--font-reading); font-size: 1.05rem; white-space: nowrap; }
+  .topbar-home { font-family: var(--font-reading); font-size: var(--fs-17); white-space: nowrap; }
   .topbar-home img { width: 26px; height: 26px; border-radius: 50%; }
   .back-btn { display: grid; place-items: center; width: 44px; height: 44px; margin: -1rem 0 0.25rem -10px; border-radius: 50%; color: var(--text); }
   /* Picture first, then the name, what it is, and the principles; the add-to bar is at the bottom. */

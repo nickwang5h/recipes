@@ -51,7 +51,7 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .draw-ph { display: grid; place-items: center; color: var(--border); }
 .draw-ph svg { width: 42%; }
 .draw-card h3 { margin: 14px 6px 4px; font-size: var(--fs-32); }
-.draw-card .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin: 6px 6px 0; color: var(--muted); font-size: 0.9rem; }
+.draw-card .meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin: 6px 6px 0; color: var(--muted); font-size: var(--fs-14); }
 .draw-summary { margin: 6px 6px 0; color: var(--muted); font-size: var(--fs-16); line-height: 1.65; }
 .draw-foot { flex: none; display: flex; gap: 10px; padding: 10px 16px 16px; border-top: 1px solid var(--border); }
 .draw-foot button { flex: 1; min-height: 54px; border-radius: 999px; font: inherit; font-size: var(--fs-16); cursor: pointer; }
@@ -99,13 +99,13 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 
 .today-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1rem; margin-bottom: 1.5rem; }
 .today-head h1 { margin: 0; }
-.today-date { margin: 0; color: var(--muted); font-size: 1.05rem; }
+.today-date { margin: 0; color: var(--muted); font-size: var(--fs-17); }
 .today-grid { display: grid; gap: 2rem; align-items: start; }
 .today-grid > * { min-width: 0; }
 @media (min-width: 900px) { .today-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2.5rem; } }
 
 .tonight { padding: 1.25rem 1.5rem 1.4rem; }
-.tonight h2 { margin: 0; font-size: 1.9rem; }
+.tonight h2 { margin: 0; font-size: var(--fs-30); }
 .tonight-cats { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 62%; margin-top: 0.75rem; border-radius: 4px; }
 :root[data-theme="dark"] .tonight-cats { filter: brightness(0.9); }
 .tonight-acts { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
@@ -120,7 +120,7 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .dish-thumb.card-ph svg { width: 70%; }
 .dish-text { min-width: 0; display: flex; flex-direction: column; line-height: 1.35; }
 .dish-slot { color: var(--muted); font-size: var(--fs-13); }
-.dish-title { font-family: var(--font-reading); font-size: 1.2rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dish-title { font-family: var(--font-reading); font-size: var(--fs-19); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dish-meta { display: flex; flex-wrap: wrap; gap: 0.1rem 0.75rem; color: var(--muted); font-size: var(--fs-14); }
 .dish-swap { flex: none; min-height: 2.5rem; padding: 0 0.9rem; }
 .is-need { color: var(--accent-red); }
@@ -129,7 +129,7 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .tonight-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1rem; margin-top: 0.75rem; padding-top: 0.85rem; border-top: 1px solid var(--border); }
 .tonight-foot .home-lucky, .tonight-foot .text-btn { border: 0; font: inherit; cursor: pointer; }
 .tonight-foot .text-btn { display: inline-flex; align-items: center; border: 1px solid var(--border); text-decoration: none; color: var(--text); }
-.tonight-need { font-size: 0.95rem; }
+.tonight-need { font-size: var(--fs-15); }
 
 /* The fridge is its own kind of block: kraft paper held up by a magnet, as on the fridge door. */
 .today-fridge { position: relative; padding: 1.4rem 1.4rem 1.2rem; background: var(--kraft); border-radius: 6px; box-shadow: 0 6px 16px rgb(60 40 20 / 0.12); }
@@ -146,12 +146,12 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .today-sec-head h2 { margin: 0; font-size: var(--fs-24); }
 .today-sec-head a, .today-more {
   display: inline-flex; align-items: center; justify-content: center; flex: none; min-height: 2.75rem; padding: 0 1rem;
-  border: 1px solid var(--border); border-radius: 999px; background: var(--paper); color: var(--text); text-decoration: none; font-size: 0.95rem;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--paper); color: var(--text); text-decoration: none; font-size: var(--fs-15);
 }
 :is(.today-sec-head a, .today-more):hover { border-color: var(--primary); color: var(--text); background: var(--surface); }
 .today-have { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin: 0 0 1rem; padding: 0; }
 .today-have:empty { display: none; }
-.today-have li { padding: 0.1rem 0.75rem; border-radius: 999px; background: var(--surface); font-size: 0.9rem; }
+.today-have li { padding: 0.1rem 0.75rem; border-radius: 999px; background: var(--surface); font-size: var(--fs-14); }
 .today-fridge-empty { padding: 1rem 1.1rem; border: 1px dashed var(--border); border-radius: var(--radius); color: var(--muted); }
 .today-fridge-empty p { margin: 0 0 0.4rem; }
 .today-matches { grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr)); }
@@ -169,21 +169,21 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
   .today-matches .card .meta { order: -1; margin: 0; padding: 0; }
   .today-matches .card p { margin: 0; line-height: 1.35; }
 }
-.card p.today-ready { color: var(--muted); font-size: 0.85rem; }
+.card p.today-ready { color: var(--muted); font-size: var(--fs-13); }
 
 .today-week { margin-top: 3.5rem; padding-top: 2rem; border-top: 2px solid var(--border); }
 .week { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.6rem; }
 .day { display: flex; flex-direction: column; min-height: 11rem; padding: 0.6rem 0.7rem 0.75rem; border: 1px solid var(--border); border-top: 3px solid var(--border); border-radius: 8px; background: var(--paper); }
 .day.is-today { border-top-color: var(--primary); }
-.day-head { display: flex; align-items: baseline; gap: 0.4rem; padding: 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.85rem; text-align: left; cursor: default; }
-.day-head b { color: var(--text); font-size: 1.15rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.day-head { display: flex; align-items: baseline; gap: 0.4rem; padding: 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: var(--fs-13); text-align: left; cursor: default; }
+.day-head b { color: var(--text); font-size: var(--fs-18); font-weight: 500; font-variant-numeric: tabular-nums; }
 .day-dots { display: none; }
 .day-body { flex: 1; display: flex; flex-direction: column; }
 .day-dishes { flex: 1; list-style: none; margin: 0.4rem 0 0; padding: 0; }
-.day-dishes li { display: flex; align-items: flex-start; gap: 0.25rem; padding: 0.2rem 0; font-size: 0.92rem; line-height: 1.4; }
+.day-dishes li { display: flex; align-items: flex-start; gap: 0.25rem; padding: 0.2rem 0; font-size: var(--fs-15); line-height: 1.4; }
 .day-dishes a { flex: 1; min-width: 0; color: var(--text); text-decoration: none; font-family: var(--font-reading); font-size: var(--fs-16); }
 .day-dishes a:hover { color: var(--primary); }
-.day-remove { flex: none; width: 1.75rem; height: 1.75rem; margin: -0.15rem -0.35rem 0 0; border: 0; border-radius: 50%; background: none; color: var(--muted); font-size: 1.1rem; line-height: 1; cursor: pointer; }
+.day-remove { flex: none; width: 1.75rem; height: 1.75rem; margin: -0.15rem -0.35rem 0 0; border: 0; border-radius: 50%; background: none; color: var(--muted); font-size: var(--fs-17); line-height: 1; cursor: pointer; }
 .day-remove:hover { background: var(--surface-strong); color: var(--text); }
 .day-empty { color: var(--muted); }
 .day-acts { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.5rem; }
@@ -203,7 +203,7 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .list-where .chip small { margin-left: 0.15rem; opacity: 0.75; font-variant-numeric: tabular-nums; }
 .list-paper .shopping-group h3 { color: color-mix(in srgb, var(--text) 72%, transparent); }
 .list-paper .ingredients li + li { border-top-color: color-mix(in srgb, var(--text) 22%, transparent); }
-.list-paper .ing-name { font-size: 1.1rem; }
+.list-paper .ing-name { font-size: var(--fs-17); }
 .list-paper :is(.ing-en, .ing-note) { color: color-mix(in srgb, var(--text) 70%, transparent); }
 .list-paper .shopping-actions { margin-top: 1rem; }
 .list-paper .list-stock { border-color: var(--primary); background: var(--primary); color: var(--bg); font-weight: 500; }
@@ -257,16 +257,16 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 .toc-open svg, .toc-float svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .toc-float {
   display: inline-flex; align-items: center; gap: 0.4rem; height: 44px; padding: 0 1rem; border: 1px solid var(--border); border-radius: 999px;
-  background: var(--paper); color: var(--text); font: inherit; font-size: 0.95rem; box-shadow: 0 4px 14px -6px rgb(60 40 20 / 0.35); cursor: pointer;
+  background: var(--paper); color: var(--text); font: inherit; font-size: var(--fs-15); box-shadow: 0 4px 14px -6px rgb(60 40 20 / 0.35); cursor: pointer;
 }
 .toc-list { list-style: none; margin: 0; padding: 0; counter-reset: toc; }
 .toc-list a {
   display: block; padding: 0.35rem 0 0.35rem 0.85rem; border-left: 2px solid var(--border);
-  color: var(--muted); text-decoration: none; font-size: 0.92rem; line-height: 1.45;
+  color: var(--muted); text-decoration: none; font-size: var(--fs-15); line-height: 1.45;
 }
 .toc-list a:hover { color: var(--text); }
 .toc-list a[aria-current="true"] { border-left-color: var(--primary); color: var(--text); font-weight: 500; }
-.toc-title { margin: 0 0 0.5rem; font-family: var(--font-sans); font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; color: var(--muted); }
+.toc-title { margin: 0 0 0.5rem; font-family: var(--font-sans); font-size: var(--fs-13); font-weight: 600; letter-spacing: 0.08em; color: var(--muted); }
 @media (min-width: 900px) {
   .principle-body { display: grid; grid-template-columns: minmax(0, var(--measure)) 13rem; gap: 3.5rem; align-items: start; }
   .principle-main { min-width: 0; }
