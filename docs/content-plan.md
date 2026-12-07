@@ -108,3 +108,9 @@ slug 一旦发布就不改。✅ = 已发布。
 | fond-brun | 褐色牛骨高汤 | 基础 | maillard-reaction, collagen-gelatin | ✅ |
 | fumet-de-poisson | 鱼高汤 | 基础 | protein-coagulation, collagen-gelatin | ✅ |
 | consomme | 法式清汤 | 基础 | protein-coagulation | ✅ |
+| riz-pilaf | 法式黄油抓饭 | 菜谱 | starch-gelatinization | ✅ |
+| beurre-maitre-dhotel | 香草黄油 | 基础 | emulsification | ✅ |
+| pommes-frites | 法式薯条 | 菜谱 | oil-temperature, starch-gelatinization | ✅ |
+| navarin-dagneau | 春蔬炖羊肉 | 菜谱 | collagen-gelatin, caramelization | ✅ |
+| poulet-saute-chasseur | 猎人酱煎焖鸡 | 菜谱 | maillard-reaction, protein-coagulation | ✅ |
+| carre-dagneau-persille | 香草面包糠烤羊排 | 菜谱 | maillard-reaction, protein-coagulation | ✅ |
