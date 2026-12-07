@@ -114,3 +114,8 @@ slug 一旦发布就不改。✅ = 已发布。
 | navarin-dagneau | 春蔬炖羊肉 | 菜谱 | collagen-gelatin, caramelization | ✅ |
 | poulet-saute-chasseur | 猎人酱煎焖鸡 | 菜谱 | maillard-reaction, protein-coagulation | ✅ |
 | carre-dagneau-persille | 香草面包糠烤羊排 | 菜谱 | maillard-reaction, protein-coagulation | ✅ |
+| truite-aux-amandes | 杏仁黄油煎鳟鱼 | 菜谱 | maillard-reaction, protein-coagulation | ✅ |
+| bouillabaisse | 马赛鱼汤 | 菜谱 | emulsification, protein-coagulation | ✅ |
+| carbonade-flamande | 佛兰德啤酒炖牛肉 | 菜谱 | caramelization, collagen-gelatin | ✅ |
+| pate-de-campagne | 乡村肉酱冻 | 菜谱 | meat-paste, heat-transfer | ✅ |
+| coquilles-saint-jacques | 巴黎式焗扇贝 | 菜谱 | protein-coagulation, starch-gelatinization | ✅ |
