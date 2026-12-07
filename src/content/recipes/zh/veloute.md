@@ -32,7 +32,7 @@ sources:
 updated: 2026-11-22
 ---
 
-*Velouté* 在法语里是“像天鹅绒”的意思：酱色乳白带一点象牙黄，入口顺滑，能在勺背挂上一层薄膜。它是 Escoffier 列出的五个母酱之一，和[贝夏美酱](/recipes/bechamel/)是近亲：贝夏美用牛奶，天鹅绒酱用白色高汤。
+*Velouté* 在法语里是“像天鹅绒”的意思：酱色乳白带一点象牙黄，入口顺滑，能在勺背挂上一层薄膜。它是 Escoffier 列出的五个母酱之一，和[贝夏美酱](/recipes/bechamel/)是近亲：贝夏美用牛奶，天鹅绒酱用[白色高汤](/recipes/fond-blanc-de-volaille/)。
 
 酱变稠靠两样东西。roux 里的面粉遇到热汤，淀粉吸水膨胀，见[淀粉糊化](/principles/starch-gelatinization/)；高汤里熬出来的明胶再给酱添一层黏滑，见[胶原与明胶](/principles/collagen-gelatin/)。这些用量煮好约 400 ml。
 

@@ -97,3 +97,14 @@ slug 一旦发布就不改。✅ = 已发布。
 | croccante | 杏仁脆糖 | 菜谱 | italian | 焦糖化页意大利条目提到；示范 sugar-syrup |
 | crema-pasticcera | 意式卡仕达酱 | 菜谱 | italian | 意式海绵蛋糕页提到的夹馅；淀粉让蛋奶酱经得起火 |
 | chirashi-zushi | 散寿司 | 菜谱 | japanese | 酸页和寿司醋饭页提到，没有菜谱 |
+
+## 第九批：法餐基础组件与经典菜（2026-12-07）
+
+对照法式厨艺课程的常见菜单补缺口：先补站里缺的高汤和清汤（天鹅绒酱、半釉汁等页面原本依赖它们），再补经典菜。按 Escoffier《Le Guide culinaire》、Child《Mastering the Art of French Cooking》和核实过的网页写，用量和做法用自己的话重写。原理沿用胶原与明胶、蛋白质凝固、乳化等已有页面，没有新开原理页。没有封面、步骤图和营养数据。
+
+| slug | 标题 | 类型 | 主要原理 | 状态 |
+|---|---|---|---|---|
+| fond-blanc-de-volaille | 白色鸡高汤 | 基础 | collagen-gelatin, protein-coagulation | ✅ |
+| fond-brun | 褐色牛骨高汤 | 基础 | maillard-reaction, collagen-gelatin | ✅ |
+| fumet-de-poisson | 鱼高汤 | 基础 | protein-coagulation, collagen-gelatin | ✅ |
+| consomme | 法式清汤 | 基础 | protein-coagulation | ✅ |

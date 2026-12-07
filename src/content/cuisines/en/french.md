@@ -10,7 +10,7 @@ translated: 2026-10-01
 
 ## Stock (*fond*) is the base of a sauce
 
-In French, *fond* means "base", and stocks are called *fonds de cuisine*, "the foundations of the kitchen". White stock is made by simmering raw bones directly; brown stock first roasts the bones and vegetables until browned, then simmers them in water. As the stock simmers, the collagen in the bones turns into [gelatin](/principles/collagen-gelatin/), which is why a good stock sets to a jelly when it cools. When you reduce it, this gelatin is mostly what lets a sauce cling and shine.
+In French, *fond* means "base", and stocks are called *fonds de cuisine*, "the foundations of the kitchen". [White stock](/recipes/fond-blanc-de-volaille/) is made by simmering raw bones directly; [brown stock](/recipes/fond-brun/) first roasts the bones and vegetables until browned, then simmers them in water. As the stock simmers, the collagen in the bones turns into [gelatin](/principles/collagen-gelatin/), which is why a good stock sets to a jelly when it cools. When you reduce it, this gelatin is mostly what lets a sauce cling and shine.
 
 ## The browned bits in the pan are ready-made flavour
 

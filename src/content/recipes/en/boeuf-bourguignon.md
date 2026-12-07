@@ -31,7 +31,7 @@ ingredients:
 translated: 2026-09-30
 ---
 
-Beef bourguignon (*bœuf bourguignon*) puts browned beef into red wine and stock for a long, slow stew, and is finished with pearl onions and mushrooms. The pieces of beef should come apart easily with a fork, and the sauce should coat the back of a spoon in a thin layer.
+Beef bourguignon (*bœuf bourguignon*) puts browned beef into red wine and [stock](/recipes/fond-brun/) for a long, slow stew, and is finished with pearl onions and mushrooms. The pieces of beef should come apart easily with a fork, and the sauce should coat the back of a spoon in a thin layer.
 
 The dish rests on two things. The [Maillard reaction](/principles/maillard-reaction/) when you brown the meat gives a roasted aroma. In the moist, slow heat of the stew, the [collagen in the connective tissue gradually turns to gelatin](/principles/collagen-gelatin/), and the meat softens. Chuck is rich in connective tissue, which is why it suits this kind of stew. The wine gives acidity and aroma; how tender the meat gets depends on how long it stews.
 

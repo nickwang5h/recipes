@@ -23,7 +23,7 @@ ingredients:
 translated: 2026-09-30
 ---
 
-French onion soup (*Soupe à l'oignon gratinée*) is built on browned onions and beef stock. Toasted bread goes on top of the soup, is covered with cheese and is baked until it gratinées. The top is crisp, the layer below soaks up the soup, and the onions leave sweetness and a deep roasted flavour.
+French onion soup (*Soupe à l'oignon gratinée*) is built on browned onions and [beef stock](/recipes/fond-brun/). Toasted bread goes on top of the soup, is covered with cheese and is baked until it gratinées. The top is crisp, the layer below soaks up the soup, and the onions leave sweetness and a deep roasted flavour.
 
 **Browning sets the depth of the soup.** The onions must first release their water and soften before they take on colour easily. The colour comes from both [caramelization](/principles/caramelization/), in which sugar takes part, and the [Maillard reaction](/principles/maillard-reaction/), in which sugar reacts with amino compounds. The brown film on the bottom of the pot is part of the flavour too, so scrape it back into the soup when you add the stock.
 

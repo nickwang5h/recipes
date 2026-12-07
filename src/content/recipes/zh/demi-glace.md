@@ -42,7 +42,7 @@ sources:
 updated: 2026-10-01
 ---
 
-*Demi-glace* 是法式褐色酱汁的底料，浓、亮、挂勺，肉香很足。做法是先用棕高汤、棕色面糊和香味蔬菜做成 espagnole，再把它和等量的棕高汤一起收到一半，约得 500 ml。棕高汤要事先熬好。
+*Demi-glace* 是法式褐色酱汁的底料，浓、亮、挂勺，肉香很足。做法是先用棕高汤、棕色面糊和香味蔬菜做成 espagnole，再把它和等量的棕高汤一起收到一半，约得 500 ml。[棕高汤](/recipes/fond-brun/)要事先熬好。
 
 酱的黏滑来自棕高汤里的[明胶](/principles/collagen-gelatin/)，炒过的面粉再靠[淀粉糊化](/principles/starch-gelatinization/)帮酱挂在勺上。肉骨烤出的褐色和香味来自[美拉德反应](/principles/maillard-reaction/)。所以高汤本身要有胶质和肉香；淡薄的盒装汤收干，做不出同样的质地。成品可以分装冷冻，做肉类酱汁时取用。
 

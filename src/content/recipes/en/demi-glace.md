@@ -25,7 +25,7 @@ ingredients:
 translated: 2026-10-01
 ---
 
-*Demi-glace* is the base of French brown sauces: rich, glossy, spoon-coating and full of meat flavour. First make an espagnole from brown stock, brown roux and aromatic vegetables, then reduce it by half with an equal amount of brown stock, to about 500 ml. The brown stock must be made beforehand.
+*Demi-glace* is the base of French brown sauces: rich, glossy, spoon-coating and full of meat flavour. First make an espagnole from brown stock, brown roux and aromatic vegetables, then reduce it by half with an equal amount of brown stock, to about 500 ml. The [brown stock](/recipes/fond-brun/) must be made beforehand.
 
 The sauce's silkiness comes from the [gelatin](/principles/collagen-gelatin/) in the brown stock, and the toasted flour helps the sauce cling to a spoon through [starch gelatinization](/principles/starch-gelatinization/). The browning and aroma of the roasted bones come from the [Maillard reaction](/principles/maillard-reaction/). So the stock itself needs both gelatin and meaty flavour; thin boxed stock reduced to a small volume will not give the same texture. The finished sauce can be portioned and frozen, and used for meat sauces.
 

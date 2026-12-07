@@ -19,7 +19,7 @@ ingredients:
 translated: 2026-11-22
 ---
 
-*Velouté* means "velvety" in French: the sauce is milky white with a hint of ivory, smooth in the mouth, and it leaves a thin film on the back of a spoon. It is one of the five mother sauces Escoffier listed, and a close relative of [béchamel](/recipes/bechamel/): béchamel uses milk, velouté uses white stock.
+*Velouté* means "velvety" in French: the sauce is milky white with a hint of ivory, smooth in the mouth, and it leaves a thin film on the back of a spoon. It is one of the five mother sauces Escoffier listed, and a close relative of [béchamel](/recipes/bechamel/): béchamel uses milk, velouté uses [white stock](/recipes/fond-blanc-de-volaille/).
 
 Two things thicken it. When the flour in the roux meets hot liquid, its starch takes up water and swells (see [starch gelatinization](/principles/starch-gelatinization/)); the gelatin drawn out of the bones into the stock adds a further silky body (see [collagen and gelatin](/principles/collagen-gelatin/)). This makes about 400 ml.
 

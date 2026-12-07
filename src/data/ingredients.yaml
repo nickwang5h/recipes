@@ -630,3 +630,15 @@
 - { id: kiriboshi-daikon, zh: 干萝卜丝, aliases: [切干萝卜, 切り干し大根, 切干大根, Kiriboshi daikon, 日式萝卜丝干], en: Kiriboshi daikon / Dried shredded daikon radish (unseasoned), kind: dried, where: asian, pantry: true, substitutes: [] }
 - { id: green-tea, zh: 绿茶, aliases: [龙井, 龙井茶, 西湖龙井, Longjing, Dragon Well tea], en: Chinese green tea (loose leaf; Longjing / Dragon Well), kind: dried, where: asian, pantry: true, substitutes: [] }
 - { id: kanpyo, zh: 干瓢, aliases: [葫芦干, かんぴょう, Kanpyo], en: Kanpyo (dried gourd strips), kind: dried, where: asian, pantry: true, substitutes: [] }
+
+# ---------- 法餐基础组件与经典菜（2026-12） ----------
+- { id: beef-bones, zh: 牛骨, aliases: [牛棒骨, 牛筒骨, 小牛骨], en: Beef soup bones (knuckle / neck) or veal bones, kind: meat, where: mainstream, substitutes: [beef-marrow] }
+- { id: fish-bones, zh: 鱼骨, aliases: [鱼架, 鱼骨架], en: Fish frames / fish bones (lean white fish), kind: seafood, where: specialty, substitutes: [fish-head] }
+- { id: fish-stock, zh: 鱼高汤, aliases: [鱼汤, fumet], en: Fish stock / seafood stock, kind: seasoning, where: mainstream, substitutes: [chicken-stock] }
+- { id: trout, zh: 鳟鱼, aliases: [虹鳟, 虹鳟鱼], en: Rainbow trout (whole or fillets), kind: seafood, where: mainstream }
+- { id: cod, zh: 鳕鱼, aliases: [鳕鱼柳, 黑线鳕], en: Cod or haddock fillets, kind: seafood, where: mainstream }
+- { id: lamb-rack, zh: 法式羊排, aliases: [整扇羊排, 羊肋排架], en: Frenched rack of lamb, kind: meat, where: mainstream }
+- { id: pork-fatback, zh: 猪背膘, aliases: [肥膘, 猪肥膘], en: Pork fatback, kind: meat, where: asian, substitutes: [pork-belly] }
+- { id: fennel-bulb, zh: 球茎茴香, aliases: [茴香头, 茴香球茎], en: Fennel bulb, kind: vegetable, where: mainstream, substitutes: [celery] }
+- { id: orange, zh: 橙子, aliases: [橙, 橙皮, 脐橙], en: Navel oranges, kind: fruit, where: mainstream }
+- { id: dark-ale, zh: 深色艾尔啤酒, aliases: [比利时棕色啤酒, 棕色艾尔], en: Belgian brown ale / dark ale, kind: alcohol, where: mainstream, substitutes: [beer] }

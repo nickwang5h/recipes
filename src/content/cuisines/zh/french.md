@@ -14,7 +14,7 @@ order: 2
 
 ## 高汤（fond）是酱汁的底
 
-*fond* 在法语里是“底”的意思，高汤因此叫 *fonds de cuisine*，“厨房的底子”。白色高汤用生骨头直接煮；褐色高汤先把骨头和蔬菜烤到褐色，再加水熬。熬的时候，骨头里的胶原转成[明胶](/principles/collagen-gelatin/)，所以好高汤冷了会凝成冻。收汁后酱汁能挂住、发亮，靠的主要就是这些明胶。
+*fond* 在法语里是“底”的意思，高汤因此叫 *fonds de cuisine*，“厨房的底子”。[白色高汤](/recipes/fond-blanc-de-volaille/)用生骨头直接煮；[褐色高汤](/recipes/fond-brun/)先把骨头和蔬菜烤到褐色，再加水熬。熬的时候，骨头里的胶原转成[明胶](/principles/collagen-gelatin/)，所以好高汤冷了会凝成冻。收汁后酱汁能挂住、发亮，靠的主要就是这些明胶。
 
 ## 锅底的褐渣是现成的味道
 
