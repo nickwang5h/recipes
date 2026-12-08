@@ -642,3 +642,6 @@
 - { id: fennel-bulb, zh: 球茎茴香, aliases: [茴香头, 茴香球茎], en: Fennel bulb, kind: vegetable, where: mainstream, substitutes: [celery] }
 - { id: orange, zh: 橙子, aliases: [橙, 橙皮, 脐橙], en: Navel oranges, kind: fruit, where: mainstream }
 - { id: dark-ale, zh: 深色艾尔啤酒, aliases: [比利时棕色啤酒, 棕色艾尔], en: Belgian brown ale / dark ale, kind: alcohol, where: mainstream, substitutes: [beer] }
+
+# ---------- 法餐课程补缺（第十批，2026-12） ----------
+- { id: globe-artichoke, zh: 洋蓟, aliases: [朝鲜蓟, 大洋蓟, 球洋蓟, artichaut], en: Globe artichokes (large), kind: vegetable, where: mainstream, substitutes: [baby-artichoke] }

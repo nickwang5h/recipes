@@ -119,3 +119,21 @@ slug 一旦发布就不改。✅ = 已发布。
 | carbonade-flamande | 佛兰德啤酒炖牛肉 | 菜谱 | caramelization, collagen-gelatin | ✅ |
 | pate-de-campagne | 乡村肉酱冻 | 菜谱 | meat-paste, heat-transfer | ✅ |
 | coquilles-saint-jacques | 巴黎式焗扇贝 | 菜谱 | protein-coagulation, starch-gelatinization | ✅ |
+
+## 第十批：法式厨艺课程对照补缺（2026-12-07）
+
+对照法式厨艺课程里出现、站里还缺的菜，按难度分批补齐：先是蔬菜、汤和基础组件，再到鱼、蛋和土豆，然后是禽肉和炖菜、甜点，最后是面团和酥皮。按 Escoffier《Le Guide culinaire》（法文原版在 Wikisource，1907 年英译本在 Gutenberg）和核实过的网页写，用量和做法用自己的话重写。新开原理页“酶促褐变”。没有封面、步骤图和营养数据。
+
+| slug | 标题 | 类型 | 主要原理 | 状态 |
+|---|---|---|---|---|
+| enzymatic-browning | 酶促褐变 | 原理 | — | ✅ |
+| tomates-concassees | 番茄碎与葡式番茄底 | 基础 | blanching, acid | ✅ |
+| duxelles | 蘑菇末酱 | 基础 | knife-work, maillard-reaction | ✅ |
+| sauce-tomate | 法式番茄母酱 | 基础 | starch-gelatinization, umami | ✅ |
+| fonds-dartichaut | 削洋蓟心 | 基础 | enzymatic-browning, acid | ✅ |
+| potage-cultivateur | 农家蔬菜汤 | 菜谱 | knife-work, aromatics | ✅ |
+| legumes-a-la-grecque | 希腊式腌煮蔬菜 | 菜谱 | aromatics, acid | ✅ |
+| laitues-braisees | 焖生菜 | 菜谱 | blanching, collagen-gelatin | ✅ |
+| pommes-fondantes | 黄油高汤焖土豆 | 菜谱 | maillard-reaction, starch-gelatinization | ✅ |
+| potage-conti | 扁豆泥浓汤 | 菜谱 | starch-gelatinization | ✅ |
+| veloute-du-barry | 花椰菜奶油浓汤 | 菜谱 | starch-gelatinization, protein-coagulation | ✅ |

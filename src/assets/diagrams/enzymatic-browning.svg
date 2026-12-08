@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-labelledby="t d" data-narrow="340 560">
+  <title id="t">切面变褐的三步，和每一步的拦法</title>
+  <desc id="d">三个方框从左到右：切开后细胞破裂，酶和酚类碰面；多酚氧化酶借氧把酚类氧化成醌；醌自己聚合成褐色色素。方框下方分别标出泡水隔氧、加酸、加热让酶失活。</desc>
+  <style>
+    .bg { fill: var(--surface, #e9e5dc); }
+    .box { fill: none; stroke: var(--text, #24221e); stroke-width: 1.5; }
+    .brown { fill: #8a5a2b; }
+    .cut { fill: #e8dcb0; }
+    .label { font: 15px "Source Han Sans SC", "PingFang SC", sans-serif; fill: var(--text, #24221e); }
+    .muted { fill: var(--muted, #625d53); font-size: 13px; }
+    .stop { fill: var(--primary, #b83e30); font-size: 13px; }
+    .arrow { stroke: var(--text, #24221e); stroke-width: 2; fill: none; }
+  </style>
+  <rect class="bg" width="600" height="330" rx="12"/>
+  <g class="lead">
+    <text class="label" x="300" y="36" text-anchor="middle">酶、酚类、氧气三样碰在一起，切面才会变褐</text>
+  </g>
+
+  <!-- Wide: three columns, left to right. Phone: the columns stack, arrows point down. -->
+  <g data-narrow="-12 -50">
+    <rect class="box" x="24" y="64" width="176" height="104" rx="8"/>
+    <rect class="cut" x="40" y="80" width="24" height="24" rx="4"/>
+    <text class="label" x="74" y="98">切开</text>
+    <text class="label muted" x="40" y="130">细胞破裂，酶和</text>
+    <text class="label muted" x="40" y="150">酚类碰面</text>
+    <text class="label stop" x="24" y="196">拦法：切好马上泡水，</text>
+    <text class="label stop" x="24" y="216">隔开空气</text>
+  </g>
+  <path class="arrow wide-only" d="M204 116 H216 M210 110 L216 116 L210 122"/>
+
+  <g data-narrow="-208 142">
+    <rect class="box" x="220" y="64" width="176" height="104" rx="8"/>
+    <text class="label" x="236" y="98">酶借氧气氧化酚类</text>
+    <text class="label muted" x="236" y="130">多酚氧化酶（含铜）</text>
+    <text class="label muted" x="236" y="150">把酚类变成醌</text>
+    <text class="label stop" x="220" y="196">拦法：加酸让酶变慢；</text>
+    <text class="label stop" x="220" y="216">焯水加热让酶失活</text>
+  </g>
+  <path class="arrow wide-only" d="M400 116 H412 M406 110 L412 116 L406 122"/>
+
+  <g data-narrow="-404 332">
+    <rect class="box" x="416" y="64" width="160" height="104" rx="8"/>
+    <rect class="brown" x="432" y="80" width="24" height="24" rx="4"/>
+    <text class="label" x="466" y="98">变褐</text>
+    <text class="label muted" x="432" y="130">醌不用酶，自己连</text>
+    <text class="label muted" x="432" y="150">成褐色色素</text>
+    <text class="label stop" x="416" y="196">已经变褐的：</text>
+    <text class="label stop" x="416" y="216">削掉一层</text>
+  </g>
+
+  <g class="narrow-only">
+    <path class="arrow" d="M100 176 V200 M94 194 L100 200 L106 194"/>
+    <path class="arrow" d="M100 366 V390 M94 384 L100 390 L106 384"/>
+  </g>
+
+  <g class="notes">
+    <text class="label muted" x="300" y="270" text-anchor="middle">美拉德反应和焦糖化要高温；酶促褐变在室温就发生，加热反而让它停下</text>
+    <text class="label muted" x="300" y="294" text-anchor="middle">维生素 C（抗坏血酸）防褐变比柠檬汁更有效</text>
+  </g>
+</svg>

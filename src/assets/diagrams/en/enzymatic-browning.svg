@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-labelledby="t d" data-narrow="340 560">
+  <title id="t">Three steps to a brown cut surface, and how to stop each</title>
+  <desc id="d">Three boxes, left to right: cutting breaks cells so enzyme and phenolics meet; polyphenol oxidase uses oxygen to oxidise the phenolics to quinones; the quinones join up by themselves into brown pigments. Under the boxes: soak in water to keep air out, add acid, heat to inactivate the enzyme.</desc>
+  <style>
+    .bg { fill: var(--surface, #e9e5dc); }
+    .box { fill: none; stroke: var(--text, #24221e); stroke-width: 1.5; }
+    .brown { fill: #8a5a2b; }
+    .cut { fill: #e8dcb0; }
+    .label { font: 15px "Helvetica Neue", Arial, "Source Han Sans SC", sans-serif; fill: var(--text, #24221e); }
+    .muted { fill: var(--muted, #625d53); font-size: 13px; }
+    .stop { fill: var(--primary, #b83e30); font-size: 13px; }
+    .arrow { stroke: var(--text, #24221e); stroke-width: 2; fill: none; }
+  </style>
+  <rect class="bg" width="600" height="330" rx="12"/>
+  <g class="lead">
+    <text class="label" x="300" y="36" text-anchor="middle">A cut surface browns only when enzyme, phenolics and oxygen meet</text>
+  </g>
+
+  <!-- Wide: three columns, left to right. Phone: the columns stack, arrows point down. -->
+  <g data-narrow="-12 -50">
+    <rect class="box" x="24" y="64" width="176" height="104" rx="8"/>
+    <rect class="cut" x="40" y="80" width="24" height="24" rx="4"/>
+    <text class="label" x="74" y="98">Cut</text>
+    <text class="label muted" x="40" y="130">Cells break; enzyme</text>
+    <text class="label muted" x="40" y="150">meets phenolics</text>
+    <text class="label stop" x="24" y="196">Stop it: into water</text>
+    <text class="label stop" x="24" y="216">at once, away from air</text>
+  </g>
+  <path class="arrow wide-only" d="M204 116 H216 M210 110 L216 116 L210 122"/>
+
+  <g data-narrow="-208 142">
+    <rect class="box" x="220" y="64" width="176" height="104" rx="8"/>
+    <text class="label" x="236" y="98">Enzyme + oxygen</text>
+    <text class="label muted" x="236" y="130">Polyphenol oxidase</text>
+    <text class="label muted" x="236" y="150">(copper) makes quinones</text>
+    <text class="label stop" x="220" y="196">Stop it: acid slows it;</text>
+    <text class="label stop" x="220" y="216">blanching kills it</text>
+  </g>
+  <path class="arrow wide-only" d="M400 116 H412 M406 110 L412 116 L406 122"/>
+
+  <g data-narrow="-404 332">
+    <rect class="box" x="416" y="64" width="160" height="104" rx="8"/>
+    <rect class="brown" x="432" y="80" width="24" height="24" rx="4"/>
+    <text class="label" x="466" y="98">Brown</text>
+    <text class="label muted" x="432" y="130">Quinones link up on</text>
+    <text class="label muted" x="432" y="150">their own into pigment</text>
+    <text class="label stop" x="416" y="196">Already brown:</text>
+    <text class="label stop" x="416" y="216">pare off a thin layer</text>
+  </g>
+
+  <g class="narrow-only">
+    <path class="arrow" d="M100 176 V200 M94 194 L100 200 L106 194"/>
+    <path class="arrow" d="M100 366 V390 M94 384 L100 390 L106 384"/>
+  </g>
+
+  <g class="notes">
+    <text class="label muted" x="300" y="270" text-anchor="middle">Maillard browning needs high heat; this needs none, and heat stops it</text>
+    <text class="label muted" x="300" y="294" text-anchor="middle">Vitamin C (ascorbic acid) works better than lemon juice</text>
+  </g>
+</svg>

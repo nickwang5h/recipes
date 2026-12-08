@@ -25,7 +25,7 @@ Carême was the first to sort French sauces into a few large families. In *Le Gu
 | [Béchamel](/recipes/bechamel/) | Milk | White roux |
 | [Velouté](/recipes/veloute/) | White stock | Blond roux |
 | Espagnole | Brown stock | Brown roux |
-| Sauce tomate | Tomato | Reduction (traditionally also roux) |
+| [Sauce tomate](/recipes/sauce-tomate/) | Tomato | Reduction (traditionally also roux) |
 | [Hollandaise](/recipes/hollandaise/) | Butter | Egg yolk emulsion |
 
 Each mother sauce takes different additions to give dozens of daughter sauces. So learning French sauces is really learning the few ways of thickening behind this table.
