@@ -1297,6 +1297,24 @@
       "name": "Grains, wheat flour, white, cake flour",
       "estimated": false
     },
+    "calvados": {
+      "per100g": {
+        "kcal": 231,
+        "protein": 0,
+        "fat": 0,
+        "satfat": 0,
+        "carb": 0,
+        "sugar": 0,
+        "fiber": 0,
+        "sodium": 1
+      },
+      "grams": {},
+      "density": 0.94,
+      "safety": "none",
+      "food": null,
+      "name": null,
+      "estimated": true
+    },
     "candied-winter-melon": {
       "per100g": {
         "kcal": 322.0,
@@ -1721,7 +1739,7 @@
       "grams": {
         "根": 0.5
       },
-      "density": null,
+      "density": 0.2,
       "safety": "none",
       "food": null,
       "name": null,
@@ -1830,7 +1848,9 @@
         "fiber": 0.0,
         "sodium": 45.0
       },
-      "grams": {},
+      "grams": {
+        "块": 180
+      },
       "density": null,
       "safety": "poultry",
       "food": 841,
@@ -3375,6 +3395,24 @@
       "name": "Longan, dried",
       "estimated": false
     },
+    "dried-morels": {
+      "per100g": {
+        "kcal": 269,
+        "protein": 27,
+        "fat": 4.9,
+        "satfat": 0.6,
+        "carb": 44.2,
+        "sugar": 5.2,
+        "fiber": 24.3,
+        "sodium": 182
+      },
+      "grams": {},
+      "density": null,
+      "safety": "none",
+      "food": null,
+      "name": null,
+      "estimated": true
+    },
     "dried-osmanthus": {
       "per100g": {
         "kcal": 280,
@@ -3471,6 +3509,24 @@
       "name": null,
       "estimated": true
     },
+    "dry-cider": {
+      "per100g": {
+        "kcal": 38,
+        "protein": 0,
+        "fat": 0,
+        "satfat": 0,
+        "carb": 2.5,
+        "sugar": 2,
+        "fiber": 0,
+        "sodium": 5
+      },
+      "grams": {},
+      "density": 1.0,
+      "safety": "none",
+      "food": null,
+      "name": null,
+      "estimated": true
+    },
     "dry-red-wine": {
       "per100g": {
         "kcal": 85.0,
@@ -3537,7 +3593,8 @@
         "sodium": 63.0
       },
       "grams": {
-        "个": 180
+        "个": 180,
+        "只": 1500
       },
       "density": null,
       "safety": "poultry",
@@ -3785,7 +3842,9 @@
         "fiber": 3.1,
         "sodium": 52.0
       },
-      "grams": {},
+      "grams": {
+        "个": 300
+      },
       "density": null,
       "safety": "none",
       "food": 2350,
@@ -4534,6 +4593,26 @@
       "name": "Beans, mung, long rice (chinese noodles), dehydrated",
       "estimated": false
     },
+    "globe-artichoke": {
+      "per100g": {
+        "kcal": 47.0,
+        "protein": 3.27,
+        "fat": 0.15,
+        "satfat": 0.036,
+        "carb": 10.51,
+        "sugar": null,
+        "fiber": 4.6,
+        "sodium": 94.0
+      },
+      "grams": {
+        "个": 162
+      },
+      "density": null,
+      "safety": "none",
+      "food": 2364,
+      "name": "Artichoke (Globe, French), raw",
+      "estimated": false
+    },
     "glutinous-rice": {
       "per100g": {
         "kcal": 370.0,
@@ -4662,6 +4741,24 @@
       "safety": "none",
       "food": 1714,
       "name": "Grapefruit, pink, red or white, all areas, raw",
+      "estimated": false
+    },
+    "grapes": {
+      "per100g": {
+        "kcal": 69.0,
+        "protein": 0.72,
+        "fat": 0.16,
+        "satfat": 0.054,
+        "carb": 18.1,
+        "sugar": 15.48,
+        "fiber": 1.2,
+        "sodium": 2.0
+      },
+      "grams": {},
+      "density": null,
+      "safety": "none",
+      "food": 1718,
+      "name": "Grape, red or green (European type, such as Thompson seedless), adherent skin, raw",
       "estimated": false
     },
     "grass-carp": {
@@ -5765,7 +5862,8 @@
       },
       "grams": {
         "个": 58,
-        "片": 7
+        "片": 7,
+        "条": 2
       },
       "density": 1.031,
       "safety": "none",
@@ -6459,6 +6557,24 @@
       "safety": "none",
       "food": 2577,
       "name": "Nuts, mixed nuts, dry roasted with peanuts",
+      "estimated": false
+    },
+    "monkfish": {
+      "per100g": {
+        "kcal": 76.0,
+        "protein": 14.48,
+        "fat": 1.52,
+        "satfat": 0.34,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 18.0
+      },
+      "grams": {},
+      "density": null,
+      "safety": "fish",
+      "food": 3201,
+      "name": "Fish, monkfish (goosefish, anglerfish), raw",
       "estimated": false
     },
     "mortadella": {
@@ -7603,7 +7719,9 @@
         "fiber": 0.0,
         "sodium": 54.0
       },
-      "grams": {},
+      "grams": {
+        "条": 400
+      },
       "density": null,
       "safety": "pork",
       "food": 1931,
@@ -7781,6 +7899,26 @@
       "name": "Cheese, provolone",
       "estimated": false
     },
+    "prunes": {
+      "per100g": {
+        "kcal": 241.0,
+        "protein": 2.18,
+        "fat": 0.38,
+        "satfat": 0.088,
+        "carb": 63.88,
+        "sugar": 38.13,
+        "fiber": 7.2,
+        "sodium": 2.0
+      },
+      "grams": {
+        "个": 9.5
+      },
+      "density": null,
+      "safety": "none",
+      "food": 1742,
+      "name": "Prune, dried, uncooked",
+      "estimated": false
+    },
     "pumpkin": {
       "per100g": {
         "kcal": 34.0,
@@ -7815,6 +7953,26 @@
       "safety": "none",
       "food": 6189,
       "name": "Sweet potato, flour",
+      "estimated": false
+    },
+    "quail": {
+      "per100g": {
+        "kcal": 192.0,
+        "protein": 19.63,
+        "fat": 12.05,
+        "satfat": 3.38,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 53.0
+      },
+      "grams": {
+        "只": 109
+      },
+      "density": null,
+      "safety": "poultry",
+      "food": 680,
+      "name": "Quail, meat and skin, raw",
       "estimated": false
     },
     "rabbit": {
@@ -8560,7 +8718,9 @@
         "fiber": 3.1,
         "sodium": 28.0
       },
-      "grams": {},
+      "grams": {
+        "个": 1200
+      },
       "density": null,
       "safety": "none",
       "food": 2036,
@@ -9126,6 +9286,24 @@
       "safety": "none",
       "food": 4460,
       "name": "Pasta, Japanese noodles, soba, dry",
+      "estimated": false
+    },
+    "sole-fillets": {
+      "per100g": {
+        "kcal": 70.0,
+        "protein": 12.41,
+        "fat": 1.93,
+        "satfat": 0.441,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 296.0
+      },
+      "grams": {},
+      "density": null,
+      "safety": "fish",
+      "food": 3216,
+      "name": "Fish, flatfish (flounder or sole or plaice), raw",
       "estimated": false
     },
     "solomon-seal": {
@@ -10920,6 +11098,26 @@
       "name": null,
       "estimated": true
     },
+    "whiting": {
+      "per100g": {
+        "kcal": 90.0,
+        "protein": 18.31,
+        "fat": 1.31,
+        "satfat": 0.247,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 72.0
+      },
+      "grams": {
+        "条": 150
+      },
+      "density": null,
+      "safety": "fish",
+      "food": 3089,
+      "name": "Fish, hake (whiting), mixed species, raw",
+      "estimated": false
+    },
     "whole-chicken": {
       "per100g": {
         "kcal": 215.0,
@@ -11256,6 +11454,14 @@
       },
       "raw": []
     },
+    "agneau-champvallon": {
+      "eaten": {
+        "0-0": 0.75,
+        "1-3": 0,
+        "1-4": 0
+      },
+      "raw": []
+    },
     "andong-jjimdak": {
       "eaten": {
         "0-0": 0.7,
@@ -11460,6 +11666,14 @@
       "eaten": {
         "0-2": 0.1,
         "1-8": 0.15
+      },
+      "raw": []
+    },
+    "billy-by": {
+      "eaten": {
+        "0-0": 0.25,
+        "0-2": 0.1,
+        "0-4": 0
       },
       "raw": []
     },
@@ -11726,9 +11940,26 @@
       },
       "raw": []
     },
+    "cailles-aux-raisins": {
+      "eaten": {
+        "0-0": 0.7,
+        "0-3": 0.3,
+        "1-3": 0.95
+      },
+      "raw": []
+    },
     "cake-sale": {
       "eaten": {
         "0-5": 0.8
+      },
+      "raw": []
+    },
+    "canard-aux-navets": {
+      "eaten": {
+        "0-0": 0.55,
+        "0-3": 0.3,
+        "1-3": 0,
+        "1-4": 0
       },
       "raw": []
     },
@@ -12091,6 +12322,18 @@
       },
       "raw": []
     },
+    "chou-farci": {
+      "eaten": {
+        "0-0": 0.9,
+        "0-1": 0.02,
+        "2-0": 0.1,
+        "2-1": 0.1,
+        "2-2": 0.15,
+        "2-4": 0.05,
+        "2-5": 0.02
+      },
+      "raw": []
+    },
     "chukadon": {
       "eaten": {
         "0-7": 0.9,
@@ -12104,6 +12347,21 @@
     "chun-bing": {
       "eaten": {
         "0-4": 0.5
+      },
+      "raw": []
+    },
+    "civet-de-lapin": {
+      "eaten": {
+        "0-0": 0.7,
+        "0-1": 0.1,
+        "0-2": 0.1,
+        "0-3": 0,
+        "0-4": 0.3,
+        "0-5": 0.1,
+        "1-2": 0.2,
+        "1-5": 0.1,
+        "1-6": 0,
+        "1-7": 0
       },
       "raw": []
     },
@@ -12431,6 +12689,16 @@
       },
       "raw": []
     },
+    "daube-provencale": {
+      "eaten": {
+        "1-0": 0.8,
+        "1-7": 0,
+        "1-8": 0,
+        "1-9": 0,
+        "1-10": 0
+      },
+      "raw": []
+    },
     "demi-glace": {
       "eaten": {
         "0-1": 0.75,
@@ -12587,6 +12855,12 @@
       },
       "raw": []
     },
+    "duxelles": {
+      "eaten": {
+        "0-0": 0.8
+      },
+      "raw": []
+    },
     "egg-fried-rice": {
       "eaten": {},
       "raw": []
@@ -12594,6 +12868,14 @@
     "eomuk-bokkeum": {
       "eaten": {
         "0-7": 0.01
+      },
+      "raw": []
+    },
+    "escalope-aux-morilles": {
+      "eaten": {
+        "0-1": 0.9,
+        "1-3": 0.5,
+        "1-4": 0.5
       },
       "raw": []
     },
@@ -12684,6 +12966,17 @@
       },
       "raw": []
     },
+    "fonds-dartichaut": {
+      "eaten": {
+        "0-0": 0.2,
+        "0-1": 0.03,
+        "1-0": 0.03,
+        "1-1": 0.03,
+        "1-2": 0.05,
+        "1-3": 0.05
+      },
+      "raw": []
+    },
     "french-omelette": {
       "eaten": {},
       "raw": [
@@ -12701,6 +12994,16 @@
         "1-1": 0.05
       },
       "raw": []
+    },
+    "fricassee-de-poulet": {
+      "eaten": {
+        "0-0": 0.7,
+        "0-6": 0,
+        "0-7": 0
+      },
+      "raw": [
+        "2-0"
+      ]
     },
     "frittata": {
       "eaten": {},
@@ -12946,6 +13249,12 @@
       "eaten": {
         "2-5": 0.94,
         "2-8": 0
+      },
+      "raw": []
+    },
+    "gnocchi-a-la-parisienne": {
+      "eaten": {
+        "0-7": 0.01
       },
       "raw": []
     },
@@ -14116,6 +14425,18 @@
       },
       "raw": []
     },
+    "laitues-braisees": {
+      "eaten": {
+        "0-0": 0.95,
+        "0-1": 0.5,
+        "1-1": 0.4,
+        "1-2": 0.1,
+        "1-3": 0.15,
+        "1-4": 0,
+        "1-5": 0
+      },
+      "raw": []
+    },
     "lan-cai-rou-mo-si-ji-dou": {
       "eaten": {
         "1-1": 0,
@@ -14180,6 +14501,13 @@
       },
       "raw": []
     },
+    "lapin-au-cidre": {
+      "eaten": {
+        "0-0": 0.7,
+        "1-4": 0.2
+      },
+      "raw": []
+    },
     "larb-moo": {
       "eaten": {},
       "raw": []
@@ -14187,6 +14515,20 @@
     "lasagne-alla-bolognese": {
       "eaten": {
         "2-5": 0.2
+      },
+      "raw": []
+    },
+    "legumes-a-la-grecque": {
+      "eaten": {
+        "1-0": 0.2,
+        "1-1": 0.25,
+        "1-2": 0.2,
+        "1-3": 0.2,
+        "1-4": 0.2,
+        "1-5": 0.2,
+        "1-6": 0.2,
+        "1-7": 0.05,
+        "1-8": 0
       },
       "raw": []
     },
@@ -14301,6 +14643,14 @@
         "1-1": 0.5,
         "2-0": 0.1,
         "2-3": 0.5
+      },
+      "raw": []
+    },
+    "lotte-sauce-crustaces": {
+      "eaten": {
+        "0-0": 0.5,
+        "0-1": 0.5,
+        "1-3": 0
       },
       "raw": []
     },
@@ -14470,6 +14820,19 @@
         "0-3": 0.1,
         "0-4": 0.1,
         "2-0": 0
+      },
+      "raw": []
+    },
+    "merlan-colbert": {
+      "eaten": {
+        "0-0": 0.7,
+        "0-3": 0.1,
+        "1-0": 0.5,
+        "1-1": 0.6,
+        "1-2": 0.6,
+        "1-3": 0.7,
+        "1-4": 0.1,
+        "2-1": 0.3
       },
       "raw": []
     },
@@ -14741,6 +15104,14 @@
         "1-3": 0
       },
       "raw": []
+    },
+    "oeufs-florentine": {
+      "eaten": {
+        "0-1": 0
+      },
+      "raw": [
+        "0-0"
+      ]
     },
     "oi-muchim": {
       "eaten": {
@@ -15076,6 +15447,10 @@
       },
       "raw": []
     },
+    "poisson-bercy": {
+      "eaten": {},
+      "raw": []
+    },
     "polenta": {
       "eaten": {
         "0-1": 0.85
@@ -15101,6 +15476,36 @@
       "eaten": {},
       "raw": []
     },
+    "pommes-anna": {
+      "eaten": {
+        "0-0": 0.85,
+        "0-1": 0.6
+      },
+      "raw": []
+    },
+    "pommes-dauphine": {
+      "eaten": {
+        "0-0": 0.9,
+        "0-4": 0.5,
+        "2-0": 0.1
+      },
+      "raw": []
+    },
+    "pommes-duchesse": {
+      "eaten": {
+        "0-1": 0.2,
+        "1-0": 0.5
+      },
+      "raw": []
+    },
+    "pommes-fondantes": {
+      "eaten": {
+        "0-0": 0.85,
+        "1-1": 0,
+        "1-2": 0.1
+      },
+      "raw": []
+    },
     "pommes-frites": {
       "eaten": {
         "0-0": 0.85,
@@ -15115,6 +15520,12 @@
       },
       "raw": []
     },
+    "porc-aux-pruneaux": {
+      "eaten": {
+        "2-2": 0.1
+      },
+      "raw": []
+    },
     "pot-au-feu": {
       "eaten": {
         "0-0": 0.95,
@@ -15126,6 +15537,24 @@
         "2-3": 0,
         "2-4": 0,
         "2-5": 0
+      },
+      "raw": []
+    },
+    "potage-conti": {
+      "eaten": {
+        "0-3": 0,
+        "0-4": 0,
+        "0-5": 0,
+        "0-6": 0,
+        "0-7": 0,
+        "1-0": 0.9,
+        "1-1": 0.85
+      },
+      "raw": []
+    },
+    "potage-cultivateur": {
+      "eaten": {
+        "1-1": 0.95
       },
       "raw": []
     },
@@ -15145,6 +15574,28 @@
         "1-3": 0.9,
         "1-5": 0.95,
         "1-9": 0
+      },
+      "raw": []
+    },
+    "poulet-en-cocotte-grand-mere": {
+      "eaten": {
+        "0-0": 0.7,
+        "0-3": 0.7,
+        "1-4": 0.7
+      },
+      "raw": []
+    },
+    "poulet-poche-sauce-supreme": {
+      "eaten": {
+        "0-0": 0.65,
+        "0-1": 0.4,
+        "0-2": 0,
+        "0-3": 0,
+        "0-4": 0,
+        "0-5": 0,
+        "0-6": 0,
+        "0-7": 0.05,
+        "1-2": 0.1
       },
       "raw": []
     },
@@ -15566,6 +16017,14 @@
       },
       "raw": []
     },
+    "sauce-tomate": {
+      "eaten": {
+        "0-4": 0,
+        "0-5": 0.5,
+        "1-0": 0.95
+      },
+      "raw": []
+    },
     "saucisses-aux-lentilles": {
       "eaten": {
         "1-4": 0,
@@ -15780,6 +16239,13 @@
     },
     "sogogi-muguk": {
       "eaten": {},
+      "raw": []
+    },
+    "sole-dieppoise": {
+      "eaten": {
+        "0-0": 0.25,
+        "0-1": 0
+      },
       "raw": []
     },
     "sole-meuniere": {
@@ -16271,6 +16737,13 @@
       },
       "raw": []
     },
+    "tomates-concassees": {
+      "eaten": {
+        "0-0": 0.667,
+        "0-1": 0
+      },
+      "raw": []
+    },
     "tomates-farcies": {
       "eaten": {
         "0-0": 0.75,
@@ -16377,6 +16850,20 @@
     "veloute": {
       "eaten": {
         "2-0": 0.1
+      },
+      "raw": []
+    },
+    "veloute-de-volaille": {
+      "eaten": {
+        "1-0": 0.2
+      },
+      "raw": [
+        "2-0"
+      ]
+    },
+    "veloute-du-barry": {
+      "eaten": {
+        "0-5": 0.2
       },
       "raw": []
     },
