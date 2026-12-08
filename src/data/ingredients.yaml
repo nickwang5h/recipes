@@ -654,3 +654,6 @@
 - { id: prunes, zh: 西梅干, aliases: [去核西梅, 西梅, 黑枣干, pruneaux], en: Pitted prunes (dried plums), kind: dried, where: mainstream, pantry: true }
 - { id: dry-cider, zh: 干型苹果酒, aliases: [苹果酒, 干苹果酒, cidre brut], en: Dry hard apple cider (cidre brut), kind: alcohol, where: mainstream, substitutes: [dry-white-wine] }
 - { id: calvados, zh: 卡尔瓦多斯苹果白兰地, aliases: [苹果白兰地, Calvados], en: Calvados (apple brandy), kind: alcohol, where: specialty, pantry: true, substitutes: [brandy] }
+- { id: raspberries, zh: 覆盆子, aliases: [树莓, 冷冻覆盆子, framboises], en: Raspberries (fresh or frozen), kind: fruit, where: mainstream, season: [7, 8, 9] }
+- { id: sliced-almonds, zh: 杏仁片, aliases: [扁桃仁片, 杏仁薄片, amandes effilées], en: Sliced (flaked) almonds, kind: other, where: mainstream, pantry: true, substitutes: [almond] }
+- { id: icing-sugar, zh: 糖粉, aliases: [细糖粉, 防潮糖粉], en: Icing sugar (powdered sugar), kind: seasoning, where: mainstream, pantry: true, substitutes: [sugar] }

@@ -24,7 +24,7 @@ ingredients:
 translated: 2026-10-01
 ---
 
-*Profiteroles* are a French dessert of small choux puffs filled with vanilla ice cream and covered with hot chocolate sauce. The shell is crisp and tender, with cold ice cream inside and warm sauce on top. The shells must cool completely first so the ice cream does not melt while filling, and the sauce goes on last. The recipe makes about 18, 3 per person.
+*Profiteroles* are a French dessert of small choux puffs filled with [vanilla ice cream](/recipes/creme-glacee-vanille/) and covered with hot chocolate sauce. The shell is crisp and tender, with cold ice cream inside and warm sauce on top. The shells must cool completely first so the ice cream does not melt while filling, and the sauce goes on last. The recipe makes about 18, 3 per person.
 
 The dough first scalds the flour into a mass, so the [starch gelatinizes](/principles/starch-gelatinization/); once the eggs are worked in, the batter becomes stretchy and can hold steam. In the oven, water turns to steam and pushes the inside open, and the [proteins in the egg and flour set with heat](/principles/protein-coagulation/), leaving the hollow. After the puffs rise they must keep baking for the shell to hold up.
 

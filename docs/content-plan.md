@@ -160,3 +160,12 @@ slug 一旦发布就不改。✅ = 已发布。
 | cailles-aux-raisins | 葡萄焖鹌鹑 | 菜谱 | maillard-reaction, heat-transfer | ✅ |
 | escalope-aux-morilles | 羊肚菌奶油酱小牛肉片 | 菜谱 | protein-coagulation, umami | ✅ |
 | chou-farci | 整颗酿卷心菜 | 菜谱 | meat-paste, blanching | ✅ |
+| freezing | 冷冻与冰晶 | 原理 | — | ✅ |
+| creme-glacee-vanille | 香草冰淇淋 | 菜谱 | freezing, protein-coagulation | ✅ |
+| souffle-glace-a-lorange | 冷冻橙子舒芙蕾 | 菜谱 | foams, sugar-syrup, freezing | ✅ |
+| bavarois-vanille | 香草巴伐利亚奶冻配覆盆子酱 | 菜谱 | collagen-gelatin, foams | ✅ |
+| poires-au-vin-rouge | 红酒炖梨 | 菜谱 | sugar-syrup, heat-transfer | ✅ |
+| tuiles-aux-amandes | 杏仁瓦片 | 菜谱 | sugar-syrup, maillard-reaction | ✅ |
+| charlotte-aux-pommes | 苹果夏洛特 | 菜谱 | maillard-reaction, heat-transfer | ✅ |
+| tarte-aux-pommes | 法式苹果挞 | 菜谱 | gluten, enzymatic-browning | ✅ |
+| tarte-au-sucre | 北法糖挞 | 菜谱 | gluten, leavening, caramelization | ✅ |

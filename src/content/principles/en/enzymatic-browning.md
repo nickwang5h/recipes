@@ -34,7 +34,7 @@ Cooked artichoke bottoms are left to cool in their liquid. Lifted out and left i
 ## Across cuisines
 
 - **Chinese**: lotus root darkens soon after cutting. For [stir-fried diced lotus root](/recipes/xiao-chao-ou-ding/) the pieces go into clear water as soon as they are cut and are only drained just before blanching. Blanching also inactivates the enzyme, so the lotus root stays white in the wok.
-- **French**: trimmed artichoke bottoms are rubbed with lemon, then cooked in a *blanc*. Sliced apples for a tart or an apple charlotte are often tossed with a little lemon juice before they are laid out.
+- **French**: trimmed artichoke bottoms are rubbed with lemon, then cooked in a *blanc*. Apple slices for a [French apple tart](/recipes/tarte-aux-pommes/) are tossed in lemon juice as soon as they are cut; apples for an [apple charlotte](/recipes/charlotte-aux-pommes/) go straight into the pan, where heat inactivates the enzyme.
 - **Italian**: for Rome's *carciofi alla romana*, artichokes are trimmed down to the tender heart and each goes straight into lemon water before being stuffed with herbs and braised.
 - **Japanese**: for [kinpira gobo](/recipes/kinpira-gobo/), the cut burdock strips soak in cold water until the water turns slightly brown, then the water is changed. Phenolics from the cut surfaces dissolve and brown in the water instead, and the strips stay paler.
 

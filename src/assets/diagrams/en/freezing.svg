@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-labelledby="t d" data-narrow="340 500">
+  <title id="t">Fast freezing makes many small crystals; slow freezing or thawing and refreezing makes a few large ones</title>
+  <desc id="d">Two magnified circles. Left: ice cream frozen fast while churned, with many small ice crystals and air bubbles spread through concentrated syrup, smooth to eat. Right: after slow freezing or repeated temperature swings, a few large ice crystals, coarse and icy to eat.</desc>
+  <style>
+    .bg { fill: var(--surface, #e9e5dc); }
+    .syrup { fill: #f3e7c9; stroke: var(--text, #24221e); stroke-width: 1.5; }
+    .ice { fill: #cfe3f2; stroke: #5b86a8; stroke-width: 1.2; }
+    .air { fill: var(--surface, #e9e5dc); stroke: var(--muted, #625d53); stroke-width: 1; }
+    .label { font: 15px "Helvetica Neue", Arial, "Source Han Sans SC", sans-serif; fill: var(--text, #24221e); }
+    .muted { fill: var(--muted, #625d53); font-size: 13px; }
+    .good { fill: var(--accent-green, #2f8359); }
+    .bad { fill: var(--primary, #b83e30); }
+  </style>
+  <rect class="bg" width="600" height="340" rx="12"/>
+  <g class="lead">
+    <text class="label" x="300" y="34" text-anchor="middle">Same sugar, same amount of ice; crystal size depends on how it freezes</text>
+  </g>
+
+  <!-- Wide: two panels side by side. Phone: stacked. -->
+  <g data-narrow="20 -40">
+    <circle class="syrup" cx="150" cy="140" r="80"/>
+    <g>
+      <polygon class="ice" points="102,100 112,96 116,106 106,110"/>
+      <polygon class="ice" points="130,88 140,86 142,96 132,98"/>
+      <polygon class="ice" points="162,94 172,92 174,102 164,104"/>
+      <polygon class="ice" points="190,112 200,110 201,120 191,122"/>
+      <polygon class="ice" points="96,136 106,132 109,142 99,146"/>
+      <polygon class="ice" points="124,124 134,122 136,132 126,134"/>
+      <polygon class="ice" points="150,140 160,138 162,148 152,150"/>
+      <polygon class="ice" points="182,146 192,144 193,154 183,156"/>
+      <polygon class="ice" points="110,168 120,166 122,176 112,178"/>
+      <polygon class="ice" points="140,180 150,176 153,186 143,190"/>
+      <polygon class="ice" points="172,176 182,174 184,184 174,186"/>
+      <polygon class="ice" points="200,170 208,168 210,177 202,179"/>
+      <circle class="air" cx="118" cy="148" r="6"/>
+      <circle class="air" cx="168" cy="122" r="6"/>
+      <circle class="air" cx="160" cy="196" r="6"/>
+      <circle class="air" cx="88" cy="160" r="5"/>
+    </g>
+    <text class="label good" x="40" y="248">Frozen fast, churned</text>
+    <text class="label muted" x="40" y="272">Many small crystals</text>
+    <text class="label muted" x="40" y="292">in syrup: smooth</text>
+  </g>
+
+  <g data-narrow="-280 200">
+    <circle class="syrup" cx="450" cy="140" r="80"/>
+    <polygon class="ice" points="398,104 440,92 452,132 408,146"/>
+    <polygon class="ice" points="458,110 500,118 492,158 452,150"/>
+    <polygon class="ice" points="418,160 462,166 454,206 414,198"/>
+    <text class="label bad" x="340" y="248">Slow, or thawed and refrozen</text>
+    <text class="label muted" x="340" y="272">Small crystals melt onto big ones</text>
+    <text class="label muted" x="340" y="292">Coarse and icy</text>
+  </g>
+
+  <g class="notes">
+    <text class="label muted" x="300" y="324" text-anchor="middle">At −16°C only about 72% of the water is ice; the rest is syrup, so it scoops</text>
+  </g>
+</svg>
