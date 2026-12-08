@@ -2,6 +2,7 @@
 title: Navarin d'Agneau Printanier
 original: Navarin d'agneau printanier
 summary: Lamb shoulder is browned hard, dusted with flour and braised with stock and tomato for an hour, then moved to a clean pot with pearl onions, carrots, turnips and new potatoes and braised until tender; peas and green beans go in at the end.
+coverAlt: "Illustration of navarin d'agneau served in a pot"
 ingredients:
   - group: Braised lamb
     items:

@@ -2,6 +2,7 @@
 title: Chicken Chasseur
 original: Poulet sauté chasseur
 summary: Chicken pieces are browned in butter and oil and finished covered; mushrooms and shallots go into the same pan, white wine and brandy lift the browned bits, and demi-glace and tomato turn it into a brown hunter's sauce.
+coverAlt: Illustration of chicken chasseur served on a plate
 ingredients:
   - group: Chicken
     items:

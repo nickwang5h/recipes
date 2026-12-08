@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/croccante.jpg
+coverAlt: 杏仁脆糖装盘后的插画
 title: 杏仁脆糖
 original: Croccante alle mandorle
 cuisine: italian

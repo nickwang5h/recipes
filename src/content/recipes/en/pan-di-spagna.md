@@ -2,6 +2,7 @@
 title: Pan di Spagna (Italian Sponge Cake)
 original: Pan di Spagna
 summary: A cake base made only from eggs, sugar, flour and starch, with no baking powder and no butter, raised entirely by whipped whole eggs. Sliced and brushed with syrup, it is the base of many Italian layered desserts.
+coverAlt: Illustration of pan di Spagna served on a plate
 ingredients:
   - group: Egg mixture
     items:

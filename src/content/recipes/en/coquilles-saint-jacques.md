@@ -2,6 +2,7 @@
 title: Coquilles Saint-Jacques
 original: Coquilles Saint-Jacques à la parisienne
 summary: Scallops and mushrooms are briefly poached in white wine and fish stock, the liquid becomes a creamy white sauce, and everything goes into shells or small gratin dishes under Gruyère, then under the broiler until bubbling and golden.
+coverAlt: Illustration of coquilles Saint-Jacques served in a scallop shell
 ingredients:
   - group: Poaching
     items:

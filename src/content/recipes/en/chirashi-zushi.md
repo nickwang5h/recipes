@@ -2,6 +2,7 @@
 title: Chirashi Sushi
 original: ちらし寿司
 summary: Sushi rice mixed with sweet-savoury simmered shiitake, burdock, kanpyo and carrot, topped with shredded egg crepe, shrimp and snow peas, and scattered with sesame and shredded nori. A Japanese home dish for celebrations, brought to the table on one big platter to share.
+coverAlt: Illustration of chirashi sushi served on a plate
 ingredients:
   - group: Sushi rice
     items:

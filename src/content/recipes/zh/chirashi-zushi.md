@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/chirashi-zushi.jpg
+coverAlt: 散寿司装盘后的插画
 title: 散寿司
 original: ちらし寿司
 cuisine: japanese

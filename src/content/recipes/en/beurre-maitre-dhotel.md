@@ -2,6 +2,7 @@
 title: Maître d'Hôtel Butter
 original: Beurre maître d'hôtel
 summary: Softened butter mixed with chopped parsley and a few drops of lemon juice, rolled into a log and chilled. A slice on a just-grilled steak or fish melts into a ready-made sauce.
+coverAlt: "Illustration of maître d'hôtel butter, sliced on a plate"
 ingredients:
   - group: Herb butter
     items:

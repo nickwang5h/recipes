@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/sushi-meshi.jpg
+coverAlt: 寿司醋饭装盘后的插画
 title: 寿司醋饭
 original: すし飯
 cuisine: japanese

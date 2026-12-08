@@ -2,6 +2,7 @@
 title: Sushi Rice
 original: すし飯
 summary: Short-grain rice cooked a little firm, seasoned while hot with rice vinegar, sugar and salt, and cut through while fanned until glossy with separate grains and a sweet-sour undertone. The base for nigiri, rolls and chirashi.
+coverAlt: Illustration of sushi rice in a wooden tub
 ingredients:
   - group: Rice
     items:

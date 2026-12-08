@@ -2,6 +2,7 @@
 title: Rice Pilaf
 original: Riz pilaf
 summary: Long-grain rice is cooked in butter until translucent, then covered with hot stock and baked, lid on, for 18 minutes. The grains come out glossy and separate, the usual French side for stews and fish.
+coverAlt: Illustration of rice pilaf served on a plate
 ingredients:
   - group: Toasting the rice
     items:

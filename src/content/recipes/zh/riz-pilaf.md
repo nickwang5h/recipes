@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/riz-pilaf.jpg
+coverAlt: 法式黄油抓饭装盘后的插画
 title: 法式黄油抓饭
 original: Riz pilaf
 cuisine: french

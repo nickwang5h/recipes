@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/bouillabaisse.jpg
+coverAlt: 马赛鱼汤装盘后的插画
 title: 马赛鱼汤
 original: Bouillabaisse
 cuisine: french

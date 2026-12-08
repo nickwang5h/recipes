@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/navarin-dagneau.jpg
+coverAlt: 春蔬炖羊肉装盘后的插画
 title: 春蔬炖羊肉
 original: Navarin d'agneau printanier
 cuisine: french

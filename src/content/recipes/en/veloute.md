@@ -2,6 +2,7 @@
 title: Velouté Sauce
 original: Sauce velouté
 summary: White stock thickened with a pale roux and simmered slowly, skimmed as it cooks, until it thinly coats a spoon. One of the five French mother sauces, and the starting point for blanquette and many cream sauces.
+coverAlt: Illustration of velouté sauce served in a bowl
 ingredients:
   - group: Stock
     items:

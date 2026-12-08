@@ -2,6 +2,7 @@
 title: Herb-Crusted Rack of Lamb
 original: Carré d'agneau persillé
 summary: A whole rack of lamb is seared on its fat side and roasted until half done, then pressed with breadcrumbs mixed with parsley, garlic and butter and roasted until the crust is golden and the centre pink.
+coverAlt: Illustration of herb-crusted rack of lamb, carved on a plate
 ingredients:
   - group: Lamb
     items:

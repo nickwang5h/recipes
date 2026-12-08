@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pommes-frites.jpg
+coverAlt: 法式薯条装盘后的插画
 title: 法式薯条
 original: Pommes frites (Pont-Neuf)
 cuisine: french

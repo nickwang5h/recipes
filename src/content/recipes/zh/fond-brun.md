@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/fond-brun.jpg
+coverAlt: 褐色牛骨高汤装盘后的插画
 title: 褐色牛骨高汤
 original: Fond brun
 cuisine: french

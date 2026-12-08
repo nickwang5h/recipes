@@ -2,6 +2,7 @@
 title: Hangzhou Fish Balls in Clear Soup
 original: 清汤鱼圆
 summary: Grass carp is scraped from the bones and pushed through a sieve, stirred with salt in one direction until sticky, then finished with egg white and baijiu, dropped into cold water and cooked over low heat without ever boiling. The fish balls are white and as soft as tofu.
+coverAlt: Illustration of Hangzhou fish balls in clear soup served in a bowl
 ingredients:
   - group: Fish paste
     items:

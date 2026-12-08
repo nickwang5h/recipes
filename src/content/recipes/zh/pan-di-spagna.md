@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pan-di-spagna.jpg
+coverAlt: 意式海绵蛋糕装盘后的插画
 title: 意式海绵蛋糕
 original: Pan di Spagna
 cuisine: italian

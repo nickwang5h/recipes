@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/qing-tang-yu-yuan.jpg
+coverAlt: 清汤鱼圆装盘后的插画
 title: 清汤鱼圆
 cuisine: chinese
 course: soup

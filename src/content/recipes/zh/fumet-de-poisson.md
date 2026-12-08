@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/fumet-de-poisson.jpg
+coverAlt: 鱼高汤装盘后的插画
 title: 鱼高汤
 original: Fumet de poisson
 cuisine: french

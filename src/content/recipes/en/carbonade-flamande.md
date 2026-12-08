@@ -2,6 +2,7 @@
 title: Carbonade Flamande
 original: Carbonade flamande
 summary: Beef chuck is browned, onions are cooked to caramel with brown sugar and deglazed with vinegar, then Belgian dark ale and stock go in, slices of bread are laid on top, and it braises in the oven for two and a half hours. The sauce is sweet, sour and faintly bitter, thickened by the bread melting into it.
+coverAlt: Illustration of carbonade flamande served in a pot
 ingredients:
   - group: Beef
     items:

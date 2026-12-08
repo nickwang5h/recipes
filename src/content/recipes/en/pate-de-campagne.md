@@ -2,6 +2,7 @@
 title: Pâté de Campagne
 original: Pâté de campagne
 summary: Pork shoulder, pork fatback and chicken livers are coarsely chopped, mixed with salt until sticky, packed into a loaf pan and baked slowly in a water bath to 71°C (160°F) in the centre, then pressed and chilled for a day or two before slicing. Served cold with cornichons and mustard.
+coverAlt: Illustration of pâté de campagne, sliced on a plate
 ingredients:
   - group: Meat mixture
     items:

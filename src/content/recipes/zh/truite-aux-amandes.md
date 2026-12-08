@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/truite-aux-amandes.jpg
+coverAlt: 杏仁黄油煎鳟鱼装盘后的插画
 title: 杏仁黄油煎鳟鱼
 original: Truite aux amandes
 cuisine: french

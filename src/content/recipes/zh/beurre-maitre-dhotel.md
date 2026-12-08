@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/beurre-maitre-dhotel.jpg
+coverAlt: 香草黄油装盘后的插画
 title: 香草黄油
 original: Beurre maître d'hôtel
 cuisine: french

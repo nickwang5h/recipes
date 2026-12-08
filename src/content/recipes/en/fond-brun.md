@@ -2,6 +2,7 @@
 title: Brown Beef Stock
 original: Fond brun
 summary: Beef bones and vegetables are roasted brown, then simmered gently from cold water for six hours, giving an amber, clear stock that sets firm when cold. The base for demi-glace, beef stews and onion soup.
+coverAlt: Illustration of brown beef stock served in a bowl
 ingredients:
   - group: Bones
     items:

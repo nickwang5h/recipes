@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/carbonade-flamande.jpg
+coverAlt: 佛兰德啤酒炖牛肉装盘后的插画
 title: 佛兰德啤酒炖牛肉
 original: Carbonade flamande
 cuisine: french

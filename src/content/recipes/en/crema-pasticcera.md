@@ -2,6 +2,7 @@
 title: Crema Pasticcera (Italian Pastry Cream)
 original: Crema pasticcera
 summary: Egg yolks, sugar and starch are mixed first, milk goes in a little at a time, and it cooks over high heat until steaming, then over low heat until thick and for a few minutes more. Thick and glossy, it holds a heap on a spoon and fills cakes and tarts.
+coverAlt: Illustration of crema pasticcera served in a bowl
 ingredients:
   - items:
       - { name: ["egg yolk", "egg yolks"] }

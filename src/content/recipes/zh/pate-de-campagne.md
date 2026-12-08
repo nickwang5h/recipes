@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pate-de-campagne.jpg
+coverAlt: 乡村肉酱冻装盘后的插画
 title: 乡村肉酱冻
 original: Pâté de campagne
 cuisine: french

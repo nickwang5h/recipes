@@ -2,6 +2,7 @@
 title: Seolleongtang (Ox Bone Soup)
 original: 설렁탕
 summary: Beef leg bones are soaked, blanched, then kept at a steady rolling boil for six or seven hours until the broth turns milky white. Serve with thinly sliced brisket, rice or thin noodles, and salt and green onion at the table.
+coverAlt: Illustration of seolleongtang served in a bowl
 ingredients:
   - group: Bones and meat
     items:

@@ -2,6 +2,7 @@
 title: White Chicken Stock
 original: Fond blanc de volaille
 summary: Raw chicken bones start in cold water, are skimmed clean and held at a bare simmer for three hours, giving a pale, clear stock that sets to a jelly when cold. Velouté, blanquette and consommé all start here.
+coverAlt: Illustration of white chicken stock served in a bowl
 ingredients:
   - group: Bones
     items:

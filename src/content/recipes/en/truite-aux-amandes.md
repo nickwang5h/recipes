@@ -2,6 +2,7 @@
 title: Trout Amandine
 original: Truite aux amandes
 summary: Whole trout dusted with flour and pan-fried in butter until golden; sliced almonds are browned in fresh butter until it smells of nuts, then sharpened with lemon and poured over the fish.
+coverAlt: Illustration of trout amandine served on a plate
 ingredients:
   - group: Fish
     items:

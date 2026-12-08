@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/cha-shao-bao.jpg
+coverAlt: 叉烧包装盘后的插画
 title: 叉烧包
 cuisine: chinese
 course: breakfast

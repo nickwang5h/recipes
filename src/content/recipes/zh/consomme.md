@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/consomme.jpg
+coverAlt: 法式清汤装盘后的插画
 title: 法式清汤
 original: Consommé
 cuisine: french

@@ -2,6 +2,7 @@
 title: Char Siu Bao (Steamed BBQ Pork Buns)
 original: 叉烧包
 summary: A dough raised with both yeast and baking powder is wrapped around diced char siu in a thick oyster sauce gravy, then steamed hard over boiling water. The tops split open to show the filling, and the dough is snow-white, soft and slightly sweet.
+coverAlt: Illustration of char siu bao served in a steamer
 ingredients:
   - group: Dough
     items:

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/fond-blanc-de-volaille.jpg
+coverAlt: 白色鸡高汤装盘后的插画
 title: 白色鸡高汤
 original: Fond blanc de volaille
 cuisine: french

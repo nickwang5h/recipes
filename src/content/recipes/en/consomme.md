@@ -2,6 +2,7 @@
 title: Consommé
 original: Consommé
 summary: "Egg whites and lean ground beef are stirred into cold stock and heated slowly; the coagulating proteins float up as a \"raft\" that carries off the specks and fat, leaving a clear, amber soup."
+coverAlt: Illustration of consommé served in a bowl
 ingredients:
   - group: Stock
     items:

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/jokbal.jpg
+coverAlt: 韩式酱猪蹄装盘后的插画
 title: 韩式酱猪蹄
 original: 족발
 cuisine: korean

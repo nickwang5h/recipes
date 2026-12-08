@@ -2,6 +2,7 @@
 title: Œufs à la Neige (Snow Eggs)
 original: Œufs à la neige
 summary: Whipped meringue is spooned into ovals, poached on both sides in barely simmering water until set, floated on ice-cold vanilla custard sauce and drizzled with amber caramel.
+coverAlt: Illustration of œufs à la neige served in a bowl
 ingredients:
   - group: Custard sauce
     items:

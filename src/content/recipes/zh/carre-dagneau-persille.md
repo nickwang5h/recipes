@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/carre-dagneau-persille.jpg
+coverAlt: 香草面包糠烤羊排装盘后的插画
 title: 香草面包糠烤羊排
 original: Carré d'agneau persillé
 cuisine: french

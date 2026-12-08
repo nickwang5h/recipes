@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/poulet-saute-chasseur.jpg
+coverAlt: 猎人酱煎焖鸡装盘后的插画
 title: 猎人酱煎焖鸡
 original: Poulet sauté chasseur
 cuisine: french

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/coquilles-saint-jacques.jpg
+coverAlt: 巴黎式焗扇贝装盘后的插画
 title: 巴黎式焗扇贝
 original: Coquilles Saint-Jacques à la parisienne
 cuisine: french

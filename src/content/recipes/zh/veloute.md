@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/veloute.jpg
+coverAlt: 天鹅绒酱装盘后的插画
 title: 天鹅绒酱
 original: Sauce velouté
 cuisine: french

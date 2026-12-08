@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/seolleongtang.jpg
+coverAlt: 雪浓汤装盘后的插画
 title: 雪浓汤
 original: 설렁탕
 cuisine: korean

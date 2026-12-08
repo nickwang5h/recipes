@@ -2,6 +2,7 @@
 title: French Fries (Pommes Pont-Neuf)
 original: Pommes frites (Pont-Neuf)
 summary: "Potato sticks 1 cm thick are fried twice: first at 160°C (325°F) to cook them through and soften them, then, once cooled, at 175°C (350°F) for a light golden, crisp shell. Crisp outside, fluffy inside."
+coverAlt: Illustration of French fries served on a plate
 ingredients:
   - group: Fries
     items:

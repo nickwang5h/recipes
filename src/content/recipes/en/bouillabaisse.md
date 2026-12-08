@@ -2,6 +2,7 @@
 title: Bouillabaisse
 original: Bouillabaisse
 summary: Several kinds of fish go into a pot with tomato, fennel, saffron and olive oil, with water just to cover, and boil hard for 15 minutes until the oil and broth turn into an orange-gold emulsion. The broth is poured over bread, the fish served on a separate plate, with garlicky rouille.
+coverAlt: Illustration of bouillabaisse served in a bowl
 ingredients:
   - group: Broth
     items:

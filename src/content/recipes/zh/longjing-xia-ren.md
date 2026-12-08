@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/longjing-xia-ren.jpg
+coverAlt: 龙井虾仁装盘后的插画
 title: 龙井虾仁
 cuisine: chinese
 course: seafood

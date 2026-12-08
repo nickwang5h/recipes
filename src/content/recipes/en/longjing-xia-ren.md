@@ -2,6 +2,7 @@
 title: Longjing Shrimp (Dragon Well Tea Shrimp)
 original: 龙井虾仁
 summary: Shrimp in a thin coating are passed through oil at 120–130°C (250–265°F) until just cooked, then tossed quickly with Longjing tea and its leaves. The shrimp come out white, tender and slippery, with a clear scent of green tea.
+coverAlt: Illustration of Longjing shrimp served on a plate
 ingredients:
   - group: Coated shrimp
     items:

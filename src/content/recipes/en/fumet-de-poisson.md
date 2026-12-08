@@ -2,6 +2,7 @@
 title: Fish Stock
 original: Fumet de poisson
 summary: Frames of white fish start in cold water, are skimmed and simmered for only 20–30 minutes, giving a light stock that tastes cleanly of fish. Cooked longer, it turns bitter and murky.
+coverAlt: Illustration of fish stock served in a bowl
 ingredients:
   - group: Fish bones
     items:

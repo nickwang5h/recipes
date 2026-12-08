@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/crema-pasticcera.jpg
+coverAlt: 意式卡仕达酱装盘后的插画
 title: 意式卡仕达酱
 original: Crema pasticcera
 cuisine: italian

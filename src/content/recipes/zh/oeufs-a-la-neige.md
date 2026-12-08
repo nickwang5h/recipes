@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/oeufs-a-la-neige.jpg
+coverAlt: 雪蛋装盘后的插画
 title: 雪蛋
 original: Œufs à la neige
 cuisine: french

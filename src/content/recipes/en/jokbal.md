@@ -2,6 +2,7 @@
 title: Jokbal (Korean Braised Pig's Trotters)
 original: 족발
 summary: A whole pig's trotter is soaked clean of blood, blanched and scrubbed, then simmered for over two hours in a soy and doenjang broth with a pouch of apple, jujubes and spices, and finished over high heat while basting. The skin turns soft, sticky and shiny, the meat falls off the bone, and it is sliced to wrap in lettuce with a salted shrimp dip.
+coverAlt: Illustration of jokbal served on a plate
 ingredients:
   - group: Trotter
     items:
