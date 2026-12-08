@@ -18,7 +18,7 @@ ingredients:
       - { name: unsalted butter, note: "30 g set aside as cold butter, the other 140 g melted and kept warm" }
       - { name: tarragon, note: "fresh leaves, finely chopped, added at the end" }
       - { name: water, note: "1 tsp at a time, to adjust the thickness or to rescue the sauce" }
-translated: 2026-10-01
+translated: 2026-12-07
 ---
 
 *Sauce béarnaise* is a warm butter and egg sauce served with pan-fried or grilled beef, with a distinct aniseed note from tarragon. It uses the same emulsifying method as [hollandaise sauce](/recipes/hollandaise/), but the sauce starts from a reduction of white wine, vinegar, shallot and tarragon. The tarragon goes in twice: part is cooked into the reduction and part is stirred in at the end, so both the rich cooked base and the fresh aroma are kept (see [Spices and Aromatics](/principles/aromatics/)).
@@ -39,3 +39,7 @@ Heat makes the yolks [coagulate](/principles/protein-coagulation/) slightly, whi
 - **Butter floats on the surface**: the oil went in too fast, or the sauce got too hot and lost water (see [Emulsification](/principles/emulsification/)). Take it off the heat at once and whisk in cold water 1 tsp at a time; if it still separates, start a base with a little warm water in a new bowl and slowly whisk the broken sauce into it.
 - **Hard when cold, difficult to pour**: the butterfat has begun to solidify. Warm it over warm water while stirring and take it off as soon as it flows slowly again; putting it directly on the heat easily makes the sauce grainy.
 - **Sauce is warm but the yolks are not cooked through**: however smooth the sauce gets, the yolks are not cooked through, so use pasteurized eggs. Egg dishes are only safe once the centre reaches 74°C (165°F), and the thickness of the sauce can't tell you that.
+
+## Sauce Choron
+
+Escoffier calls béarnaise with tomato "tomato béarnaise", also known as sauce Choron. Make it as above with two changes: leave out the chopped tarragon at the end, and keep the sauce a little thicker, then stir in a quarter of its volume of concentrated tomato purée, about 4 tbsp for this amount. The tomato must be thick or it will thin the sauce: loosen tomato paste with a few drops of water, or cook [tomates concassées](/recipes/tomates-concassees/) down until very dry and press them through a fine sieve. It was made for *Tournedos Choron*, and also goes with roast chicken and white meats.

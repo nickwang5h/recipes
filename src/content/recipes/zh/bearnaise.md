@@ -33,7 +33,10 @@ sources:
   - title: Egg safety
     author: Health Canada
     url: https://www.canada.ca/en/health-canada/services/meat-poultry-fish-seafood-safety/eggs.html
-updated: 2026-10-01
+  - title: "Le Guide culinaire（1903），Sauces：Sauce Béarnaise tomatée, dite Sauce Choron"
+    author: Auguste Escoffier
+    url: https://fr.wikisource.org/wiki/Le_guide_culinaire/Sauces
+updated: 2026-12-07
 ---
 
 *Sauce béarnaise* 是配煎烤牛肉的温热黄油蛋酱，龙蒿的茴香味很鲜明。它和[荷兰酱](/recipes/hollandaise/)用同一套乳化方法，只是基底换成了白葡萄酒、醋、红葱头和龙蒿煮出的收汁。龙蒿分两次放：一部分煮进收汁，另一部分留到最后拌入，煮出来的浓厚酒醋味和新鲜的香气才能同时留住，见[香气提取](/principles/aromatics/)。
@@ -54,3 +57,7 @@ updated: 2026-10-01
 - **表面浮着黄油**：加油太快，或酱过热、失水，见[乳化](/principles/emulsification/)。立刻离火，逐茶匙补冷水搅打；仍分层就在新碗用少量温水起底，慢慢打入失败的酱。
 - **冷了变硬，难以浇下**：黄油脂肪开始凝固。隔着温水边搅边回温，恢复缓慢流动就取出，直接上火容易使酱结粒。
 - **酱温热，蛋黄却没熟透**：酱打得再柔滑，蛋黄也没熟透，所以要用巴氏杀菌蛋。普通蛋类菜要做到中心 74°C 才安全，酱的稠度看不出这一点。
+
+## 修隆酱（Sauce Choron）
+
+Escoffier 把加了番茄的贝阿恩酱叫“番茄贝阿恩酱”，也叫修隆酱。做法和上面一样，只改两处：最后不加切碎的龙蒿；酱要做得稍稠一些，再拌入它四分之一体积的浓缩番茄泥，这份用量约 4 汤匙。番茄泥一定要浓，否则会把酱冲稀：用番茄膏加几滴水调开，或者把[番茄碎](/recipes/tomates-concassees/)收到很干再压过细筛。它原本专配修隆式菲力牛排（*Tournedos Choron*），也配烤鸡和白肉。

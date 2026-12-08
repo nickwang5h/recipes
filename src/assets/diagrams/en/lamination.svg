@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-labelledby="t d" data-narrow="340 425">
+  <title id="t">Puff pastry rises as steam pushes the layers apart</title>
+  <desc id="d">Left, a cross-section before baking: dough and butter in alternating layers, pressed together. Right, in a hot oven: the butter melts, water in the dough turns to steam and pushes the layers apart, leaving gaps between them as the pastry rises.</desc>
+  <style>
+    .bg { fill: var(--surface, #e9e5dc); }
+    .dough { fill: #e6cfa0; stroke: #a7865a; stroke-width: 1; }
+    .butter { fill: #f6dc6b; }
+    .steam { stroke: var(--accent-blue, #2f6fca); stroke-width: 1.6; fill: none; }
+    .arrow { stroke: var(--text, #24221e); stroke-width: 2; fill: none; }
+    .label { font: 15px "Helvetica Neue", Arial, "Source Han Sans SC", sans-serif; fill: var(--text, #24221e); }
+    .muted { fill: var(--muted, #625d53); font-size: 13px; }
+  </style>
+  <rect class="bg" width="600" height="330" rx="12"/>
+  <g class="lead">
+    <text class="label" x="300" y="34" text-anchor="middle">No yeast, no baking powder: only water and heat</text>
+  </g>
+
+  <!-- Wide: before and after side by side. Phone: stacked, arrow points down. -->
+  <g data-narrow="30 -130">
+    <rect class="dough" x="40" y="150" width="200" height="12"/>
+    <rect class="butter" x="40" y="162" width="200" height="5"/>
+    <rect class="dough" x="40" y="167" width="200" height="12"/>
+    <rect class="butter" x="40" y="179" width="200" height="5"/>
+    <rect class="dough" x="40" y="184" width="200" height="12"/>
+    <rect class="butter" x="40" y="196" width="200" height="5"/>
+    <rect class="dough" x="40" y="201" width="200" height="12"/>
+    <text class="label" x="40" y="250">Before baking</text>
+    <text class="label muted" x="40" y="274">Dough and butter in layers</text>
+    <text class="label muted" x="40" y="294">Cold butter that won’t melt</text>
+  </g>
+
+  <path class="arrow wide-only" d="M262 180 H310 M302 172 L310 180 L302 188"/>
+  <g class="narrow-only">
+    <path class="arrow" d="M170 172 V196 M162 188 L170 196 L178 188"/>
+  </g>
+
+  <g data-narrow="-270 118">
+    <rect class="dough" x="340" y="88" width="200" height="12"/>
+    <path class="steam" d="M360 112 q6 -6 12 0 q6 6 12 0 M420 112 q6 -6 12 0 q6 6 12 0 M480 112 q6 -6 12 0 q6 6 12 0"/>
+    <rect class="dough" x="340" y="124" width="200" height="12"/>
+    <path class="steam" d="M380 148 q6 -6 12 0 q6 6 12 0 M450 148 q6 -6 12 0 q6 6 12 0"/>
+    <rect class="dough" x="340" y="160" width="200" height="12"/>
+    <path class="steam" d="M360 184 q6 -6 12 0 q6 6 12 0 M420 184 q6 -6 12 0 q6 6 12 0 M480 184 q6 -6 12 0 q6 6 12 0"/>
+    <rect class="dough" x="340" y="201" width="200" height="12"/>
+    <text class="label" x="340" y="250">In a hot oven</text>
+    <text class="label muted" x="340" y="274">Steam pushes the layers apart</text>
+    <text class="label muted" x="340" y="294">Melted butter fries them crisp</text>
+  </g>
+</svg>

@@ -122,7 +122,7 @@ slug 一旦发布就不改。✅ = 已发布。
 
 ## 第十批：法式厨艺课程对照补缺（2026-12-07）
 
-对照法式厨艺课程里出现、站里还缺的菜，按难度分批补齐：先是蔬菜、汤和基础组件，再到鱼、蛋和土豆，然后是禽肉和炖菜、甜点，最后是面团和酥皮。按 Escoffier《Le Guide culinaire》（法文原版在 Wikisource，1907 年英译本在 Gutenberg）和核实过的网页写，用量和做法用自己的话重写。新开原理页“酶促褐变”。没有封面、步骤图和营养数据。
+对照法式厨艺课程里出现、站里还缺的菜，按难度分批补齐：先是蔬菜、汤和基础组件，再到鱼、蛋和土豆，然后是禽肉和炖菜、甜点，最后是面团和酥皮。按 Escoffier《Le Guide culinaire》（法文原版在 Wikisource，1907 年英译本在 Gutenberg）和核实过的网页写，用量和做法用自己的话重写。新开原理页“酶促褐变”“冷冻与冰晶”“起酥：层压面团”。修隆酱（Choron）不单开页，写进贝阿恩酱页末尾。没有封面、步骤图和营养数据。
 
 | slug | 标题 | 类型 | 主要原理 | 状态 |
 |---|---|---|---|---|
@@ -169,3 +169,10 @@ slug 一旦发布就不改。✅ = 已发布。
 | charlotte-aux-pommes | 苹果夏洛特 | 菜谱 | maillard-reaction, heat-transfer | ✅ |
 | tarte-aux-pommes | 法式苹果挞 | 菜谱 | gluten, enzymatic-browning | ✅ |
 | tarte-au-sucre | 北法糖挞 | 菜谱 | gluten, leavening, caramelization | ✅ |
+| lamination | 起酥：层压面团 | 原理 | — | ✅ |
+| allumettes-au-fromage | 奶酪酥条 | 菜谱 | lamination, gluten | ✅ |
+| pissaladiere | 尼斯洋葱挞 | 菜谱 | caramelization, leavening | ✅ |
+| flamiche-aux-poireaux | 北法韭葱派 | 菜谱 | protein-coagulation, lamination | ✅ |
+| saucisson-en-brioche | 布里欧修裹香肠 | 菜谱 | gluten, leavening | ✅ |
+| pate-pantin | 无模酥皮肉派 | 菜谱 | meat-paste, heat-transfer | ✅ |
+| ballotine-de-volaille | 去骨酿馅鸡腿卷 | 菜谱 | meat-paste, protein-coagulation | ✅ |

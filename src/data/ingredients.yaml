@@ -657,3 +657,5 @@
 - { id: raspberries, zh: 覆盆子, aliases: [树莓, 冷冻覆盆子, framboises], en: Raspberries (fresh or frozen), kind: fruit, where: mainstream, season: [7, 8, 9] }
 - { id: sliced-almonds, zh: 杏仁片, aliases: [扁桃仁片, 杏仁薄片, amandes effilées], en: Sliced (flaked) almonds, kind: other, where: mainstream, pantry: true, substitutes: [almond] }
 - { id: icing-sugar, zh: 糖粉, aliases: [细糖粉, 防潮糖粉], en: Icing sugar (powdered sugar), kind: seasoning, where: mainstream, pantry: true, substitutes: [sugar] }
+- { id: puff-pastry, zh: 千层酥皮, aliases: [冷冻酥皮, 酥皮, 起酥皮, pâte feuilletée], en: Frozen all-butter puff pastry, kind: grain, where: mainstream }
+- { id: washed-rind-cheese, zh: 洗皮软奶酪, aliases: [Maroilles, Oka, 马鲁瓦耶奶酪], en: Washed-rind cheese (Maroilles, or Quebec Oka), kind: egg-dairy, where: specialty, substitutes: [gruyere] }
