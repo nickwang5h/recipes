@@ -645,3 +645,6 @@
 
 # ---------- 法餐课程补缺（第十批，2026-12） ----------
 - { id: globe-artichoke, zh: 洋蓟, aliases: [朝鲜蓟, 大洋蓟, 球洋蓟, artichaut], en: Globe artichokes (large), kind: vegetable, where: mainstream, substitutes: [baby-artichoke] }
+- { id: whiting, zh: 牙鳕, aliases: [鳕鱼仔, 银无须鳕, merlan, 整条小白鱼], en: Whole whiting / silver hake (frozen at fishmongers), kind: seafood, where: specialty, substitutes: [trout] }
+- { id: monkfish, zh: 鮟鱇鱼, aliases: [琵琶鱼, 鮟鱇鱼尾, lotte], en: Monkfish tail (fishmonger), kind: seafood, where: specialty, substitutes: [cod] }
+- { id: sole-fillets, zh: 鳎鱼柳, aliases: [比目鱼柳, 鲽鱼柳, 龙利鱼柳], en: Sole fillets (flounder / plaice / grey sole), kind: seafood, where: mainstream, substitutes: [dover-sole, cod] }

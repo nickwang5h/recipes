@@ -42,7 +42,7 @@ sources:
 updated: 2026-12-07
 ---
 
-*Coquilles Saint-Jacques à la parisienne* 是装在扇贝壳里上桌的焗扇贝：表面一层金黄冒泡的奶酪，下面是裹着奶油白葡萄酒酱的扇贝和蘑菇。扇贝嫩、带甜味，酱汁浓而不腻。Escoffier 的版本还在贝壳边挤一圈公爵夫人土豆泥，这里省掉了。
+*Coquilles Saint-Jacques à la parisienne* 是装在扇贝壳里上桌的焗扇贝：表面一层金黄冒泡的奶酪，下面是裹着奶油白葡萄酒酱的扇贝和蘑菇。扇贝嫩、带甜味，酱汁浓而不腻。Escoffier 的版本还在贝壳边挤一圈[公爵夫人土豆泥](/recipes/pommes-duchesse/)，这里省掉了。
 
 **扇贝要加热两次，所以第一次只烫到半熟。** 扇贝肉几乎没有结缔组织，蛋白质一过火就收紧、挤出水分，变得像橡皮，见[蛋白质变性与凝固](/principles/protein-coagulation/)。在酒汤里只烫到边缘变白、中心仍半透明，焗的时候再熟透。烫扇贝和蘑菇的汤吸足了鲜味，不倒掉，收浓以后用面糊做成白酱，原理和[天鹅绒酱](/recipes/veloute/)一样，靠面粉里的淀粉[糊化](/principles/starch-gelatinization/)增稠。
 

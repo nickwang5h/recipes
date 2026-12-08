@@ -28,7 +28,7 @@ ingredients:
 translated: 2026-12-07
 ---
 
-*Coquilles Saint-Jacques à la parisienne* are scallops gratinéed and served in their shells: a bubbling golden layer of cheese over scallops and mushrooms in a creamy white wine sauce. The scallops are tender and sweet, the sauce rich without being heavy. Escoffier's version also pipes a border of duchess potatoes around each shell; it's left out here.
+*Coquilles Saint-Jacques à la parisienne* are scallops gratinéed and served in their shells: a bubbling golden layer of cheese over scallops and mushrooms in a creamy white wine sauce. The scallops are tender and sweet, the sauce rich without being heavy. Escoffier's version also pipes a border of [duchess potatoes](/recipes/pommes-duchesse/) around each shell; it's left out here.
 
 **The scallops are heated twice, so the first time they only go halfway.** Scallop meat has almost no connective tissue; overcooked, its proteins tighten, squeeze out water and turn rubbery (see [protein denaturation and coagulation](/principles/protein-coagulation/)). Poach them in the wine just until the edges turn white and the centres are still translucent; they finish under the broiler. The liquid that poached the scallops and mushrooms is full of flavour, so it's kept, reduced and thickened with roux into a white sauce, the same way as [velouté](/recipes/veloute/), through the [gelatinization](/principles/starch-gelatinization/) of the starch in the flour.
 

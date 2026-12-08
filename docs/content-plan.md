@@ -137,3 +137,14 @@ slug 一旦发布就不改。✅ = 已发布。
 | pommes-fondantes | 黄油高汤焖土豆 | 菜谱 | maillard-reaction, starch-gelatinization | ✅ |
 | potage-conti | 扁豆泥浓汤 | 菜谱 | starch-gelatinization | ✅ |
 | veloute-du-barry | 花椰菜奶油浓汤 | 菜谱 | starch-gelatinization, protein-coagulation | ✅ |
+| veloute-de-volaille | 鸡肉蘑菇天鹅绒浓汤 | 菜谱 | starch-gelatinization, protein-coagulation | ✅ |
+| billy-by | 藏红花奶油青口汤 | 菜谱 | protein-coagulation, aromatics | ✅ |
+| oeufs-florentine | 佛罗伦萨式溏心蛋 | 菜谱 | protein-coagulation | ✅ |
+| poisson-bercy | 贝西式白鱼柳 | 菜谱 | protein-coagulation, emulsification | ✅ |
+| sole-dieppoise | 迪耶普式鳎鱼 | 菜谱 | protein-coagulation, starch-gelatinization | ✅ |
+| merlan-colbert | 柯尔贝尔炸鱼 | 菜谱 | oil-temperature, protein-coagulation | ✅ |
+| lotte-sauce-crustaces | 虾酱汁浸鮟鱇鱼 | 菜谱 | protein-coagulation, aromatics | ✅ |
+| gnocchi-a-la-parisienne | 巴黎式焗泡芙团子 | 菜谱 | starch-gelatinization, leavening | ✅ |
+| pommes-duchesse | 公爵夫人土豆泥 | 菜谱 | starch-gelatinization, protein-coagulation | ✅ |
+| pommes-anna | 安娜土豆饼 | 菜谱 | starch-gelatinization, maillard-reaction | ✅ |
+| pommes-dauphine | 太子妃土豆球 | 菜谱 | starch-gelatinization, leavening | ✅ |
