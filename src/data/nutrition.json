@@ -349,7 +349,8 @@
         "sodium": 602.0
       },
       "grams": {
-        "个": 125
+        "个": 125,
+        "片": 8
       },
       "density": null,
       "safety": "none",
@@ -581,6 +582,24 @@
       "food": 6169,
       "name": "Beef, composite cuts, steak/roast, lean and fat, raw",
       "estimated": false
+    },
+    "beef-bones": {
+      "per100g": {
+        "kcal": 20,
+        "protein": 3,
+        "fat": 0.8,
+        "satfat": 0.3,
+        "carb": 0,
+        "sugar": 0,
+        "fiber": 0,
+        "sodium": 10
+      },
+      "grams": {},
+      "density": null,
+      "safety": "beef-lamb",
+      "food": null,
+      "name": null,
+      "estimated": true
     },
     "beef-brisket": {
       "per100g": {
@@ -2484,6 +2503,24 @@
       "name": "Beverage, coconut water, unsweetened, ready-to-drink",
       "estimated": false
     },
+    "cod": {
+      "per100g": {
+        "kcal": 82.0,
+        "protein": 17.81,
+        "fat": 0.67,
+        "satfat": 0.131,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 54.0
+      },
+      "grams": {},
+      "density": null,
+      "safety": "fish",
+      "food": 3194,
+      "name": "Fish, cod (scrod), atlantic, raw",
+      "estimated": false
+    },
     "coffee": {
       "per100g": {
         "kcal": 0.0,
@@ -2891,6 +2928,24 @@
       "safety": "none",
       "food": 5547,
       "name": "Radish, hawaiian style, pickled",
+      "estimated": false
+    },
+    "dark-ale": {
+      "per100g": {
+        "kcal": 43.0,
+        "protein": 0.46,
+        "fat": 0.0,
+        "satfat": 0.0,
+        "carb": 3.55,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 4.0
+      },
+      "grams": {},
+      "density": 1.004,
+      "safety": "none",
+      "food": 2943,
+      "name": "Alcohol, beer, regular, (5% alcohol by volume)",
       "estimated": false
     },
     "dark-chocolate": {
@@ -3719,6 +3774,24 @@
       "name": "Vegetable oil, olive",
       "estimated": false
     },
+    "fennel-bulb": {
+      "per100g": {
+        "kcal": 31.0,
+        "protein": 1.24,
+        "fat": 0.2,
+        "satfat": 0.09,
+        "carb": 7.3,
+        "sugar": 3.93,
+        "fiber": 3.1,
+        "sodium": 52.0
+      },
+      "grams": {},
+      "density": null,
+      "safety": "none",
+      "food": 2350,
+      "name": "Fennel, bulb, raw",
+      "estimated": false
+    },
     "fennel-seed": {
       "per100g": {
         "kcal": 345.0,
@@ -3791,6 +3864,24 @@
       "name": "Cheese, romano",
       "estimated": false
     },
+    "fish-bones": {
+      "per100g": {
+        "kcal": 16.4,
+        "protein": 3.56,
+        "fat": 0.13,
+        "satfat": 0.03,
+        "carb": 0,
+        "sugar": 0,
+        "fiber": 0,
+        "sodium": 10.8
+      },
+      "grams": {},
+      "density": null,
+      "safety": "fish",
+      "food": null,
+      "name": null,
+      "estimated": true
+    },
     "fish-head": {
       "per100g": {
         "kcal": 150,
@@ -3845,6 +3936,24 @@
       "safety": "none",
       "food": 4731,
       "name": "Sauce, fish, ready-to-serve",
+      "estimated": false
+    },
+    "fish-stock": {
+      "per100g": {
+        "kcal": 16.0,
+        "protein": 2.26,
+        "fat": 0.81,
+        "satfat": 0.203,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 156.0
+      },
+      "grams": {},
+      "density": 0.985,
+      "safety": "none",
+      "food": 4728,
+      "name": "Soup, stock, fish, homemade",
       "estimated": false
     },
     "five-spice": {
@@ -4825,7 +4934,7 @@
         "sodium": 27.0
       },
       "grams": {},
-      "density": null,
+      "density": 0.36,
       "safety": "none",
       "food": 189,
       "name": "Spices, ginger, ground",
@@ -5530,6 +5639,26 @@
       "food": null,
       "name": null,
       "estimated": true
+    },
+    "lamb-rack": {
+      "per100g": {
+        "kcal": 240.0,
+        "protein": 18.12,
+        "fat": 18.52,
+        "satfat": 7.229,
+        "carb": 0.13,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 61.0
+      },
+      "grams": {
+        "个": 400
+      },
+      "density": null,
+      "safety": "beef-lamb",
+      "food": 3499,
+      "name": "Lamb, New Zealand, rack - partly frenched, lean and fat, raw",
+      "estimated": false
     },
     "lamb-ribs": {
       "per100g": {
@@ -6612,6 +6741,24 @@
       "name": null,
       "estimated": true
     },
+    "orange": {
+      "per100g": {
+        "kcal": 49.0,
+        "protein": 0.91,
+        "fat": 0.15,
+        "satfat": 0.017,
+        "carb": 12.54,
+        "sugar": 8.5,
+        "fiber": 2.2,
+        "sodium": 1.0
+      },
+      "grams": {},
+      "density": null,
+      "safety": "none",
+      "food": 1616,
+      "name": "Orange, california, navel, raw",
+      "estimated": false
+    },
     "orange-liqueur": {
       "per100g": {
         "kcal": 309,
@@ -7294,6 +7441,24 @@
       "safety": "none",
       "food": 1760,
       "name": "Pork, separable fat, cooked",
+      "estimated": false
+    },
+    "pork-fatback": {
+      "per100g": {
+        "kcal": 812.0,
+        "protein": 2.92,
+        "fat": 88.69,
+        "satfat": 32.21,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 11.0
+      },
+      "grams": {},
+      "density": null,
+      "safety": "pork",
+      "food": 1757,
+      "name": "Pork, wholesale cuts, backfat, raw",
       "estimated": false
     },
     "pork-hock": {
@@ -10011,6 +10176,26 @@
       "name": null,
       "estimated": true
     },
+    "trout": {
+      "per100g": {
+        "kcal": 141.0,
+        "protein": 19.94,
+        "fat": 6.18,
+        "satfat": 1.383,
+        "carb": 0.0,
+        "sugar": 0.0,
+        "fiber": 0.0,
+        "sodium": 51.0
+      },
+      "grams": {
+        "个": 174.2
+      },
+      "density": null,
+      "safety": "fish",
+      "food": 3186,
+      "name": "Fish, trout, rainbow, farmed, raw",
+      "estimated": false
+    },
     "tsaoko": {
       "per100g": {
         "kcal": 311,
@@ -11241,6 +11426,10 @@
       },
       "raw": []
     },
+    "beurre-maitre-dhotel": {
+      "eaten": {},
+      "raw": []
+    },
     "bi-feng-tang-chao-xia": {
       "eaten": {
         "0-0": 0.55,
@@ -11372,6 +11561,16 @@
       },
       "raw": [
         "1-2"
+      ]
+    },
+    "bouillabaisse": {
+      "eaten": {
+        "0-8": 0,
+        "1-0": 0.7,
+        "1-2": 0.25
+      },
+      "raw": [
+        "3-0"
       ]
     },
     "bruschetta-al-pomodoro": {
@@ -11572,6 +11771,13 @@
       },
       "raw": []
     },
+    "carbonade-flamande": {
+      "eaten": {
+        "2-3": 0,
+        "2-4": 0
+      },
+      "raw": []
+    },
     "carbonara": {
       "eaten": {
         "1-1": 0.1
@@ -11585,6 +11791,17 @@
         "0-1": 0.05
       },
       "raw": []
+    },
+    "carre-dagneau-persille": {
+      "eaten": {
+        "0-0": 0.65,
+        "0-3": 0.2,
+        "1-0": 0.85,
+        "1-1": 0.8
+      },
+      "raw": [
+        "0-0"
+      ]
     },
     "cassoulet": {
       "eaten": {
@@ -12022,12 +12239,35 @@
       },
       "raw": []
     },
+    "consomme": {
+      "eaten": {
+        "0-0": 0.8,
+        "1-0": 0.1,
+        "1-1": 0.02,
+        "1-2": 0.1,
+        "1-3": 0.1,
+        "1-4": 0.1,
+        "1-5": 0.2,
+        "1-6": 0.05,
+        "1-7": 0.05,
+        "1-8": 0.05,
+        "1-9": 0.05
+      },
+      "raw": []
+    },
     "coq-au-vin": {
       "eaten": {
         "0-0": 0.65,
         "0-1": 0.9,
         "0-2": 0.8,
         "0-9": 0
+      },
+      "raw": []
+    },
+    "coquilles-saint-jacques": {
+      "eaten": {
+        "0-0": 0.98,
+        "0-4": 0
       },
       "raw": []
     },
@@ -12417,6 +12657,33 @@
       },
       "raw": []
     },
+    "fond-blanc-de-volaille": {
+      "eaten": {
+        "0-0": 0.15,
+        "1-0": 0.1,
+        "1-1": 0.1,
+        "1-2": 0.05,
+        "1-3": 0.1,
+        "1-4": 0.1,
+        "1-5": 0.05,
+        "1-6": 0.05,
+        "1-7": 0.05
+      },
+      "raw": []
+    },
+    "fond-brun": {
+      "eaten": {
+        "0-0": 0.1,
+        "0-1": 0.1,
+        "1-0": 0.2,
+        "1-1": 0.2,
+        "1-2": 0.1,
+        "1-3": 0.1,
+        "1-4": 0.1,
+        "2-0": 0.57
+      },
+      "raw": []
+    },
     "french-omelette": {
       "eaten": {},
       "raw": [
@@ -12478,6 +12745,16 @@
         "1-0": 0,
         "1-2": 0,
         "1-3": 0
+      },
+      "raw": []
+    },
+    "fumet-de-poisson": {
+      "eaten": {
+        "0-0": 0.05,
+        "1-0": 0.1,
+        "1-1": 0.05,
+        "1-2": 0.1,
+        "1-4": 0.05
       },
       "raw": []
     },
@@ -14384,6 +14661,18 @@
       },
       "raw": []
     },
+    "navarin-dagneau": {
+      "eaten": {
+        "0-0": 0.7,
+        "0-1": 0.2,
+        "0-7": 0.5,
+        "0-8": 0.5,
+        "0-9": 0,
+        "0-10": 0,
+        "0-11": 0
+      },
+      "raw": []
+    },
     "ngheu-hap-sa": {
       "eaten": {
         "0-0": 0.25
@@ -14663,6 +14952,12 @@
       },
       "raw": []
     },
+    "pate-de-campagne": {
+      "eaten": {
+        "2-1": 0
+      },
+      "raw": []
+    },
     "peek-gai-tod-nam-pla": {
       "eaten": {
         "0-0": 0.65,
@@ -14806,6 +15101,13 @@
       "eaten": {},
       "raw": []
     },
+    "pommes-frites": {
+      "eaten": {
+        "0-0": 0.85,
+        "0-1": 0.05
+      },
+      "raw": []
+    },
     "ponzu": {
       "eaten": {
         "1-0": 0.1,
@@ -14854,6 +15156,14 @@
         "0-3": 0.1,
         "0-4": 0.1,
         "1-0": 0.1
+      },
+      "raw": []
+    },
+    "poulet-saute-chasseur": {
+      "eaten": {
+        "0-0": 0.7,
+        "0-3": 0.4,
+        "0-4": 0.4
       },
       "raw": []
     },
@@ -15075,6 +15385,13 @@
     "risotto-alla-milanese": {
       "eaten": {
         "1-0": 0.8
+      },
+      "raw": []
+    },
+    "riz-pilaf": {
+      "eaten": {
+        "1-1": 0,
+        "1-2": 0
       },
       "raw": []
     },
@@ -15988,6 +16305,16 @@
     },
     "tortellini-in-brodo": {
       "eaten": {},
+      "raw": []
+    },
+    "truite-aux-amandes": {
+      "eaten": {
+        "0-0": 0.65,
+        "0-3": 0.5,
+        "0-4": 0.2,
+        "0-5": 0.1,
+        "1-2": 0.4
+      },
       "raw": []
     },
     "tteokbokki": {
