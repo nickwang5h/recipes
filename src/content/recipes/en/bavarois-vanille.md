@@ -2,6 +2,7 @@
 title: Vanilla Bavarois with Raspberry Coulis
 original: Bavarois à la vanille, coulis de framboise
 summary: Gelatin is dissolved in a warm vanilla crème anglaise, which is stirred over ice water until it starts to thicken, folded with whipped cream and set in a mould in the fridge; turned out, it is a softly trembling cream served with a bright red raspberry purée.
+coverAlt: Illustration of vanilla bavarois with raspberry coulis served on a plate
 ingredients:
   - group: Bavarois
     items:

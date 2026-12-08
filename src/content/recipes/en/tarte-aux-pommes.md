@@ -2,6 +2,7 @@
 title: French Apple Tart
 original: Tarte aux pommes
 summary: A thin butter pastry case is spread with a dried-down apple purée and topped with thin apple slices overlapped in a rosette, brushed with butter, sprinkled with sugar and baked until the edges brown, then glazed hot with apricot jam for a glossy finish.
+coverAlt: Illustration of French apple tart, cut on a plate
 ingredients:
   - group: Pastry (pâte à foncer fine)
     items:

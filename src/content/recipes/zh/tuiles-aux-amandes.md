@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/tuiles-aux-amandes.jpg
+coverAlt: 杏仁瓦片装盘后的插画
 title: 杏仁瓦片
 original: Tuiles aux amandes
 cuisine: french

@@ -2,6 +2,7 @@
 title: Pâté Pantin
 original: Pâté pantin
 summary: Pork shoulder and fatback are chopped with salt, cognac, shallot and spices into a forcemeat and wrapped in a sturdy pastry into a rectangular "pillow" without a mould, seam side down, glazed and given two chimneys, then baked until the pastry is golden and the centre reaches 71°C. Sliced thick and eaten hot, or cold on a picnic.
+coverAlt: Illustration of pâté pantin, sliced on a platter
 ingredients:
   - group: Pastry (pâte à pâté)
     items:

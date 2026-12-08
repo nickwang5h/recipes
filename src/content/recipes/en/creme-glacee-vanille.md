@@ -2,6 +2,7 @@
 title: French Vanilla Ice Cream
 original: Crème glacée à la vanille
 summary: A vanilla bean steeps in hot milk, which is whisked into yolks beaten pale with sugar and cooked gently into a crème anglaise that coats a spoon; once thoroughly chilled it is churned in an ice cream machine and firmed in the freezer. French ice cream starts from a pot of custard.
+coverAlt: Illustration of French vanilla ice cream served in a coupe
 ingredients:
   - group: Custard base
     items:

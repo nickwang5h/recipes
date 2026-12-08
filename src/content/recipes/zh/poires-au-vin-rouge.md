@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/poires-au-vin-rouge.jpg
+coverAlt: 红酒炖梨装盘后的插画
 title: 红酒炖梨
 original: Poires pochées au vin rouge
 cuisine: french

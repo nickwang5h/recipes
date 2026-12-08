@@ -2,6 +2,7 @@
 title: Almond Tuiles
 original: Tuiles aux amandes
 summary: Egg white, sugar, a little flour and melted butter make a thin batter that is mixed with sliced almonds, spread into thin rounds and baked until golden at the edges; draped warm over a rolling pin, they set as they cool into thin, crisp curved "tiles".
+coverAlt: Illustration of almond tuiles served on a plate
 ingredients:
   - group: Batter
     items:

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/creme-glacee-vanille.jpg
+coverAlt: 香草冰淇淋装盘后的插画
 title: 香草冰淇淋
 original: Crème glacée à la vanille
 cuisine: french

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pate-pantin.jpg
+coverAlt: 无模酥皮肉派装盘后的插画
 title: 无模酥皮肉派
 original: Pâté pantin
 cuisine: french

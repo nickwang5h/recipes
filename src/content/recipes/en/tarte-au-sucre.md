@@ -2,6 +2,7 @@
 title: Northern French Sugar Tart
 original: Tarte au sucre
 summary: A risen brioche dough is rolled into a round, dimpled with the fingertips, covered with brown sugar, dotted with butter and drizzled with egg yolk and cream, then baked until the sugar melts and bubbles at the edges. Soft bread underneath, a glossy layer of moist caramel on top.
+coverAlt: Illustration of northern French sugar tart, cut on a plate
 ingredients:
   - group: Brioche dough
     items:

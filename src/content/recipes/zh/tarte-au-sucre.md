@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/tarte-au-sucre.jpg
+coverAlt: 北法糖挞装盘后的插画
 title: 北法糖挞
 original: Tarte au sucre
 cuisine: french

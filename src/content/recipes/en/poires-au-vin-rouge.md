@@ -2,6 +2,7 @@
 title: Pears Poached in Red Wine
 original: Poires pochées au vin rouge
 summary: Whole peeled pears are poached gently until tender in red wine with sugar, cinnamon and lemon peel, then left in the wine overnight so the colour soaks in; the next day the wine is reduced to a thick syrup and poured over the chilled pears.
+coverAlt: Illustration of a pear poached in red wine served on a plate
 ingredients:
   - group: Pears
     items:

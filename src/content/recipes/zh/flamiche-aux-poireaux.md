@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/flamiche-aux-poireaux.jpg
+coverAlt: 北法韭葱派装盘后的插画
 title: 北法韭葱派
 original: Flamiche aux poireaux
 cuisine: french

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pissaladiere.jpg
+coverAlt: 尼斯洋葱挞装盘后的插画
 title: 尼斯洋葱挞
 original: Pissaladière
 cuisine: french

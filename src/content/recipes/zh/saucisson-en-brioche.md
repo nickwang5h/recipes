@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/saucisson-en-brioche.jpg
+coverAlt: 布里欧修裹香肠装盘后的插画
 title: 布里欧修裹香肠
 original: Saucisson brioché (saucisson en brioche)
 cuisine: french

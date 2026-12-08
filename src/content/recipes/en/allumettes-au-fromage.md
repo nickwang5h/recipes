@@ -2,6 +2,7 @@
 title: Cheese Allumettes
 original: Allumettes au fromage
 summary: Homemade puff pastry is rolled into a long strip, spread with a thick white sauce flavoured with Gruyère and cayenne, sprinkled with Parmesan and cut into finger-wide sticks, then baked until they puff in layers, golden and crisp. A French nibble to go with an aperitif.
+coverAlt: Illustration of cheese allumettes served on a plate
 ingredients:
   - group: Puff pastry (feuilletage)
     items:

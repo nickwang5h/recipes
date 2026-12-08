@@ -2,6 +2,7 @@
 title: Flamiche (Leek Pie)
 original: Flamiche aux poireaux
 summary: The white of leeks and shallots are stewed soft in butter, a splash of white wine is cooked off, and eggs and thick crème fraîche are stirred in; the filling goes into puff pastry under a puff pastry lid with a small chimney in the centre and bakes until golden and risen. Flaky outside, soft within, eaten warm in winter.
+coverAlt: Illustration of flamiche, cut in its dish
 ingredients:
   - group: Leek filling
     items:

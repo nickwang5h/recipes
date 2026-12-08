@@ -2,6 +2,7 @@
 title: Apple Charlotte
 original: Charlotte aux pommes
 summary: Slices of white bread dipped in melted butter line the bottom and sides of a charlotte mould; apples cooked with butter, sugar, lemon zest and cinnamon into a very thick purée, with a little apricot jam, fill it in a dome, and it bakes until the bread case is golden and crisp, then is turned out and served with apricot sauce.
+coverAlt: Illustration of apple charlotte served on a plate
 ingredients:
   - group: Apple filling
     items:

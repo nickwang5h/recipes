@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/allumettes-au-fromage.jpg
+coverAlt: 奶酪酥条装盘后的插画
 title: 奶酪酥条
 original: Allumettes au fromage
 cuisine: french

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/bavarois-vanille.jpg
+coverAlt: 香草巴伐利亚奶冻配覆盆子酱装盘后的插画
 title: 香草巴伐利亚奶冻配覆盆子酱
 original: Bavarois à la vanille, coulis de framboise
 cuisine: french

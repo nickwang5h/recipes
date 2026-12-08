@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/ballotine-de-volaille.jpg
+coverAlt: 去骨酿馅鸡腿卷装盘后的插画
 title: 去骨酿馅鸡腿卷
 original: Ballotines de volaille, farce mousseline
 cuisine: french

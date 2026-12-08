@@ -2,6 +2,7 @@
 title: Frozen Orange Soufflé
 original: Soufflé glacé à l'orange
 summary: Syrup cooked to 118°C is poured into whipped egg whites for an Italian meringue, which is folded with reduced orange juice, zest, orange liqueur and whipped cream and frozen in ramekins wrapped with a paper collar. With the collar peeled off, the frozen mousse stands above the rim like a soufflé fresh from the oven.
+coverAlt: Illustration of frozen orange soufflé served in a ramekin
 ingredients:
   - group: Orange reduction
     items:

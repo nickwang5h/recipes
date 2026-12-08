@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/charlotte-aux-pommes.jpg
+coverAlt: 苹果夏洛特装盘后的插画
 title: 苹果夏洛特
 original: Charlotte aux pommes
 cuisine: french

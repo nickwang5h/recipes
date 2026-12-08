@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/tarte-aux-pommes.jpg
+coverAlt: 法式苹果挞装盘后的插画
 title: 法式苹果挞
 original: Tarte aux pommes
 cuisine: french

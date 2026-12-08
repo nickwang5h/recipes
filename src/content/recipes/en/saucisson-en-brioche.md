@@ -2,6 +2,7 @@
 title: Sausage in Brioche
 original: Saucisson brioché (saucisson en brioche)
 summary: A large cooked pork sausage is skinned, floured and rolled in egg, wrapped in brioche dough made and chilled the day before, proved again in a loaf tin, brushed with egg and baked golden. Cut into thick slices, each a ring of sausage set in soft bread.
+coverAlt: Illustration of sausage in brioche, sliced on a platter
 ingredients:
   - group: Brioche dough (made the day before)
     items:

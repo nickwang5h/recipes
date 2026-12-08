@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/souffle-glace-a-lorange.jpg
+coverAlt: 冷冻橙子舒芙蕾装盘后的插画
 title: 冷冻橙子舒芙蕾
 original: Soufflé glacé à l'orange
 cuisine: french

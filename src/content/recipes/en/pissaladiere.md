@@ -2,6 +2,7 @@
 title: Pissaladière
 original: Pissaladière
 summary: A yeasted dough enriched with olive oil and egg is covered with onions stewed slowly for 45 minutes until soft, sweet and golden, then topped with anchovies and Niçoise olives near the end of baking. Somewhere between a pizza and a tart, it is a staple of the bakeries and street stalls of Old Nice.
+coverAlt: Illustration of pissaladière served whole
 ingredients:
   - group: Yeasted dough
     items:

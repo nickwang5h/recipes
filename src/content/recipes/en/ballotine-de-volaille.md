@@ -2,6 +2,7 @@
 title: Chicken Ballotines with Mousseline Stuffing
 original: Ballotines de volaille, farce mousseline
 summary: Whole chicken legs are boned with the skin kept whole, spread with a mousseline of chicken breast, egg white and cream, rolled into cylinders, wrapped tightly in plastic wrap and foil and poached in barely simmering water, then unwrapped and browned in butter, and sliced to show a ring of white stuffing.
+coverAlt: Illustration of chicken ballotines, sliced on a plate
 ingredients:
   - group: Chicken legs
     items:
