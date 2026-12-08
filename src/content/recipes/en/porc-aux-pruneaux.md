@@ -2,6 +2,7 @@
 title: Pork Tenderloin Stuffed with Prunes
 original: Filet de porc aux pruneaux
 summary: Prunes soak overnight in white wine; pork tenderloins are filled with a row of prunes down the centre, tied, browned and roasted to 71°C in the centre; the soaking wine dissolves the browned bits in the pan and is reduced, then cream and the rest of the prunes make the sauce.
+coverAlt: Illustration of pork tenderloin stuffed with prunes, sliced on a plate
 ingredients:
   - group: Soaked prunes
     items:

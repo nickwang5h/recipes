@@ -2,6 +2,7 @@
 title: Veal Escalopes with Morels and Cream
 original: Escalopes de veau aux morilles à la crème
 summary: Dried morels are soaked, washed of grit and stewed soft in butter; veal escalopes are pounded and seared fast in clarified butter, the pan deglazed with cognac and the soaking liquid reduced, then the morels and cream are simmered until the sauce coats a spoon and poured over the veal.
+coverAlt: Illustration of veal escalopes with morels served on a plate
 ingredients:
   - group: Morels
     items:

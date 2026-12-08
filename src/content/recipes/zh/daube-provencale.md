@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/daube-provencale.jpg
+coverAlt: 普罗旺斯红酒炖牛肉装盘后的插画
 title: 普罗旺斯红酒炖牛肉
 original: Daube à la provençale
 cuisine: french

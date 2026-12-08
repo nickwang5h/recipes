@@ -2,6 +2,7 @@
 title: Tomates Concassées and Tomato Fondue
 original: Tomates concassées / Fondue de tomates (Portugaise)
 summary: Tomatoes peeled, seeded and diced are raw concassées; cooked down gently with chopped onion and a little garlic until dry, they become the French tomato base fondue de tomates, also called Portugaise, used for stuffings, under eggs and with fish.
+coverAlt: Illustration of tomates concassées served on a plate
 ingredients:
   - group: Tomates concassées
     items:

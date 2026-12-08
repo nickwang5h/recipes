@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/legumes-a-la-grecque.jpg
+coverAlt: 希腊式腌煮蔬菜装盘后的插画
 title: 希腊式腌煮蔬菜
 original: Légumes à la grecque
 cuisine: french

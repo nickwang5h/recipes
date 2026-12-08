@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/porc-aux-pruneaux.jpg
+coverAlt: 西梅酿猪里脊装盘后的插画
 title: 西梅酿猪里脊
 original: Filet de porc aux pruneaux
 cuisine: french

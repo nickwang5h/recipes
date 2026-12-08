@@ -2,6 +2,7 @@
 title: Braised Lettuce
 original: Laitues braisées au jus
 summary: Whole heads of lettuce are blanched until limp, cooled, squeezed and folded, then laid on softened carrot, onion and bacon with stock, covered with a sheet of baking paper and braised slowly in the oven. Soft and full of flavour, they are served as a side under their reduced braising liquid.
+coverAlt: Illustration of braised lettuce served in a dish
 ingredients:
   - group: Lettuce
     items:

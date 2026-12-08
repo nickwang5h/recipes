@@ -2,6 +2,7 @@
 title: Fish Fillets Bercy
 original: Filets de poisson Bercy
 summary: White fish fillets are laid on chopped shallot with white wine and fish stock and poached in the oven under paper; the liquid is reduced to a third, butter and lemon juice are whisked in off the heat, and the sauce goes back over the fish for a moment under the broiler to glaze.
+coverAlt: Illustration of fish fillets Bercy served on a plate
 ingredients:
   - group: Fish
     items:

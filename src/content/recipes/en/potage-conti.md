@@ -2,6 +2,7 @@
 title: Potage Conti
 original: Purée de lentilles, dite Conti
 summary: Green lentils are simmered soft in clear stock with blanched bacon, carrot, onion and a bouquet garni; the herbs are lifted out, the lentils and bacon puréed and sieved, the thickness set with the cooking liquid, and the soup finished with butter, croutons fried in butter and chervil.
+coverAlt: Illustration of potage Conti served in a bowl
 ingredients:
   - group: Lentils
     items:

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/sauce-tomate.jpg
+coverAlt: 法式番茄母酱装盘后的插画
 title: 法式番茄母酱
 original: Sauce tomate
 cuisine: french

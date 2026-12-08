@@ -2,6 +2,7 @@
 title: Velouté Du Barry
 original: Velouté Du Barry
 summary: A white roux with chicken stock and milk makes the base; blanched cauliflower is simmered in it until soft and blended smooth, then just before serving a liaison of egg yolks and cream binds it into a white, silky soup topped with tiny florets.
+coverAlt: Illustration of velouté Du Barry served in a soup cup
 ingredients:
   - group: Base
     items:

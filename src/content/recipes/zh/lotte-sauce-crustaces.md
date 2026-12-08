@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/lotte-sauce-crustaces.jpg
+coverAlt: 虾酱汁浸鮟鱇鱼装盘后的插画
 title: 虾酱汁浸鮟鱇鱼
 original: Lotte, sauce aux crevettes
 cuisine: french

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/civet-de-lapin.jpg
+coverAlt: 红酒炖兔装盘后的插画
 title: 红酒炖兔
 original: Civet de lapin
 cuisine: french

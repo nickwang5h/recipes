@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/veloute-de-volaille.jpg
+coverAlt: 鸡肉蘑菇天鹅绒浓汤装盘后的插画
 title: 鸡肉蘑菇天鹅绒浓汤
 original: Velouté Agnès Sorel
 cuisine: french

@@ -2,6 +2,7 @@
 title: Vegetables à la Grecque
 original: Légumes à la grecque
 summary: Fennel, celery hearts and lengths of leek are blanched, then simmered for 20 minutes in water with olive oil, lemon juice, coriander seed and peppercorns, cooled in the liquid and chilled. Served cold as a starter, sharp, fragrant and lightly oily.
+coverAlt: Illustration of vegetables à la grecque served on a plate
 ingredients:
   - group: Vegetables
     items:

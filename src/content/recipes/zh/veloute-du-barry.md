@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/veloute-du-barry.jpg
+coverAlt: 花椰菜奶油浓汤装盘后的插画
 title: 花椰菜奶油浓汤
 original: Velouté Du Barry
 cuisine: french

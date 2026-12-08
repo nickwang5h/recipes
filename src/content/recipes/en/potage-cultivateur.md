@@ -2,6 +2,7 @@
 title: Potage Cultivateur
 original: Potage cultivateur
 summary: Carrot, turnip, leek, celery and onion are cut to the same small size and sweated in butter over low heat until fragrant but not coloured, then simmered in water; potatoes and bacon go in later and peas at the end. A clear soup of soft vegetables, eaten with dried slices of bread.
+coverAlt: Illustration of potage cultivateur served in a bowl
 ingredients:
   - group: Vegetables
     items:

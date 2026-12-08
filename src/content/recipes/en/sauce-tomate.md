@@ -2,6 +2,7 @@
 title: French Tomato Sauce
 original: Sauce tomate
 summary: The tomato sauce among Escoffier's five mother sauces. Salt pork, carrot and onion are cooked first, flour goes in until lightly golden, then tomatoes and white stock; the covered pot simmers in the oven for an hour and a half and is passed through a sieve into a smooth red sauce.
+coverAlt: Illustration of French tomato sauce served in a bowl
 ingredients:
   - group: Base
     items:

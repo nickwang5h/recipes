@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/duxelles.jpg
+coverAlt: 蘑菇末酱装盘后的插画
 title: 蘑菇末酱
 original: Duxelles
 cuisine: french

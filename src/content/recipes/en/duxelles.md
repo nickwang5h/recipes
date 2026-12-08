@@ -2,6 +2,7 @@
 title: Duxelles
 original: Duxelles
 summary: Mushrooms chopped fine, squeezed of their water and cooked with shallot and onion in butter until no steam is left, giving a dense paste of mushroom flavour. French cooks use it to stuff tomatoes and mushrooms, in forcemeats, and spread over meat before it is wrapped in pastry.
+coverAlt: Illustration of duxelles served in a bowl
 ingredients:
   - group: Duxelles
     items:

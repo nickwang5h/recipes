@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/oeufs-florentine.jpg
+coverAlt: 佛罗伦萨式溏心蛋装盘后的插画
 title: 佛罗伦萨式溏心蛋
 original: Œufs mollets à la florentine
 cuisine: french

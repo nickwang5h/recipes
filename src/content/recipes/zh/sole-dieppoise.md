@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/sole-dieppoise.jpg
+coverAlt: 迪耶普式鳎鱼装盘后的插画
 title: 迪耶普式鳎鱼
 original: Filets de sole dieppoise
 cuisine: french

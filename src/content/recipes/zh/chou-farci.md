@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/chou-farci.jpg
+coverAlt: 整颗酿卷心菜装盘后的插画
 title: 整颗酿卷心菜
 original: Chou farci
 cuisine: french

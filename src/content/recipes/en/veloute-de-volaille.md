@@ -2,6 +2,7 @@
 title: Velouté Agnès Sorel
 original: Velouté Agnès Sorel
 summary: A chicken velouté made from white roux and clear chicken stock takes in a purée of raw mushrooms, is brought to the boil and sieved, then finished with a liaison of egg yolks and cream and a knob of butter, and served over strips of chicken, mushroom and ham.
+coverAlt: Illustration of velouté Agnès Sorel served in a soup cup
 ingredients:
   - group: Chicken velouté base
     items:

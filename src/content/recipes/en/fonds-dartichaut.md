@@ -2,6 +2,7 @@
 title: Artichoke Bottoms
 original: Fonds d'artichaut, cuits dans un blanc
 summary: Large artichokes are stripped of their leaves and trimmed into a shallow cup, rubbed with lemon at every cut, then simmered and cooled in a "blanc" of water, flour and lemon juice. The bottoms can be filled, sliced into salads or served as a side.
+coverAlt: Illustration of artichoke bottoms served on a plate
 ingredients:
   - group: Artichokes
     items:

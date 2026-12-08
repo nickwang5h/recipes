@@ -2,6 +2,7 @@
 title: Braised Duck with Turnips
 original: Caneton braisé aux navets
 summary: A whole duck is browned, the excess fat poured off, the pan deglazed with white wine, and the duck braised covered in demi-glace and brown stock; turnips trimmed into long olives are glazed in duck fat and sugar and go into the pot with pearl onions for the last half hour, soaking up the juices.
+coverAlt: Illustration of braised duck with turnips served on a platter
 ingredients:
   - group: Duck
     items:

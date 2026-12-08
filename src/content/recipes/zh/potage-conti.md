@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/potage-conti.jpg
+coverAlt: 扁豆泥浓汤装盘后的插画
 title: 扁豆泥浓汤
 original: Purée de lentilles, dite Conti
 cuisine: french

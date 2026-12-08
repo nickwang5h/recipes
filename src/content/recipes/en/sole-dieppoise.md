@@ -2,6 +2,7 @@
 title: Sole Dieppoise
 original: Filets de sole dieppoise
 summary: Folded sole fillets are poached in fish stock and mussel liquid; the poaching liquid becomes a white wine sauce, and the fish is ringed with shelled mussels and shrimp and covered in sauce. Dieppe is a Normandy fishing port, and the dish brings fish, mussels and shrimp together.
+coverAlt: Illustration of sole dieppoise served on a plate
 ingredients:
   - group: Mussels
     items:

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pommes-duchesse.jpg
+coverAlt: 公爵夫人土豆泥装盘后的插画
 title: 公爵夫人土豆泥
 original: Pommes duchesse
 cuisine: french

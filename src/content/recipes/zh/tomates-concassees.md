@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/tomates-concassees.jpg
+coverAlt: 番茄碎与葡式番茄底装盘后的插画
 title: 番茄碎与葡式番茄底
 original: Tomates concassées / Fondue de tomates (Portugaise)
 cuisine: french

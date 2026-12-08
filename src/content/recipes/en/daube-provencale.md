@@ -2,6 +2,7 @@
 title: Provençal Beef Daube
 original: Daube à la provençale
 summary: Large pieces of beef chuck marinate for two or three hours in red wine, vinegar and spice; bacon is rendered, pearl onions, carrot, celery and garlic browned in it, then the beef; the marinade and more red wine go in with pork rind and a bouquet garni holding a strip of lemon peel, and the sealed pot braises in the oven for hours.
+coverAlt: Illustration of Provençal beef daube served in a pot
 ingredients:
   - group: Marinated beef
     items:

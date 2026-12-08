@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/canard-aux-navets.jpg
+coverAlt: 芜菁焖鸭装盘后的插画
 title: 芜菁焖鸭
 original: Caneton braisé aux navets
 cuisine: french

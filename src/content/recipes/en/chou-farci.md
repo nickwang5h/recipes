@@ -2,6 +2,7 @@
 title: Whole Stuffed Cabbage
 original: Chou farci
 summary: A whole Savoy cabbage is blanched soft and cored, pork stuffing with onion, parsley and rice is spread between its layers of leaves, and it is pressed back into shape, wrapped in bacon, tied and braised slowly in the oven in stock. Cut open, it shows layers of leaf and meat like a round cake.
+coverAlt: Illustration of whole stuffed cabbage, cut open on a plate
 ingredients:
   - group: Cabbage
     items:

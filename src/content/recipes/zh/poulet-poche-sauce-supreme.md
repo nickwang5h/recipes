@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/poulet-poche-sauce-supreme.jpg
+coverAlt: 白煮全鸡配至尊酱装盘后的插画
 title: 白煮全鸡配至尊酱
 original: Poulet poché, sauce suprême
 cuisine: french

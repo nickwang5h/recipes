@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/merlan-colbert.jpg
+coverAlt: 柯尔贝尔炸鱼装盘后的插画
 title: 柯尔贝尔炸鱼
 original: Merlan Colbert
 cuisine: french

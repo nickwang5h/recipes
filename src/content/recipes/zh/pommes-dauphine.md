@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pommes-dauphine.jpg
+coverAlt: 太子妃土豆球装盘后的插画
 title: 太子妃土豆球
 original: Pommes dauphine
 cuisine: french

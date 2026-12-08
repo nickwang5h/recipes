@@ -2,6 +2,7 @@
 title: Chicken en Cocotte Grand-mère
 original: Poulet en cocotte grand-mère
 summary: A whole chicken is browned in butter in a heavy lidded pot and finished in the oven; halfway through, browned bacon, pearl onions cooked in butter, potatoes and mushrooms go in around it, and everything cooks through together and comes to the table in the pot.
+coverAlt: Illustration of chicken en cocotte grand-mère served in a pot
 ingredients:
   - group: Chicken
     items:

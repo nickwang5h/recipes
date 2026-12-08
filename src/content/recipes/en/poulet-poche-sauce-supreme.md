@@ -2,6 +2,7 @@
 title: Poached Chicken with Sauce Suprême
 original: Poulet poché, sauce suprême
 summary: A trussed whole chicken is poached gently in white stock in a pot just big enough to hold it; part of the poaching liquid becomes a white-roux velouté reduced with mushroom liquor and cream into a snow-white sauce suprême, part cooks the rice, and the carved chicken is served under the sauce.
+coverAlt: Illustration of poached chicken with sauce suprême served on a plate
 ingredients:
   - group: Poaching
     items:

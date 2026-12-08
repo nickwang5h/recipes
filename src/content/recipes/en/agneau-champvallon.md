@@ -2,6 +2,7 @@
 title: Lamb Chops Champvallon
 original: Côtelettes d'agneau Champvallon
 summary: Lamb shoulder chops are browned on both sides and laid on onions softened in butter, with stock almost to cover, and braised 20 minutes in the oven; then thin potato slices go over the top and it bakes on until the potatoes have soaked up the lamb juices, the top is golden and the liquid has nearly gone.
+coverAlt: Illustration of lamb chops Champvallon served in a baking dish
 ingredients:
   - group: Lamb
     items:

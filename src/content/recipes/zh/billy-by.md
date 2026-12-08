@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/billy-by.jpg
+coverAlt: 藏红花奶油青口汤装盘后的插画
 title: 藏红花奶油青口汤
 original: Potage Billy By (crème de moules au safran)
 cuisine: french

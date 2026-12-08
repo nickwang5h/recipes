@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/poulet-en-cocotte-grand-mere.jpg
+coverAlt: 祖母式砂锅鸡装盘后的插画
 title: 祖母式砂锅鸡
 original: Poulet en cocotte grand-mère
 cuisine: french

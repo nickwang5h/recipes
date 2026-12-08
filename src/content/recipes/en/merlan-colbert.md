@@ -2,6 +2,7 @@
 title: Whiting Colbert
 original: Merlan Colbert
 summary: Small whole fish are opened down the back and the backbone removed, dipped in milk, floured, coated in egg and fine breadcrumbs and fried in hot oil until golden; the opening along the back is filled with maître d'hôtel butter that melts slowly into the hot fish, with lemon alongside.
+coverAlt: Illustration of whiting Colbert served on a plate
 ingredients:
   - group: Fish
     items:

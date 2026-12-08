@@ -2,6 +2,7 @@
 title: Rabbit Civet
 original: Civet de lapin
 summary: Rabbit marinates two or three hours with cognac, olive oil and onion; bacon is browned, onions coloured, flour cooked into a golden roux, and the rabbit turned in it, then covered with red wine and simmered slowly. The sauce is finished with the rabbit's liver (traditionally its blood), with bacon, pearl onions, mushrooms and fried bread.
+coverAlt: Illustration of rabbit civet served on a plate
 ingredients:
   - group: Marinated rabbit
     items:

@@ -2,6 +2,7 @@
 title: Eggs Florentine
 original: Œufs mollets à la florentine
 summary: Eggs go into boiling water for 6 minutes, then into cold water to be peeled, whites set and yolks runny; they sit on spinach softened in butter under a coat of cheese sauce (Mornay), sprinkled with cheese and browned in the oven, so the yolks run into the spinach when cut.
+coverAlt: Illustration of eggs Florentine served in a baking dish
 ingredients:
   - group: Soft-boiled eggs
     items:

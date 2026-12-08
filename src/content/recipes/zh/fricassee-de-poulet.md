@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/fricassee-de-poulet.jpg
+coverAlt: 白汁炖鸡装盘后的插画
 title: 白汁炖鸡
 original: Fricassée de poulet
 cuisine: french

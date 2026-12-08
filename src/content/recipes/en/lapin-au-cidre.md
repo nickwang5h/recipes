@@ -2,6 +2,7 @@
 title: Rabbit in Cider
 original: Lapin au cidre
 summary: Rabbit is browned in butter, flamed with a splash of Calvados if you like; shallots and garlic are softened, dry cider reduced by half, cream added, and the rabbit braised covered in the oven until it falls off the bone. Served with apples fried in butter, in a sauce that is fresh with apple and round with cream.
+coverAlt: Illustration of rabbit in cider served on a plate
 ingredients:
   - group: Rabbit
     items:

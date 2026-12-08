@@ -2,6 +2,7 @@
 title: Monkfish with Shrimp Sauce
 original: Lotte, sauce aux crevettes
 summary: Shrimp shells are cooked slowly in butter until it turns red and strained into shrimp butter; monkfish is poached in fish stock and white wine, the liquid made into a fish velouté and reduced with cream, then shrimp butter and shrimp are stirred in off the heat for an orange-red sauce over white fish.
+coverAlt: Illustration of monkfish with shrimp sauce served on a plate
 ingredients:
   - group: Shrimp butter
     items:

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/poisson-bercy.jpg
+coverAlt: 贝西式白鱼柳装盘后的插画
 title: 贝西式白鱼柳
 original: Filets de poisson Bercy
 cuisine: french

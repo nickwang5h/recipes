@@ -2,6 +2,7 @@
 title: Duchess Potatoes
 original: Pommes duchesse
 summary: Potatoes are boiled, dried in the oven, pressed into a purée and dried further in the pan with butter, egg yolks, salt and nutmeg, then piped into rosettes, brushed with egg and baked until the edges turn golden. Thin and crisp outside, smooth inside.
+coverAlt: Illustration of duchess potatoes served on a plate
 ingredients:
   - group: Potato purée
     items:

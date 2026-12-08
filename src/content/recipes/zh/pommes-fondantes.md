@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pommes-fondantes.jpg
+coverAlt: 黄油高汤焖土豆装盘后的插画
 title: 黄油高汤焖土豆
 original: Pommes fondantes
 cuisine: french

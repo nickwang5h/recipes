@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/escalope-aux-morilles.jpg
+coverAlt: 羊肚菌奶油酱小牛肉片装盘后的插画
 title: 羊肚菌奶油酱小牛肉片
 original: Escalopes de veau aux morilles à la crème
 cuisine: french

@@ -2,6 +2,7 @@
 title: Quail with Grapes
 original: Cailles aux raisins
 summary: Whole trussed quail are browned in butter and cooked covered in the pan; the pan is deglazed with white wine and a few drops of lemon juice, a little reduced chicken stock makes a small amount of sauce, and it is poured over the quail and peeled green grapes and brought hot to the table in the pot.
+coverAlt: Illustration of quail with grapes served in a dish
 ingredients:
   - group: Quail
     items:

@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/gnocchi-a-la-parisienne.jpg
+coverAlt: 巴黎式焗泡芙团子装盘后的插画
 title: 巴黎式焗泡芙团子
 original: Gnocchi à la parisienne
 cuisine: french

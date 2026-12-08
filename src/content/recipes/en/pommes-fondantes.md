@@ -2,6 +2,7 @@
 title: Fondant Potatoes
 original: Pommes fondantes
 summary: Potatoes are cut into cylinders of even height, both flat ends browned, then basted with butter, garlic and thyme and finished in the oven with chicken stock. They come out crisp and golden top and bottom and meltingly soft inside, full of butter and stock.
+coverAlt: Illustration of fondant potatoes served on a plate
 ingredients:
   - group: Potatoes
     items:

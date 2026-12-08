@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/fonds-dartichaut.jpg
+coverAlt: 削洋蓟心装盘后的插画
 title: 削洋蓟心
 original: Fonds d'artichaut, cuits dans un blanc
 cuisine: french

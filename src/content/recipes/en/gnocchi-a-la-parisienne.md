@@ -2,6 +2,7 @@
 title: Gnocchi à la Parisienne
 original: Gnocchi à la parisienne
 summary: Choux paste made with milk and mixed with Parmesan is piped in short lengths into barely simmering salted water and cooked until the dumplings float, then laid on cheese sauce, covered with more sauce, sprinkled with cheese and butter and gratinéed until golden; they puff again in the oven.
+coverAlt: Illustration of gnocchi à la parisienne served in a baking dish
 ingredients:
   - group: Choux paste
     items:

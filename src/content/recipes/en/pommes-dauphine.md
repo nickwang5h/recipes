@@ -2,6 +2,7 @@
 title: Dauphine Potatoes
 original: Pommes dauphine
 summary: Dry mashed potato beaten with egg yolks is mixed roughly half and half with choux paste, dropped in small balls from two spoons into 170°C oil and fried until puffed and golden. A thin crisp shell around an inside as light as a potato-flavoured cream puff.
+coverAlt: Illustration of Dauphine potatoes served on a plate
 ingredients:
   - group: Potato purée
     items:

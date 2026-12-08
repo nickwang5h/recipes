@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/pommes-anna.jpg
+coverAlt: 安娜土豆饼装盘后的插画
 title: 安娜土豆饼
 original: Pommes Anna
 cuisine: french

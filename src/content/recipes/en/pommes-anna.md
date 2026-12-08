@@ -2,6 +2,7 @@
 title: Pommes Anna
 original: Pommes Anna
 summary: Potatoes are sliced thin enough to see light through and layered in overlapping circles, five or six layers deep, in a heavy pan coated with clarified butter, each layer brushed with butter and salted; covered and baked, the cake is turned out golden and glossy, and cuts into distinct layers.
+coverAlt: Illustration of pommes Anna, cut on a plate
 ingredients:
   - group: Pommes Anna
     items:

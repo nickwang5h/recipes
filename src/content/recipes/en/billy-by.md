@@ -2,6 +2,7 @@
 title: Billi Bi (Cream of Mussel Soup)
 original: Potage Billy By (crème de moules au safran)
 summary: Mussels are steamed open with white wine and shallot and their liquid strained; leek is softened, simmered 15 minutes with fish stock and the mussel liquid, blended, finished with saffron and cream, and the shelled mussels go back in just to warm through.
+coverAlt: Illustration of Billi Bi served in a bowl
 ingredients:
   - group: Steamed mussels
     items:

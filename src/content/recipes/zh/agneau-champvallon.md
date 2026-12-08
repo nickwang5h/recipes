@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/agneau-champvallon.jpg
+coverAlt: 尚瓦隆焗羊排土豆装盘后的插画
 title: 尚瓦隆焗羊排土豆
 original: Côtelettes d'agneau Champvallon
 cuisine: french

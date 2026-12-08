@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/potage-cultivateur.jpg
+coverAlt: 农家蔬菜汤装盘后的插画
 title: 农家蔬菜汤
 original: Potage cultivateur
 cuisine: french

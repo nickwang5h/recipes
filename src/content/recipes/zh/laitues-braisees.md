@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/laitues-braisees.jpg
+coverAlt: 焖生菜装盘后的插画
 title: 焖生菜
 original: Laitues braisées au jus
 cuisine: french

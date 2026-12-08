@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/cailles-aux-raisins.jpg
+coverAlt: 葡萄焖鹌鹑装盘后的插画
 title: 葡萄焖鹌鹑
 original: Cailles aux raisins
 cuisine: french

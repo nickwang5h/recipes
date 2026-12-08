@@ -2,6 +2,7 @@
 title: Chicken Fricassée
 original: Fricassée de poulet
 summary: Chicken pieces are firmed in butter until white but not browned, dusted with flour and simmered in white stock right in the sauce with pearl onions and mushrooms; a liaison of egg yolks and cream finishes an ivory, velvety sauce.
+coverAlt: Illustration of chicken fricassée served on a plate
 ingredients:
   - group: Chicken
     items:

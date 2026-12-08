@@ -1,4 +1,6 @@
 ---
+cover: ../../../assets/covers/recipes/lapin-au-cidre.jpg
+coverAlt: 诺曼底苹果酒炖兔装盘后的插画
 title: 诺曼底苹果酒炖兔
 original: Lapin au cidre
 cuisine: french
