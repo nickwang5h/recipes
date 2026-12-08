@@ -148,3 +148,15 @@ slug 一旦发布就不改。✅ = 已发布。
 | pommes-duchesse | 公爵夫人土豆泥 | 菜谱 | starch-gelatinization, protein-coagulation | ✅ |
 | pommes-anna | 安娜土豆饼 | 菜谱 | starch-gelatinization, maillard-reaction | ✅ |
 | pommes-dauphine | 太子妃土豆球 | 菜谱 | starch-gelatinization, leavening | ✅ |
+| poulet-en-cocotte-grand-mere | 祖母式砂锅鸡 | 菜谱 | maillard-reaction, heat-transfer | ✅ |
+| fricassee-de-poulet | 白汁炖鸡 | 菜谱 | protein-coagulation, starch-gelatinization | ✅ |
+| poulet-poche-sauce-supreme | 白煮全鸡配至尊酱 | 菜谱 | protein-coagulation, collagen-gelatin | ✅ |
+| daube-provencale | 普罗旺斯红酒炖牛肉 | 菜谱 | collagen-gelatin, acid | ✅ |
+| agneau-champvallon | 尚瓦隆焗羊排土豆 | 菜谱 | collagen-gelatin, starch-gelatinization | ✅ |
+| canard-aux-navets | 芜菁焖鸭 | 菜谱 | maillard-reaction, caramelization | ✅ |
+| civet-de-lapin | 红酒炖兔 | 菜谱 | collagen-gelatin, starch-gelatinization | ✅ |
+| lapin-au-cidre | 诺曼底苹果酒炖兔 | 菜谱 | maillard-reaction, emulsification | ✅ |
+| porc-aux-pruneaux | 西梅酿猪里脊 | 菜谱 | maillard-reaction, protein-coagulation | ✅ |
+| cailles-aux-raisins | 葡萄焖鹌鹑 | 菜谱 | maillard-reaction, heat-transfer | ✅ |
+| escalope-aux-morilles | 羊肚菌奶油酱小牛肉片 | 菜谱 | protein-coagulation, umami | ✅ |
+| chou-farci | 整颗酿卷心菜 | 菜谱 | meat-paste, blanching | ✅ |

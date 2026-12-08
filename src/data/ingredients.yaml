@@ -648,3 +648,9 @@
 - { id: whiting, zh: 牙鳕, aliases: [鳕鱼仔, 银无须鳕, merlan, 整条小白鱼], en: Whole whiting / silver hake (frozen at fishmongers), kind: seafood, where: specialty, substitutes: [trout] }
 - { id: monkfish, zh: 鮟鱇鱼, aliases: [琵琶鱼, 鮟鱇鱼尾, lotte], en: Monkfish tail (fishmonger), kind: seafood, where: specialty, substitutes: [cod] }
 - { id: sole-fillets, zh: 鳎鱼柳, aliases: [比目鱼柳, 鲽鱼柳, 龙利鱼柳], en: Sole fillets (flounder / plaice / grey sole), kind: seafood, where: mainstream, substitutes: [dover-sole, cod] }
+- { id: dried-morels, zh: 干羊肚菌, aliases: [羊肚菌, 干羊肚菌菇, morilles], en: Dried morel mushrooms, kind: dried, where: specialty, pantry: true, substitutes: [dried-porcini] }
+- { id: quail, zh: 鹌鹑, aliases: [整只鹌鹑, 冷冻鹌鹑], en: Whole quail (fresh or frozen), kind: poultry, where: asian }
+- { id: grapes, zh: 葡萄, aliases: [无籽白葡萄, 青提, 无籽绿葡萄], en: Seedless green grapes, kind: fruit, where: mainstream, season: [8, 9, 10] }
+- { id: prunes, zh: 西梅干, aliases: [去核西梅, 西梅, 黑枣干, pruneaux], en: Pitted prunes (dried plums), kind: dried, where: mainstream, pantry: true }
+- { id: dry-cider, zh: 干型苹果酒, aliases: [苹果酒, 干苹果酒, cidre brut], en: Dry hard apple cider (cidre brut), kind: alcohol, where: mainstream, substitutes: [dry-white-wine] }
+- { id: calvados, zh: 卡尔瓦多斯苹果白兰地, aliases: [苹果白兰地, Calvados], en: Calvados (apple brandy), kind: alcohol, where: specialty, pantry: true, substitutes: [brandy] }

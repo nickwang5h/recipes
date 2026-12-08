@@ -24,7 +24,7 @@ translated: 2026-11-22
 
 Two things thicken it. When the flour in the roux meets hot liquid, its starch takes up water and swells (see [starch gelatinization](/principles/starch-gelatinization/)); the gelatin drawn out of the bones into the stock adds a further silky body (see [collagen and gelatin](/principles/collagen-gelatin/)). This makes about 400 ml.
 
-It is rarely served on its own; it is the base for other sauces. Finish it with cream and it becomes *sauce suprême*; add egg yolks and cream and it becomes *sauce allemande*; the sauce in [blanquette de veau](/recipes/blanquette-de-veau/), made from the cooking liquid and a white roux, is also a velouté.
+It is rarely served on its own; it is the base for other sauces. Finish it with cream and it becomes *sauce suprême* (see [poached chicken with sauce suprême](/recipes/poulet-poche-sauce-supreme/)); add egg yolks and cream and it becomes *sauce allemande*; the sauce in [blanquette de veau](/recipes/blanquette-de-veau/), made from the cooking liquid and a white roux, is also a velouté.
 
 ## Steps
 

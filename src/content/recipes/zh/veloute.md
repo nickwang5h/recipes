@@ -38,7 +38,7 @@ updated: 2026-11-22
 
 酱变稠靠两样东西。roux 里的面粉遇到热汤，淀粉吸水膨胀，见[淀粉糊化](/principles/starch-gelatinization/)；高汤里熬出来的明胶再给酱添一层黏滑，见[胶原与明胶](/principles/collagen-gelatin/)。这些用量煮好约 400 ml。
 
-它很少单独上桌，多是做别的酱的底子。加奶油收浓就是 *sauce suprême*，加蛋黄和奶油就是 *sauce allemande*；[白汁烩小牛肉](/recipes/blanquette-de-veau/)用原汤和白 roux 做的也是它。
+它很少单独上桌，多是做别的酱的底子。加奶油收浓就是 *sauce suprême*（见[白煮全鸡配至尊酱](/recipes/poulet-poche-sauce-supreme/)），加蛋黄和奶油就是 *sauce allemande*；[白汁烩小牛肉](/recipes/blanquette-de-veau/)用原汤和白 roux 做的也是它。
 
 ## 步骤
 
