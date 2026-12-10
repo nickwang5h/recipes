@@ -289,3 +289,9 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
   .sheet-side { top: 0; bottom: 0; left: auto; right: 0; width: 22rem; height: auto; max-height: none; padding: 0.5rem 0.5rem 0.75rem; opacity: 1; transform: translateX(100%); }
   .sheet-side.is-on { transform: none; }
 }
+
+/* A mouse can't swipe: on a desktop, filters that don't fit (a larger system text size) wrap to a second row
+   instead of hiding past the edge behind a scrollbar that isn't drawn. */
+@media (hover: hover) and (pointer: fine) {
+  .draw-filters { flex-wrap: wrap; overflow-x: visible; }
+}

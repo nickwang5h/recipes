@@ -967,3 +967,27 @@ html[lang="en"] {
   --font-sans: "Latin Punct Sans", "Kiki Page Sans", "Source Han Sans SC", "Kiki Sans Fallback", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-reading: "Latin Punct Serif", "Kiki Page Reading", "LXGW WenKai", "Kiki Reading Fallback", "Kaiti SC", "KaiTi", serif;
 }
+
+/* ---------- Desktop reading: the steps get the room beside them ---------- */
+/* The recipe column was one measure (68ch, about 35 characters) wide, and a step with a picture gave
+   200px of that to the picture, so step text ran 18 characters to a line with empty page to its right.
+   On wide screens the column now grows by the picture's width: paragraphs and lists keep the measure,
+   and the step text keeps about 34 characters next to its picture. A step without a picture keeps the
+   same text width, so the steps' right edge doesn't jump from one to the next. */
+@media (min-width: 900px) {
+  .prose.recipe-body { max-width: calc(var(--measure) + 14rem); }
+  .recipe-body > :not(.recipe-content), .recipe-content > :not(ol) { max-width: var(--measure); }
+  .recipe-content ol > li.checkable:not(.has-pic) { padding-right: 13.6rem; }
+}
+/* Just past 900px the ingredients take their column and a picture beside the step would leave its text
+   under 26 characters a line: there the picture goes under its step, as on a phone. A little wider, a
+   smaller picture leaves the text its 26 or more. */
+@media (min-width: 900px) and (max-width: 1079px) {
+  .recipe-content ol > li.has-pic { display: block; }
+  .recipe-content ol > li.has-pic .step-pic { margin: 0.6rem 0 0.2rem; max-width: 15rem; }
+  .recipe-content ol > li.checkable:not(.has-pic) { padding-right: 0; }
+}
+@media (min-width: 1080px) and (max-width: 1279px) {
+  .recipe-content ol > li.has-pic { grid-template-columns: minmax(0, 1fr) 10.5rem; }
+  .recipe-content ol > li.checkable:not(.has-pic) { padding-right: 11.6rem; }
+}

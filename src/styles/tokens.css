@@ -9,6 +9,14 @@
   src: local("PingFang SC"), local("PingFangSC-Regular"), local("Microsoft YaHei"), local("Noto Sans CJK SC"), local("Hiragino Sans GB");
   ascent-override: 116%; descent-override: 28.8%; line-gap-override: 0%;
 }
+/* The bold the page asks for (600) while the web font loads: without a face of its own the browser fakes it
+   by thickening the regular one. Microsoft YaHei, PingFang and Noto have a real bold; use it. */
+@font-face {
+  font-family: "Kiki Sans Fallback";
+  src: local("PingFang SC Semibold"), local("PingFangSC-Semibold"), local("Microsoft YaHei Bold"), local("MicrosoftYaHei-Bold"), local("Noto Sans CJK SC Bold"), local("Hiragino Sans GB W6");
+  font-weight: 600 700;
+  ascent-override: 116%; descent-override: 28.8%; line-gap-override: 0%;
+}
 @font-face {
   font-family: "Kiki Reading Fallback";
   src: local("Kaiti SC"), local("STKaiti"), local("KaiTi"), local("Songti SC"), local("SimSun");
