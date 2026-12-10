@@ -403,6 +403,12 @@ button.chip[aria-pressed="true"] { background: var(--text); border-color: var(--
   body { font-size: 11pt; background: #fff; }
   .site-header, .site-footer, .cover, .step-pic, .kit-controls, .servings-static, .scale-note, .related-recipes,
   .offline-save, .page-head nav, .sources, .section-title:has(+ .sources), .recipe-body > .meta, .visually-hidden { display: none !important; }
+  /* Paper is narrower than 760px, so the page prints in its phone layout: without these the action bar
+     (常做 · 加到菜单 · 开始做) sat at the foot of every printed page, over the text, and the back arrow and
+     the fridge button printed too. */
+  .actbar, .recipe-topbar, .back-btn, [data-add-missing], [data-have] { display: none !important; }
+  .nutrition-table :is(th, td) { padding-top: 0.1rem; padding-bottom: 0.1rem; }
+  .nutrition-energy strong { font-size: 14pt; }
   main { padding: 0; }
   .wrap { max-width: none; padding: 0; }
   .page-head { margin-bottom: 1rem; }
@@ -1033,4 +1039,17 @@ html[lang="en"] {
       linear-gradient(to top, color-mix(in srgb, var(--text) 22%, transparent), transparent) 0 100% / 100% 1.75rem no-repeat scroll,
       var(--paper);
   }
+}
+
+/* Short laptop screens (1366×768): the title block's gaps pushed the first step to the screen's bottom
+   edge, under it on recipes with a two-paragraph intro. Tighter gaps there bring the first step and the
+   first ingredients onto the first screen; taller screens keep the air. */
+@media screen and (min-width: 900px) and (max-height: 820px) {
+  main { padding-top: 1rem; }
+  .hero { margin-bottom: 0.9rem; }
+  .hero .page-head .original { margin: 0.25rem 0 0; }
+  .hero .page-head > nav { margin-top: 0.75rem; }
+  .hero .mine-bar { margin-top: 0.6rem; }
+  .hero .mine-note { margin-top: 0.4rem; }
+  .recipe-content > h2:has(+ ol) { margin-top: 1.5rem; }
 }
