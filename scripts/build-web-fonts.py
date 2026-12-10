@@ -176,12 +176,13 @@ def main() -> None:
             for index, codepoints in enumerate(slices[kind]):
                 name = f'{kind[0]}{index:03d}-{digest(font["source"], codepoints)}.woff2'
                 jobs.append((str(source), str(SLICE_DIR / font['slug'] / name), codepoints))
-                # The slices nearly every page draws (Latin, the site's symbols, the first common slice) wait a
-                # moment (100 ms) for their file before drawing a fallback: on a fast connection they arrive in
-                # time and the page doesn't jump while lines mix web and fallback glyphs (CLS); on a slow one
-                # the text still shows at once instead of waiting for the font.
-                display = 'fallback' if (kind == 'base' and index < 2) or (kind == 'common' and index == 0) else 'swap'
-                css.append(face(font['family'], font['weight'], f"/fonts/{font['slug']}/{name}", codepoints, display))
+                # Every slice swaps in whenever it arrives. The slices nearly every page draws (Latin, the
+                # site's symbols, the first common slice) were "fallback", so on a slow connection (Slow 4G:
+                # 4 to 8 seconds) they missed the 3-second window and were never used, while the later slices
+                # still swapped in: the common characters of a paragraph stayed in the system kaiti and the
+                # rest turned to WenKai, for good. The fallback faces in tokens.css take the web fonts' metrics,
+                # so the late swap doesn't move lines.
+                css.append(face(font['family'], font['weight'], f"/fonts/{font['slug']}/{name}", codepoints))
 
         # Each page's own file, under its own family name (first in the --font-sans and --font-reading
         # stacks): the characters it draws in this font beyond Latin and the first slice. A character
