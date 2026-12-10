@@ -970,8 +970,8 @@ html[lang="en"] .lede { max-width: 35rem; }
 
 /* English pages: the CJK fonts draw curly quotes, dashes and the ellipsis full-width ("What’ s"), so
    those few characters come from a Latin system font first. Chinese pages keep the full-width forms. */
-@font-face { font-family: "Latin Punct Sans"; src: local("Helvetica Neue"), local("Segoe UI"), local("Roboto"), local("Arial"); unicode-range: U+2013-2014, U+2018-201F, U+2026, U+00B7; }
-@font-face { font-family: "Latin Punct Serif"; src: local("Georgia"), local("Times New Roman"), local("Noto Serif"); unicode-range: U+2013-2014, U+2018-201F, U+2026, U+00B7; }
+@font-face { font-family: "Latin Punct Sans"; src: local("Helvetica Neue"), local("Segoe UI"), local("Roboto"), local("Arial"); unicode-range: U+2013-2014, U+2018-201F, U+2026, U+00B7, U+00D7, U+00F7; }
+@font-face { font-family: "Latin Punct Serif"; src: local("Georgia"), local("Times New Roman"), local("Noto Serif"); unicode-range: U+2013-2014, U+2018-201F, U+2026, U+00B7, U+00D7, U+00F7; }
 html[lang="en"] {
   --font-sans: "Latin Punct Sans", "Kiki Page Sans", "Source Han Sans SC", "Kiki Sans Fallback", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-reading: "Latin Punct Serif", "Kiki Page Reading", "LXGW WenKai", "Kiki Reading Fallback", "Kaiti SC", "KaiTi", serif;
@@ -1014,4 +1014,23 @@ html[lang="en"] {
   .prose :is(th, td) { padding-left: 0.6rem; padding-right: 0.6rem; }
   .prose th { white-space: nowrap; }
   .prose td:first-child { word-break: keep-all; }
+}
+
+/* Chinese pages keep full-width punctuation in Chinese text, but Latin passages get the narrow forms:
+   a dish's or principle's name in Latin letters (.original without a lang), an ingredient's English
+   name, and source titles and authors that are mostly Latin (SourceList marks them .latin). */
+.original:not([lang]), html:not([lang="en"]) .ing-en { font-family: "Latin Punct Sans", var(--font-sans); }
+.sources .latin { font-family: "Latin Punct Serif", var(--font-reading); }
+
+/* The ingredients box scrolls on its own beside the steps, and with a long list its last rows were cut at
+   the box's edge with nothing to say there was more (Mac scrollbars only show while scrolling). A shadow
+   at the bottom edge says so: it is drawn only while rows are hidden below, because the paper-coloured
+   cover rides at the end of the content (local) and hides it once the end is in view, or when it all fits. */
+@media screen and (min-width: 900px) {
+  .recipe-aside {
+    background:
+      linear-gradient(to bottom, transparent, var(--paper) 1.5rem) 0 100% / 100% 3rem no-repeat local,
+      linear-gradient(to top, color-mix(in srgb, var(--text) 22%, transparent), transparent) 0 100% / 100% 1.75rem no-repeat scroll,
+      var(--paper);
+  }
 }

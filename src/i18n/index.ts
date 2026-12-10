@@ -74,6 +74,15 @@ export function formatTotal({ prep, cook }: { prep: number; cook: number }, lang
 /** "12 道菜" / "12 recipes". */
 export const dishCount = (n: number, lang: Lang) => (lang === 'en' ? `${n} ${n === 1 ? 'recipe' : 'recipes'}` : `${n} 道菜`);
 
+/** Mostly Latin letters (a book title, an author's name), so its quotes and apostrophes should be the narrow
+ *  Latin ones even on a Chinese page: “Mousseline”, d’Hôtel. Chinese with a Latin word or two is not. */
+export function mostlyLatin(text: string | undefined): boolean {
+  if (!text) return false;
+  const latin = text.match(/[A-Za-zÀ-ɏ]/g)?.length ?? 0;
+  const cjk = text.match(/[一-鿿぀-ヿ가-힯]/g)?.length ?? 0;
+  return latin > cjk;
+}
+
 /** The `lang` of a name in its own script, so it isn't set in a fake italic: 可乐鸡翅, 親子丼, 김치, ผัดไทย. */
 export function scriptLang(text: string | undefined): string | undefined {
   if (!text) return undefined;

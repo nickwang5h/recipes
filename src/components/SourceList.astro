@@ -1,5 +1,5 @@
 ---
-import { langOf } from '../i18n';
+import { langOf, mostlyLatin } from '../i18n';
 
 interface Props {
   sources: { title: string; author?: string; url?: string }[];
@@ -13,8 +13,8 @@ const en = langOf(Astro.url) === 'en';
 <ol class="sources">
   {sources.map((s) => (
     <li>
-      {s.author && <>{s.author}{en ? ', ' : '，'}</>}
-      {s.url ? <a href={s.url} rel="noopener">{s.title}</a> : <cite>{s.title}</cite>}
+      {s.author && <><span class:list={{ latin: mostlyLatin(s.author) }}>{s.author}</span>{en ? ', ' : '，'}</>}
+      {s.url ? <a class:list={{ latin: mostlyLatin(s.title) }} href={s.url} rel="noopener">{s.title}</a> : <cite class:list={{ latin: mostlyLatin(s.title) }}>{s.title}</cite>}
     </li>
   ))}
 </ol>
