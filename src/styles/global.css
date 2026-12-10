@@ -982,7 +982,7 @@ html[lang="en"] .lede { max-width: 35rem; }
 @font-face { font-family: "Latin Punct Sans"; src: local("Helvetica Neue"), local("Segoe UI"), local("Roboto"), local("Arial"); unicode-range: U+2013-2014, U+2018-201F, U+2026, U+00B7, U+00D7, U+00F7; }
 @font-face { font-family: "Latin Punct Serif"; src: local("Georgia"), local("Times New Roman"), local("Noto Serif"); unicode-range: U+2013-2014, U+2018-201F, U+2026, U+00B7, U+00D7, U+00F7; }
 html[lang="en"] {
-  --font-sans: "Latin Punct Sans", "Kiki Page Sans", "Source Han Sans SC", "Kiki Sans Fallback", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-sans: "Latin Punct Sans", "Kiki Page Sans", "Source Han Sans SC", "Kiki Sans Fallback", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
   --font-reading: "Latin Punct Serif", "Kiki Page Reading", "LXGW WenKai", "Kiki Reading Fallback", "Kaiti SC", "KaiTi", serif;
 }
 
@@ -1028,8 +1028,13 @@ html[lang="en"] {
 /* Chinese pages keep full-width punctuation in Chinese text, but Latin passages get the narrow forms:
    a dish's or principle's name in Latin letters (.original without a lang), an ingredient's English
    name, and source titles and authors that are mostly Latin (SourceList marks them .latin). */
-.original:not([lang]), html:not([lang="en"]) .ing-en { font-family: "Latin Punct Sans", var(--font-sans); }
-.sources .latin { font-family: "Latin Punct Serif", var(--font-reading); }
+/* Latin passages on Chinese pages take fewer characters from the Latin font than English pages do: the
+   middle dot, ×, ÷ and the apostrophe (l’italienne). Curly double quotes, dashes and the ellipsis keep
+   the Chinese full-width forms, as everywhere on the Chinese site. */
+@font-face { font-family: "Latin Bits Sans"; src: local("Helvetica Neue"), local("Segoe UI"), local("Roboto"), local("Arial"); unicode-range: U+00B7, U+00D7, U+00F7, U+2018-2019; }
+@font-face { font-family: "Latin Bits Serif"; src: local("Georgia"), local("Times New Roman"), local("Noto Serif"); unicode-range: U+00B7, U+00D7, U+00F7, U+2018-2019; }
+html:not([lang="en"]) :is(.original:not([lang]), .ing-en) { font-family: "Latin Bits Sans", var(--font-sans); }
+html:not([lang="en"]) .sources .latin { font-family: "Latin Bits Serif", var(--font-reading); }
 
 /* The ingredients box scrolls on its own beside the steps, and with a long list its last rows were cut at
    the box's edge with nothing to say there was more (Mac scrollbars only show while scrolling). A shadow

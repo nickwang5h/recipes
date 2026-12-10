@@ -3,17 +3,22 @@
 
 /* While the web fonts load, a line can hold glyphs from both a web font and the system font; with
    different ascents the line grows, then shrinks back, and the page jumps. These system faces take the
-   web fonts' metrics (Source Han Sans SC: 1160/288, LXGW WenKai: 928/256 per 1000), so it doesn't. */
+   web fonts' metrics (Source Han Sans SC: 1160/288, LXGW WenKai: 928/256 per 1000), so it doesn't.
+   Order, on every machine: the self-hosted faces (Kiki Page Sans, Source Han Sans SC) come first, so
+   the 600 headings get a real 600; these local faces only cover the moments before they arrive.
+   Windows 11 now ships Noto Sans SC (variable, the same design as Source Han Sans), so it stands before
+   Microsoft YaHei here: the swap to the web font then barely shows. Its variable file has no 600 on
+   Windows (600 draws as Bold), which is why it must never come before the self-hosted faces. */
 @font-face {
   font-family: "Kiki Sans Fallback";
-  src: local("PingFang SC"), local("PingFangSC-Regular"), local("Microsoft YaHei"), local("Noto Sans CJK SC"), local("Hiragino Sans GB");
+  src: local("PingFang SC"), local("PingFangSC-Regular"), local("Noto Sans SC"), local("NotoSansSC-Regular"), local("Noto Sans CJK SC"), local("Microsoft YaHei"), local("Hiragino Sans GB");
   ascent-override: 116%; descent-override: 28.8%; line-gap-override: 0%;
 }
 /* The bold the page asks for (600) while the web font loads: without a face of its own the browser fakes it
    by thickening the regular one. Microsoft YaHei, PingFang and Noto have a real bold; use it. */
 @font-face {
   font-family: "Kiki Sans Fallback";
-  src: local("PingFang SC Semibold"), local("PingFangSC-Semibold"), local("Microsoft YaHei Bold"), local("MicrosoftYaHei-Bold"), local("Noto Sans CJK SC Bold"), local("Hiragino Sans GB W6");
+  src: local("PingFang SC Semibold"), local("PingFangSC-Semibold"), local("Noto Sans SC Bold"), local("NotoSansSC-Bold"), local("Noto Sans CJK SC Bold"), local("Microsoft YaHei Bold"), local("MicrosoftYaHei-Bold"), local("Hiragino Sans GB W6");
   font-weight: 600 700;
   ascent-override: 116%; descent-override: 28.8%; line-gap-override: 0%;
 }
@@ -75,7 +80,7 @@
 
   /* "Kiki Page …" is each page's own small font file with its less common characters (scripts/build-web-fonts.py);
      "Kiki … Fallback" is the system font with the web font's line metrics (below), used while the web font loads. */
-  --font-sans: "Kiki Page Sans", "Source Han Sans SC", "Kiki Sans Fallback", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-sans: "Kiki Page Sans", "Source Han Sans SC", "Kiki Sans Fallback", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
   --font-reading: "Kiki Page Reading", "LXGW WenKai", "Kiki Reading Fallback", "Kaiti SC", "KaiTi", serif;
 
   --radius: 10px;
