@@ -61,8 +61,12 @@ addEventListener('popstate', () => {
   pending = 0;
   const want = (history.state as { layer?: number } | null)?.layer ?? 0;
   if (want > stack.length) return history.go(stack.length - want);
-  while (stack.length > want) stack.pop()!.close();
+  // The page behind comes back to life before the layers close, so a sheet can hand the focus back to
+  // the button that opened it (focus() on an element that is still inert does nothing).
+  const closing: Layer[] = [];
+  while (stack.length > want) closing.push(stack.pop()!);
   isolate();
+  for (const layer of closing) layer.close();
   if (!stack.length) setTimeout(restore, 0);
 });
 // A reload inside a layer leaves its entry behind with nothing open.

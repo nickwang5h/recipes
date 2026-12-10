@@ -103,7 +103,9 @@ main { padding: 2.5rem 0 4rem; }
 .prose ul, .prose ol { padding-left: 1.4rem; }
 .prose li + li { margin-top: 0.35rem; }
 
-.lede { font-family: var(--font-reading); font-size: var(--fs-20); line-height: 1.8; color: var(--muted); max-width: var(--measure); margin: 0.5rem 0 0; }
+/* The measure as written for .prose (68ch of the 16px sans = 37.75rem): 68ch of the lede's own reading font
+   came to 694px, 41 characters a line. */
+.lede { font-family: var(--font-reading); font-size: var(--fs-20); line-height: 1.8; color: var(--muted); max-width: 37.75rem; margin: 0.5rem 0 0; }
 .eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem; color: var(--muted); font-size: var(--fs-15); margin-bottom: 0.75rem; }
 .original { font-style: italic; color: var(--muted); font-family: var(--font-sans); }
 .page-head { margin-bottom: 2rem; }
@@ -490,6 +492,8 @@ button.chip[aria-pressed="true"] { background: var(--text); border-color: var(--
 .menu-pick::after { content: "▾"; font-size: 0.75em; color: var(--muted); }
 /* The native select sits invisibly over the button so phones get their own day picker. */
 .menu-pick select { position: absolute; inset: 0; opacity: 0; cursor: pointer; font: inherit; }
+/* The invisible select takes the keyboard focus, so its button shows the ring. */
+.menu-pick:has(select:focus-visible) { outline: 2px solid var(--primary); outline-offset: 2px; }
 .mine-note { margin-top: 0.9rem; max-width: 40rem; }
 .mine-note summary { cursor: pointer; color: var(--muted); font-size: var(--fs-15); }
 .mine-note summary:hover { color: var(--text); }
@@ -512,7 +516,7 @@ button.chip[aria-pressed="true"] { background: var(--text); border-color: var(--
 }
 .card p.mine-card-note { color: var(--text); font-size: var(--fs-13); padding: 0.35rem 0.5rem; margin-top: 0.4rem; background: var(--bg); border-radius: 6px; }
 .family { max-width: 46rem; }
-.family p { margin: 0.5rem 0; }
+.family p { margin: 0.5rem 0; max-width: 36rem; }
 .family-join { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1.25rem; }
 .family-join label { width: 100%; color: var(--muted); font-size: var(--fs-15); }
 .family-join input {
