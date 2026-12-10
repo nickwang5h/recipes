@@ -956,6 +956,9 @@ body.narrow .footer-cat { right: max(var(--gutter), calc((100% - 70rem) / 2 + va
 @media print {
   .lang-switch { display: none !important; }
 }
+/* The lede's measure is 68ch of its own larger type: about 35 Chinese characters, but 85 English letters
+   a line. In English it stops near 70. (Body paragraphs already run 69–75.) */
+html[lang="en"] .lede { max-width: 35rem; }
 /* A dish's name in its own script stays upright under an English title. */
 .original:is([lang|="zh"], [lang="ja"], [lang="ko"], [lang="th"]) { font-style: normal; }
 
@@ -976,7 +979,9 @@ html[lang="en"] {
    same text width, so the steps' right edge doesn't jump from one to the next. */
 @media (min-width: 900px) {
   .prose.recipe-body { max-width: calc(var(--measure) + 14rem); }
-  .recipe-body > :not(.recipe-content), .recipe-content > :not(ol) { max-width: var(--measure); }
+  /* The measure as .prose itself resolves it (68ch of 16px sans = 37.75rem). var(--measure) here would be
+     68ch of each child's own font, and the wider ch of the reading font made the intro 42 characters. */
+  .recipe-body > :not(.recipe-content), .recipe-content > :not(ol) { max-width: 37.75rem; }
   .recipe-content ol > li.checkable:not(.has-pic) { padding-right: 13.6rem; }
 }
 /* Just past 900px the ingredients take their column and a picture beside the step would leave its text
@@ -990,4 +995,17 @@ html[lang="en"] {
 @media (min-width: 1080px) and (max-width: 1279px) {
   .recipe-content ol > li.has-pic { grid-template-columns: minmax(0, 1fr) 10.5rem; }
   .recipe-content ol > li.checkable:not(.has-pic) { padding-right: 11.6rem; }
+}
+
+/* ---------- Tables in the text ---------- */
+/* Principle tables share the 35-character measure among three to five columns, and the browser gave
+   short labels like 方式 or 阶段 a column two characters wide. Headers don't break; the first column,
+   which names the row, breaks only at punctuation or a space; and no cell ends on a line of one or two
+   characters. */
+.prose :is(th, td) { text-wrap: pretty; }
+/* On a phone the same rules would push three tables past the screen edge, so they start at 560px. */
+@media (min-width: 560px) {
+  .prose :is(th, td) { padding-left: 0.6rem; padding-right: 0.6rem; }
+  .prose th { white-space: nowrap; }
+  .prose td:first-child { word-break: keep-all; }
 }
