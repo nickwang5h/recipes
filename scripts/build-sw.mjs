@@ -33,6 +33,8 @@ const precache = [
   '/favicon.svg',
   '/icons/icon-192.png',
   '/',
+  '/today/',
+  // The old address of the recipe list: it forwards to / and is kept for old bookmarks offline.
   '/recipes/',
   '/fridge/',
   '/list/',

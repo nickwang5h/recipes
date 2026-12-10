@@ -295,3 +295,30 @@ html.has-sheet body, html.is-cooking body { overflow: hidden; }
 @media (hover: hover) and (pointer: fine) {
   .draw-filters { flex-wrap: wrap; overflow-x: visible; }
 }
+
+/* The home page's title row: 菜谱, and on a device with something on tonight's menu, a line to 今天 in the
+   row's free right side. The row is the h1's height either way, so the line appearing moves nothing. */
+.home-title { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.25rem; margin-bottom: 0.5rem; }
+.home-title h1 { flex: none; margin: 0; }
+.tonight-line {
+  display: flex; align-items: baseline; gap: 0.15rem; min-width: 0; max-width: 28rem;
+  padding: 0.3rem 0.85rem; border: 1px solid var(--border); border-radius: 999px;
+  color: var(--text); font-size: var(--fs-15); line-height: 1.4; text-decoration: none; white-space: nowrap;
+}
+.tonight-line[hidden] { display: none; }
+.tonight-line:hover { border-color: var(--primary); background: var(--surface); }
+.tonight-line-label { flex: none; color: var(--primary); font-weight: 600; }
+.tonight-line-dishes { min-width: 0; overflow: hidden; text-overflow: ellipsis; margin-right: 0.3rem; }
+html[lang="en"] .tonight-line-label { margin-right: 0.2rem; }
+.lib-links .lib-tag { display: none; }
+.lib-links .tag-icon { stroke-width: 1.4; }
+@media (max-width: 760px) {
+  /* Phones: the dishes come first on the home page. The note on what a recipe page offers waits until it
+     is needed; 能带饭 and 一锅出 sit next to 菜系 · 原理 · 冰箱 because the filter rows are in a sheet. */
+  .home-lede { display: none; }
+  .lib-links .lib-tag { display: inline-flex; }
+}
+/* The English note runs three lines in the fallback font and four in WenKai, so the cards jumped down a line
+   when the font arrived (layout shift 0.18). It is 35rem wide wherever it shows (four lines at 761–1920px):
+   hold the fourth line. */
+@media (min-width: 761px) { html[lang="en"] .home-lede { min-height: 4lh; } }

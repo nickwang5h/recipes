@@ -15,7 +15,7 @@
     { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "菜谱", "url": "/recipes/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "今天", "url": "/today/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "清单", "url": "/list/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "冰箱", "url": "/fridge/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
   ]

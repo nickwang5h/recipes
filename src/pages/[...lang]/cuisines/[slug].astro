@@ -62,7 +62,7 @@ const t = T[lang];
         <ul class="card-grid">
           {featured.map((recipe) => <li><RecipeCard recipe={recipe} cuisine={cuisine} /></li>)}
         </ul>
-        <p><a href={`${url('recipes', lang)}?cuisine=${cuisine.id}`}>{t.all}</a></p>
+        <p><a href={`${url('', lang)}?cuisine=${cuisine.id}`}>{t.all}</a></p>
       </section>
     )}
 

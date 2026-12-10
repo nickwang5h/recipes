@@ -15,7 +15,7 @@
     { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Recipes", "url": "/en/recipes/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Today", "url": "/en/today/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "List", "url": "/en/list/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "Fridge", "url": "/en/fridge/", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
   ]

@@ -41,6 +41,10 @@ Planned and published slugs live in `docs/content-plan.md`.
 - **When you change a Chinese page, update its English file in the same change** and copy the new `updated`
   date into `translated`; `tests/english.test.ts` fails until you do. A new Chinese recipe needs a new English
   file (and a line in `titles.tsv`).
+- Places (`src/lib/nav.ts`, tested in `tests/nav.test.ts`): 菜谱 · 今天 · 清单 · 我的, the same four on every screen
+  (header on wide screens, plus 菜系 and 冰箱; bottom tabs on phones). The home page `/` is the recipes: search,
+  filters, cards, the principles card. 今天 lives at `/today/` (tonight, the fridge, the week). `/recipes/` only
+  forwards to `/` with its query (`?cuisine=…`, `?tag=…`, `?lucky`) for old links; link to `url('')` instead.
 - Pages live once in `src/pages/[...lang]/` and render both languages; UI strings sit next to their use as
   `{ zh: …, en: … }`. Category labels: `src/lib/categories.ts`. Diagrams: `src/assets/diagrams/en/`.
   Lighter-version prose: `src/data/nutrition-en.json`, keyed like `nutrition.json`'s `lighter`.

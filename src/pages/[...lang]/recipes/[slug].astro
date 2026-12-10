@@ -77,13 +77,13 @@ const ld = recipeLd({
     {/* Phones, mid-page: scrolling back up (or leaving cooking mode) brings a narrow bar with the two
         ways out, back to the recipes and home. It hides again as you read on. */}
     <nav class="recipe-topbar" aria-label={t.bar} hidden data-topbar>
-      <a class="topbar-back" href={url('recipes', lang)} data-back>
+      <a class="topbar-back" href={url('', lang)} data-back>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t.up}
       </a>
       <a class="topbar-home" href={url('', lang)}><Image src={logoCat} alt="" width={56} height={56} loading="lazy" />{SITE_TITLE[lang]}</a>
     </nav>
     {/* Phones: back to wherever the recipe was opened from. */}
-    <a class="back-btn" href={url('recipes', lang)} aria-label={t.back} data-back>
+    <a class="back-btn" href={url('', lang)} aria-label={t.back} data-back>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
     </a>
     <div class="hero">
@@ -91,7 +91,7 @@ const ld = recipeLd({
         <div class="eyebrow">
           <CuisineTag cuisine={cuisine} />
           <span>{formatTime(time, lang)}</span>
-          {recipe.data.tags.map((tag) => <a class="tag-pill" href={`${url('recipes', lang)}?tag=${tag}`}><TagIcon name={tag} />{TAGS[tag][lang]}</a>)}
+          {recipe.data.tags.map((tag) => <a class="tag-pill" href={`${url('', lang)}?tag=${tag}`}><TagIcon name={tag} />{TAGS[tag][lang]}</a>)}
         </div>
         <h1>{title}</h1>
         {original && <p class="original" lang={scriptLang(original)}>{original}</p>}

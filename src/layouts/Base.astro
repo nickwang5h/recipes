@@ -9,6 +9,7 @@ import '../styles/kitchen.css';
 import '../styles/phone.css';
 import { HTML_LANG, OG_LOCALE, langOf, switchPath, url, type Both } from '../i18n';
 import { MAIN_SITE, SITE_DESCRIPTION, SITE_TITLE } from '../lib/site';
+import { HEAD, NAV } from '../lib/nav';
 import pageFonts from '../data/page-fonts.json';
 
 interface Props {
@@ -49,35 +50,17 @@ const T = {
   en: { skip: 'Skip to content', nav: 'Main', search: 'Search', theme: 'Switch light or dark', tagline: 'Home cooking and the reasons behind it', switchTo: '中文', switchLabel: '中文版', short: "Kiki's", top: 'Back to top' },
 } satisfies Both<Record<string, string>>;
 const t = T[lang];
-// Four places, the same on every screen: today (the home page, with the fridge and the week's menu
-// behind it), the recipes (with cuisines, principles and search), the shopping list, and what's saved.
-const NAV = [
-  { path: '', label: { zh: '今天', en: 'Today' }, match: /^\/(menu|fridge)?\/?$/ },
-  { path: 'recipes', label: { zh: '菜谱', en: 'Recipes' }, match: /^\/(recipes|cuisines|principles|search)\// },
-  { path: 'list', label: { zh: '清单', en: 'List' }, match: /^\/list\// },
-  { path: 'mine', label: { zh: '我的', en: 'Saved' }, match: /^\/mine\// },
-];
 const nav = NAV.map((item) => ({ href: url(item.path, lang), label: item.label[lang], on: item.match.test(local) }));
-// Wide screens have room for two more in the header: 菜系 and 冰箱 get their own place there, instead of
-// only a link inside 菜谱 and the block on 今天. Phones keep the four tabs.
-const HEAD = [
-  { ...NAV[0], match: /^\/(menu)?\/?$/ },
-  { ...NAV[1], match: /^\/(recipes|principles|search)\// },
-  { path: 'cuisines', label: { zh: '菜系', en: 'Cuisines' }, match: /^\/cuisines\// },
-  { path: 'fridge', label: { zh: '冰箱', en: 'Fridge' }, match: /^\/fridge\// },
-  NAV[2],
-  NAV[3],
-];
 const head = HEAD.map((item) => ({ href: url(item.path, lang), label: item.label[lang], on: item.match.test(local) }));
 // Phones (≤760px) get a bottom bar of four places instead of the header; a recipe has its own bar.
 const recipePage = /^\/recipes\/[^/]+\/$/.test(local);
 const ICONS: Record<string, string> = {
-  '': '<path d="M3.5 11.5h17a8.5 8.5 0 0 1-17 0Z"/><path d="M8 20.5h8"/><path d="M9 4.5c-.8 1 .8 2 0 3.2M13 4c-.8 1 .8 2 0 3.2"/>',
-  recipes: '<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3Z"/><path d="M5 16.5a3 3 0 0 1 3-3h11"/><path d="M9 8h6"/>',
+  today: '<path d="M3.5 11.5h17a8.5 8.5 0 0 1-17 0Z"/><path d="M8 20.5h8"/><path d="M9 4.5c-.8 1 .8 2 0 3.2M13 4c-.8 1 .8 2 0 3.2"/>',
+  '': '<path d="M5 4.5h11a3 3 0 0 1 3 3v12H8a3 3 0 0 1-3-3Z"/><path d="M5 16.5a3 3 0 0 1 3-3h11"/><path d="M9 8h6"/>',
   list: '<path d="M6 3.5h12v17H6Z"/><path d="M9 8.5l1.2 1.2L12.5 7.5M9 14h6M9 17h4"/>',
   mine: '<path d="M12 20s-7.5-4.6-7.5-10.1A4.4 4.4 0 0 1 12 7.1a4.4 4.4 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20Z"/>',
 };
-const TABS = NAV.map((item, i) => ({ ...nav[i], id: item.path || 'today', icon: ICONS[item.path] }));
+const TABS = NAV.map((item, i) => ({ ...nav[i], id: item.path || 'recipes', icon: ICONS[item.path] }));
 ---
 
 <!doctype html>
