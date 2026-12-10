@@ -407,8 +407,11 @@ button.chip[aria-pressed="true"] { background: var(--text); border-color: var(--
      (常做 · 加到菜单 · 开始做) sat at the foot of every printed page, over the text, and the back arrow and
      the fridge button printed too. */
   .actbar, .recipe-topbar, .back-btn, [data-add-missing], [data-have] { display: none !important; }
-  .nutrition-table :is(th, td) { padding-top: 0.1rem; padding-bottom: 0.1rem; }
-  .nutrition-energy strong { font-size: 14pt; }
+  /* Paper gets the title, the ingredients, the steps and the key points only: the story behind the dish
+     (the paragraphs before 步骤, wherever the page has moved them), nutrition, the lighter version and the
+     food-safety note stay on screen. */
+  .recipe-intro, .recipe-content > :not(h2):not(h2 ~ *), .nutrition, .food-safety, .recipe-body > .cat-note { display: none !important; }
+  body { padding-bottom: 0 !important; } /* the phone layout's room for the action bar; on paper it only adds a blank last page */
   main { padding: 0; }
   .wrap { max-width: none; padding: 0; }
   .page-head { margin-bottom: 1rem; }
